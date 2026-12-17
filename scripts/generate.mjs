@@ -4,6 +4,8 @@ import {fileURLToPath} from 'node:url'
 
 process.chdir(fileURLToPath(new URL('..', import.meta.url)))
 const {papers,groups,authors} = JSON.parse(read('library.js','utf8').replace(/^const survey = /,'').trim().slice(0,-1))
+const resources=groups.find(g=>g.id==='evaluation')
+const branches=Object.keys(resources.topics)
 const topics=Object.assign({}, ...groups.map(g=>g.topics))
 const repo='https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation'
 const site='https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/'
@@ -17,9 +19,16 @@ assert.equal(new Set(papers.map(p=>p.id)).size,papers.length,'Duplicate paper ID
 for (const p of papers) {
   assert(/^[\w-]+$/.test(p.id) && p.authors.length && p.title && p.venue && Number.isInteger(p.year),p.id)
   assert(p.topics.length && p.topics.every(t=>topics[t]),p.id)
+  assert.equal(new Set(p.topics).size,p.topics.length,'Repeated topic for '+p.id)
+  const roles=branches.filter(t=>p.topics.includes(t))
+  assert.deepEqual(Object.keys(p.resources||{}).sort(),roles.sort(),'Resource roles for '+p.id)
+  if(roles.length){
+    assert(Object.hasOwn(resources.directions,p.direction),'Missing research direction for '+p.id)
+    for(const role of roles)assert(p.resources[role].trim(),'Missing resource name for '+p.id)
+  }
   for(const link of [p.url,p.code].filter(Boolean)) assert(new URL(link).protocol==='https:'&&!/[\s"<>]/.test(link),p.id)
 }
-// Each reference has a single index entry. Other topics remain searchable on the site.
+// A publication can serve multiple roles but keeps one library and one BibTeX record.
 const seen=new Map()
 function identify(kind,key,id){
   if(!key)return
@@ -77,7 +86,7 @@ const fig=groups.map(({id,title,topics},i)=>{
   return `<g transform="translate(${240*i} 0)" id="stage-${id}" color="${line}">
     <a href="${anchor(id)}" data-topic="${id}" aria-label="${esc(heading)}">
       <rect x="24" y="17" width="192" height="42" rx="3" fill="#fff" stroke="${line}" stroke-width="1.6"/>
-      <text x="120" y="44" font-size="19" font-weight="bold">${esc(heading)}</text>
+      <text x="120" y="44" font-size="${id===resources.id?17:19}" font-weight="bold">${esc(heading)}</text>
     </a>${next}${branch}
   </g>`
 }).join('\n  ')
@@ -109,7 +118,7 @@ const table=xs=>['| Year | Venue | Paper and resources |','| --- | --- | --- |',
 const byYear=(a,b)=>b.year-a.year
 // The README has three index sections. The full diagram and web filters use all five.
 const readmeGroups=groups.filter(g=>!['foundations','future'].includes(g.id))
-const indexTopics=new Map(readmeGroups.flatMap(g=>Object.keys(g.topics).map(id=>[id,[]])))
+const indexTopics=new Map(readmeGroups.filter(g=>g!==resources).flatMap(g=>Object.keys(g.topics).map(id=>[id,[]])))
 const indexOverrides={
   jota2013latency:'live',
   stivers2009turntaking:'live',
@@ -130,9 +139,42 @@ const indexOverrides={
   kravtsov2026avtr:'avatars'
 }
 for(const p of papers){
-  const topic=indexOverrides[p.id] ?? p.topics.find(t=>indexTopics.has(t))
-  assert(indexTopics.has(topic), 'Assign a README topic to '+p.id)
-  indexTopics.get(topic).push(p)
+  // Preserve the existing primary method/application. Resource roles are independent.
+  const topic=indexOverrides[p.id] ?? (branches.includes(p.topics[0]) ? null : p.topics.find(t=>indexTopics.has(t)))
+  if(topic)indexTopics.get(topic).push(p)
+  else assert(p.resources,'Assign a README topic to '+p.id)
+}
+function contents(g){
+  const slug=g.title.toLowerCase().replace('&','').replaceAll(' ','-')
+  const links=Object.entries(g.topics).map(([id,label])=>'['+label+']('+(g===resources?'#'+id:anchor(id))+')')
+  return '- **['+g.title+'](#'+slug+')** — '+links.join(' · ')
+}
+function resourceIndex(id,label){
+  const entries=papers.filter(p=>p.topics.includes(id))
+  const description=id==='datasets'?'training datasets and data collection methods':'benchmarks, metrics and evaluation protocols'
+  const rows=Object.entries(resources.directions).map(([area,title])=>{
+    const xs=entries.filter(p=>p.direction===area).sort(byYear)
+    assert(xs.length,'Empty group: '+id+'/'+area)
+    const names=id==='datasets'?'Dataset or training data':'Benchmark or protocol'
+    const items=xs.map(p=>`| ${text(p.resources[id])} | ${p.year} | ${text(p.venue)} | ${links(p)} |`)
+    return `<details>
+<summary><strong>${esc(title)}</strong> · ${xs.length} references</summary>
+
+[Browse this direction](${anchor(id)}&direction=${area})
+
+| ${names} | Year | Venue | Paper and resources |
+| --- | --- | --- | --- |
+${items.join('\n')}
+
+</details>`
+  })
+  return `#### ${label}
+
+[Browse ${entries.length} references](${anchor(id)}) on ${description} by research area.
+
+${rows.join('\n\n')}
+
+`
 }
 let md=`<div align="center">
 
@@ -162,16 +204,20 @@ What happens when a user changes a command while a video is playing? Our survey 
 
 ## Contents
 
-${readmeGroups.map(g=>'- **['+g.title+'](#'+g.title.toLowerCase().replaceAll(' ','-')+')** — '+Object.entries(g.topics).map(([id,label])=>'['+label+']('+anchor(id)+')').join(' · ')).join('\n')}
+${readmeGroups.map(contents).join('\n')}
 
 ## Reference index
 
-Each of the ${papers.length} works appears once in this index. Use the [searchable library](${site}#papers) to find works across topics, or [download the complete BibTeX file](references.bib).
+The [library](${site}#papers) and [BibTeX file](references.bib) contain ${papers.length} distinct works. Papers that contribute a method, dataset or benchmark appear in each relevant section.
 
 `
 for(const g of readmeGroups) {
  md+='### '+g.title+'\n\n'
  for(const [id,label] of Object.entries(g.topics)) {
+  if(g===resources){
+    md+=resourceIndex(id,label)
+    continue
+  }
   const xs=indexTopics.get(id).sort(byYear)
   md+=`<details>
 <summary><strong>${esc(label)}</strong> · ${xs.length} references</summary>
@@ -193,7 +239,7 @@ ${citation}
 
 ## Contributing
 
-Please [open an issue](${repo}/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. Then run \`node scripts/generate.mjs\` to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
+Please [open an issue](${repo}/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. For datasets or benchmarks, include the research direction and the resource name for each role. Then run \`node scripts/generate.mjs\` to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
 
 ## Acknowledgments
 

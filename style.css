@@ -71,7 +71,7 @@ input:not(:placeholder-shown)+kbd{display:none}
 select{border:0;background:transparent;padding:0 36px 0 13px;appearance:none;font-size:13.5px;color:#344158;font-weight:500;height:100%;border-radius:inherit}
 .select svg:not([role="group"],.sprites){position:absolute;right:10px;pointer-events:none;width:16px;color:#596782}
 .facets{margin-top:21px;border-bottom:1px solid #dce3ed;gap:12px;font-size:14px;color:var(--muted);font-weight:530}
-#groups{gap:27px}
+#groups{gap:clamp(16px,1.65vw,26px)}
 #groups button{white-space:nowrap;position:relative;padding:8px 1px 15px}
 #groups button[aria-pressed=true],#groups button:hover,#with-code:hover{color:var(--blue)}
 #groups button[aria-pressed=true]::after{content:"";position:absolute;inset:auto 0 -1px;height:2.5px;background:var(--blue);border-radius:3px}
@@ -121,6 +121,22 @@ pre{background:#f5f7fb;border-radius:10px;font-size:13px;color:#364561;line-heig
 #big{width:96vw;max-width:1750px}
 .pan{overflow:auto}
 .pan #diagram{min-width:1010px}
+.resource-info{display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:14px;color:var(--muted);padding:5px 0 18px}
+.resource-info button{color:var(--blue);font-weight:550;font-size:13px;white-space:nowrap}
+.resource-info button:hover{text-decoration:underline}
+.direction{border-top:1px solid var(--border)}
+.direction:last-child{border-bottom:1px solid var(--border)}
+.direction summary{display:flex;align-items:center;gap:12px;padding:17px 8px;cursor:pointer;list-style:none;font-size:16px;font-weight:600;letter-spacing:-.02em}
+.direction summary::-webkit-details-marker{display:none}
+.direction summary svg:not([role="group"],.sprites){color:#667891;transform:rotate(-90deg);width:16px}
+.direction[open] summary svg:not([role="group"],.sprites){transform:none}
+.direction summary:hover,.direction[open] summary{color:var(--blue);background:#f6f9fe}
+.direction summary small{margin-left:auto;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.direction article{padding:18px 8px 18px 36px}
+.direction article:last-child{border:0}
+@media(min-width:901px) and (max-width:1024px){
+  #groups{gap:13px}.facets #groups{gap:12px}.facets #groups button{font-size:12.5px}
+}
 @media(max-width:1080px){
   .wrap{width:94%}nav{gap:22px;margin-left:0}
   .authors span+span:before{margin:0 5px 0 2px}
@@ -138,13 +154,13 @@ pre{background:#f5f7fb;border-radius:10px;font-size:13px;color:#364561;line-heig
  .authors div+div:before{content:" · ";margin:0 3px}
  .pipeline #diagram{display:none}
  #mobile-diagram{display:grid;gap:4px;margin-top:8px}
- #mobile-diagram>a,details{border:1px solid #d3d9e0;border-left:3px solid var(--tone);font-size:14px}
- #mobile-diagram>a,summary{display:flex;align-items:center;gap:12px;cursor:pointer;font:600 17px "Times New Roman",Times,serif;padding:11px 13px;background:#f6f7f8;list-style:none}
+ #mobile-diagram>a,#mobile-diagram details{border:1px solid #d3d9e0;border-left:3px solid var(--tone);font-size:14px}
+ #mobile-diagram>a,#mobile-diagram summary{display:flex;align-items:center;gap:12px;cursor:pointer;font:600 17px "Times New Roman",Times,serif;padding:11px 13px;background:#f6f7f8;list-style:none}
  summary::-webkit-details-marker{display:none}
- summary svg:last-child{margin-left:auto}
- details[open] summary svg:last-child{transform:rotate(180deg)}
- details div{display:flex;flex-wrap:wrap;gap:7px;padding:10px}
- details a{padding:7px 10px;border:1px solid var(--border);color:var(--ink);font-size:13px}
+ #mobile-diagram summary svg:last-child{margin-left:auto}
+ #mobile-diagram details[open] summary svg:last-child{transform:rotate(180deg)}
+ #mobile-diagram details div{display:flex;flex-wrap:wrap;gap:7px;padding:10px}
+ #mobile-diagram details a{padding:7px 10px;border:1px solid var(--border);color:var(--ink);font-size:13px}
  .toolbar{align-items:stretch;flex-direction:column}
  .filters .find{flex:1;min-width:0}
  .facets{font-size:13px;flex-wrap:wrap;border:none;position:relative;margin-top:14px}
@@ -164,6 +180,9 @@ pre{background:#f5f7fb;border-radius:10px;font-size:13px;color:#364561;line-heig
  .pipeline{padding:9px 0 11px}.pipeline .bar{padding:0}
  h2{font-size:16px;gap:6px}h2 svg:not([role="group"],.sprites){width:17px}
  .tools{gap:0}.abstract{font-size:12px;gap:0}.abstract svg:not([role="group"],.sprites){display:none}
+ .resource-info{font-size:12px;line-height:1.45}
+ .direction summary{font-size:14px;gap:8px;padding:15px 2px}
+ .direction article{padding:16px 2px}
  #papers{padding:28px 0 40px}.toolbar h2{font-size:23px}.library-heading .icon{display:none}.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}
  .filters .find{grid-column:1/-1;width:100%;font-size:16px}.find kbd{display:none}
  .select select{width:100%}.select{height:37px}

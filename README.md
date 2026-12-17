@@ -28,11 +28,11 @@ What happens when a user changes a command while a video is playing? Our survey 
 
 - **[Core Technologies](#core-technologies)** — [Perception & control](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=perception) · [Causal generation](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=generation) · [Persistent memory](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=memory) · [Real-time serving](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=serving)
 - **[Applications](#applications)** — [Live interaction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=live) · [Digital humans](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=avatars) · [Video editing](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editing) · [Playable worlds](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=worlds) · [Embodied AI](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=embodied)
-- **[Evaluation](#evaluation)** — [Datasets](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets) · [Video & world models](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=video-eval) · [Editing benchmarks](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edit-eval) · [Dialogue & avatars](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=av-eval) · [Embodied evaluation](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=robot-eval)
+- **[Datasets & Benchmarks](#datasets--benchmarks)** — [Datasets](#datasets) · [Benchmarks](#benchmarks)
 
 ## Reference index
 
-Each of the 536 works appears once in this index. Use the [searchable library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers) to find works across topics, or [download the complete BibTeX file](references.bib).
+The [library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers) and [BibTeX file](references.bib) contain 536 distinct works. Papers that contribute a method, dataset or benchmark appear in each relevant section.
 
 ### Core Technologies
 
@@ -512,207 +512,340 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 
 </details>
 
-### Evaluation
+### Datasets & Benchmarks
+
+#### Datasets
+
+[Browse 92 references](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets) on training datasets and data collection methods by research area.
 
 <details>
-<summary><strong>Datasets</strong> · 67 references</summary>
+<summary><strong>Video generation</strong> · 10 references</summary>
 
-[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets)
+[Browse this direction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets&direction=video)
 
-| Year | Venue | Paper and resources |
-| --- | --- | --- |
-| 2026 | CVPRW | [Action100M: A Large-scale Video Action Dataset](https://arxiv.org/abs/2601.10592) |
-| 2026 | CVPR | [SpatialVID: A Large-Scale Video Dataset with Spatial Annotations](https://arxiv.org/abs/2509.09676) |
-| 2026 | ICLR | [OmniWorld: A Multi-Domain and Multi-Modal Dataset for 4D World Modeling](https://iclr.cc/virtual/2026/poster/10011787) |
-| 2026 | arXiv | [Sekai2: From World Exploration to Interactive World Modeling](https://arxiv.org/abs/2608.09449) |
-| 2026 | arXiv | [WorldRover: A Scalable Synthetic Video Data Engine for World Exploration with Rich Annotations](https://arxiv.org/abs/2608.15659) |
-| 2026 | ECCV | [WildWorld: A Large-Scale Dataset for Action-Conditioned World Modeling with Explicit State Annotations](https://arxiv.org/abs/2603.23497) |
-| 2026 | arXiv | [MultiWorld: Scalable Multi-Agent Multi-View Video World Models](https://arxiv.org/abs/2604.18564) |
-| 2026 | ECCV | [OpenVE-3M: A Large-Scale High-Quality Dataset for Instruction-Guided Video Editing](https://arxiv.org/abs/2512.07826) |
-| 2026 | CVPR | [Scaling Instruction-Based Video Editing with a High-Quality Synthetic Dataset](https://arxiv.org/abs/2510.15742) |
-| 2026 | CVPR | [EffectErase: Joint Video Object Removal and Insertion for High-Quality Effect Erasing](https://cvpr.thecvf.com/virtual/2026/poster/36965) |
-| 2026 | ECCV | [Goku: A Million-Scale Universal Dataset and Benchmark for Instruction-Based Video Editing](https://arxiv.org/abs/2606.30599) |
-| 2026 | arXiv | [CoinVE-200K: A Large-Scale High-Quality Dataset for Compositional Instruction-Guided Video Editing](https://arxiv.org/abs/2608.17566) |
-| 2026 | arXiv | [RefVideo-6M: A Reliable Reference-Based Dataset for Instructional Video Editing](https://arxiv.org/abs/2608.26101) |
-| 2026 | arXiv | [AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems](https://arxiv.org/abs/2503.06669) |
-| 2026 | arXiv | [RoboCOIN: An Open-Sourced Bimanual Robotic Data Collection for Integrated Manipulation](https://arxiv.org/abs/2511.17441) |
-| 2026 | arXiv | [RoboMIND 2.0: A Multimodal, Bimanual Mobile Manipulation Dataset for Generalizable Embodied Intelligence](https://arxiv.org/abs/2512.24653) |
-| 2026 | arXiv | [Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics](https://arxiv.org/abs/2604.21017) |
-| 2026 | ICLR | [EgoDex: Learning Dexterous Manipulation from Large-Scale Egocentric Video](https://arxiv.org/abs/2505.11709) |
-| 2026 | CoRL | [EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data](https://arxiv.org/abs/2602.16710) |
-| 2026 | CVPR | [InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy](https://arxiv.org/abs/2511.16651) |
-| 2026 | arXiv | [X2Real: an eXtensive simulation benchmark for real-world generalist policies](https://arxiv.org/abs/2609.27449) |
-| 2026 | CVPR | [UnicEdit-10M: A Dataset and Benchmark Breaking the Scale-Quality Barrier via Unified Verification for Reasoning-Enriched Edits](https://arxiv.org/abs/2512.02790) |
-| 2026 | CVPR | [FFP-300K: Scaling First-Frame Propagation for Generalizable Video Editing](https://arxiv.org/abs/2601.01720) |
-| 2026 | ICML | [In-Context Generation with Regional Constraints for Instructional Video Editing](https://icml.cc/virtual/2026/poster/63380) |
-| 2026 | NeurIPS D&amp;B | [Sparkle: Realizing Lively Instruction-Guided Video Background Replacement via Decoupled Guidance](https://neurips.cc/virtual/2026/poster/139087) |
-| 2026 | ECCV | [VOID: Video Object and Interaction Deletion](https://arxiv.org/abs/2604.02296) |
-| 2026 | arXiv | [PhysEditWorld: A Large-Scale Dataset Toward Physics-Editable World Models](https://arxiv.org/abs/2606.26694) |
-| 2025 | ICLR | [OpenVid-1M: A Large-Scale High-Quality Dataset for Text-to-video Generation](https://iclr.cc/virtual/2025/poster/28653) |
-| 2025 | CVPR | [Koala-36M: A Large-scale Video Dataset Improving Consistency between Fine-grained Conditions and Video Content](https://cvpr.thecvf.com/virtual/2025/poster/33496) |
-| 2025 | NeurIPS D&amp;B | [VideoUFO: A Million-Scale User-Focused Dataset for Text-to-Video Generation](https://neurips.cc/virtual/2025/poster/121391) |
-| 2025 | NeurIPS | [Sekai: A Video Dataset towards World Exploration](https://arxiv.org/abs/2506.15675) |
-| 2025 | arXiv | [VIVID-10M: A Dataset and Baseline for Versatile and Interactive Video Local Editing](https://arxiv.org/abs/2411.15260) |
-| 2025 | NeurIPS | [Señorita-2M: A High-Quality Instruction-Based Dataset for General Video Editing by Video Specialists](https://neurips.cc/virtual/2025/poster/121657) |
-| 2025 | RSS | [RoboMIND: Benchmark on Multi-embodiment Intelligence Normative Data for Robot Manipulation](https://arxiv.org/abs/2412.13877) |
-| 2025 | TPAMI | [Ego4D: Around the World in 3,600 Hours of Egocentric Video](https://doi.org/10.1109/tpami.2024.3381075) · [Code](https://github.com/facebookresearch/Ego4d) |
-| 2025 | arXiv | [GigaWorld-0: World Models as Data Engine to Empower Embodied AI](https://arxiv.org/abs/2511.19861) |
-| 2025 | ICCV | [InsViE-1M: Effective Instruction-based Video Editing with Elaborate Dataset Construction](https://iccv.thecvf.com/virtual/2025/poster/134) |
-| 2025 | IJCV | [Ego-Exo4D: Understanding Skilled Human Activity from First- and Third-Person Perspectives](https://doi.org/10.1007/s11263-025-02557-6) |
-| 2024 | ICLR | [InternVid: A Large-scale Video-Text Dataset for Multimodal Understanding and Generation](https://iclr.cc/virtual/2024/poster/18829) |
-| 2024 | CVPR | [Panda-70M: Captioning 70M Videos with Multiple Cross-Modality Teachers](https://cvpr.thecvf.com/virtual/2024/poster/29577) |
-| 2024 | NeurIPS D&amp;B | [VidProM: A Million-scale Real Prompt-Gallery Dataset for Text-to-Video Diffusion Models](https://neurips.cc/virtual/2024/poster/97505) |
-| 2024 | NeurIPS D&amp;B | [LVD-2M: A Long-take Video Dataset with Temporally Dense Captions](https://neurips.cc/virtual/2024/poster/97774) |
-| 2024 | NeurIPS D&amp;B | [MiraData: A Large-Scale Video Dataset with Long Durations and Structured Captions](https://neurips.cc/virtual/2024/poster/97866) |
-| 2024 | CVPR | [DL3DV-10K: A Large-Scale Scene Dataset for Deep Learning-based 3D Vision](https://cvpr.thecvf.com/virtual/2024/poster/30026) |
-| 2024 | CVPR | [Generalized Predictive Model for Autonomous Driving](https://cvpr.thecvf.com/virtual/2024/poster/30221) |
-| 2024 | ICLR | [Consistent Video-to-Video Transfer Using Synthetic Dataset](https://arxiv.org/abs/2311.00213) |
-| 2024 | ICRA | [RH20T: A Comprehensive Robotic Dataset for Learning Diverse Skills in One-Shot](https://doi.org/10.1109/ICRA57147.2024.10611615) |
-| 2024 | ICRA | [Open X-Embodiment: Robotic Learning Datasets and RT-X Models](https://doi.org/10.1109/icra57147.2024.10611477) · [Code](https://github.com/google-deepmind/open_x_embodiment) |
-| 2024 | RSS | [DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset](https://doi.org/10.15607/RSS.2024.XX.120) |
-| 2024 | RSS | [Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots](https://doi.org/10.15607/RSS.2024.XX.045) |
-| 2023 | ICCV | [ScanNet++: A High-Fidelity Dataset of 3D Indoor Scenes](https://doi.org/10.1109/ICCV51070.2023.00008) |
-| 2023 | CVPR | [CelebV-Text: A Large-Scale Facial Text-Video Dataset](https://cvpr.thecvf.com/virtual/2023/poster/22754) |
-| 2023 | RSS | [RT-1: Robotics Transformer for Real-World Control at Scale](https://doi.org/10.15607/RSS.2023.XIX.025) |
-| 2023 | CoRL | [BridgeData V2: A Dataset for Robot Learning at Scale](https://proceedings.mlr.press/v229/walke23a.html) |
-| 2022 | ECCV | [CelebV-HQ: A Large-Scale Video Facial Attributes Dataset](https://doi.org/10.1007/978-3-031-20071-7_38) |
-| 2022 | ECCV | [Responsive Listening Head Generation: A Benchmark Dataset and Baseline](https://doi.org/10.1007/978-3-031-19839-7_8) |
-| 2022 | IJCV | [Rescaling Egocentric Vision: Collection, Pipeline and Challenges for EPIC-KITCHENS-100](https://doi.org/10.1007/s11263-021-01531-2) |
-| 2022 | NeurIPS D&amp;B | [MineDojo: Building Open-Ended Embodied Agents with Internet-Scale Knowledge](https://neurips.cc/virtual/2022/poster/55737) · [Code](https://github.com/MineDojo/MineDojo) |
-| 2021 | ICCV | [Frozen in Time: A Joint Video and Image Encoder for End-to-End Retrieval](https://doi.org/10.1109/ICCV48922.2021.00175) |
-| 2020 | CVPR | [nuScenes: A Multimodal Dataset for Autonomous Driving](https://doi.org/10.1109/CVPR42600.2020.01164) |
-| 2020 | CVPR | [Scalability in Perception for Autonomous Driving: Waymo Open Dataset](https://doi.org/10.1109/CVPR42600.2020.00252) |
-| 2020 | ECCV | [MEAD: A Large-Scale Audio-Visual Dataset for Emotional Talking-Face Generation](https://doi.org/10.1007/978-3-030-58589-1_42) |
-| 2019 | IJCAI | [MineRL: A Large-Scale Dataset of Minecraft Demonstrations](https://doi.org/10.24963/ijcai.2019/339) |
-| 2019 | CoRL | [RoboNet: Large-Scale Multi-Robot Learning](https://proceedings.mlr.press/v100/dasari20a.html) |
-| 2018 | TOG | [Stereo magnification: learning view synthesis using multiplane images](https://doi.org/10.1145/3197517.3201323) |
-| 2018 | Interspeech | [VoxCeleb2: Deep Speaker Recognition](https://doi.org/10.21437/Interspeech.2018-1929) |
-| 2017 | ICCV | [The “Something Something” Video Database for Learning and Evaluating Visual Common Sense](https://doi.org/10.1109/ICCV.2017.622) |
+| Dataset or training data | Year | Venue | Paper and resources |
+| --- | --- | --- | --- |
+| Action100M | 2026 | CVPRW | [Action100M: A Large-scale Video Action Dataset](https://arxiv.org/abs/2601.10592) |
+| OpenVid | 2025 | ICLR | [OpenVid-1M: A Large-Scale High-Quality Dataset for Text-to-video Generation](https://iclr.cc/virtual/2025/poster/28653) |
+| Koala-36M | 2025 | CVPR | [Koala-36M: A Large-scale Video Dataset Improving Consistency between Fine-grained Conditions and Video Content](https://cvpr.thecvf.com/virtual/2025/poster/33496) |
+| VideoUFO | 2025 | NeurIPS D&amp;B | [VideoUFO: A Million-Scale User-Focused Dataset for Text-to-Video Generation](https://neurips.cc/virtual/2025/poster/121391) |
+| InternVid | 2024 | ICLR | [InternVid: A Large-scale Video-Text Dataset for Multimodal Understanding and Generation](https://iclr.cc/virtual/2024/poster/18829) |
+| Panda-70M | 2024 | CVPR | [Panda-70M: Captioning 70M Videos with Multiple Cross-Modality Teachers](https://cvpr.thecvf.com/virtual/2024/poster/29577) |
+| VidProM | 2024 | NeurIPS D&amp;B | [VidProM: A Million-scale Real Prompt-Gallery Dataset for Text-to-Video Diffusion Models](https://neurips.cc/virtual/2024/poster/97505) |
+| LVD-2M | 2024 | NeurIPS D&amp;B | [LVD-2M: A Long-take Video Dataset with Temporally Dense Captions](https://neurips.cc/virtual/2024/poster/97774) |
+| MiraData | 2024 | NeurIPS D&amp;B | [MiraData: A Large-Scale Video Dataset with Long Durations and Structured Captions](https://neurips.cc/virtual/2024/poster/97866) |
+| WebVid-10M | 2021 | ICCV | [Frozen in Time: A Joint Video and Image Encoder for End-to-End Retrieval](https://doi.org/10.1109/ICCV48922.2021.00175) |
 
 </details>
 
 <details>
-<summary><strong>Video &amp; world models</strong> · 31 references</summary>
+<summary><strong>World models &amp; gaming</strong> · 20 references</summary>
 
-[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=video-eval)
+[Browse this direction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets&direction=worlds)
 
-| Year | Venue | Paper and resources |
-| --- | --- | --- |
-| 2026 | arXiv | [StreamEval: Evaluating Interactive Streaming Video Generation Models](https://arxiv.org/abs/2610.28402) |
-| 2026 | arXiv | [WorldRoamBench: An Open-World Benchmark for Long-Horizon Stability of Interactive World Models](https://arxiv.org/abs/2606.31672) |
-| 2026 | arXiv | [WorldProbe: When Video World Models Fall Apart under Long-Horizon Spatial Exploration](https://arxiv.org/abs/2610.39721) |
-| 2026 | arXiv | [PlayWorld: Benchmarking World Models with Agent Players over Long-Horizon Objectives](https://arxiv.org/abs/2608.13552) · [Code](https://github.com/hku-sail/PlayWorld) |
-| 2026 | AAAI | [VisionReward: Fine-Grained Multi-Dimensional Human Preference Learning for Image and Video Generation](https://arxiv.org/abs/2412.21059) |
-| 2026 | WACV | [Do generative video models understand physical principles?](https://doi.org/10.1109/WACV61042.2026.00099) |
-| 2026 | ICLR | [VideoPhy-2: A Challenging Action-Centric Physical Commonsense Evaluation in Video Generation](https://arxiv.org/abs/2503.06800) |
-| 2026 | arXiv | [WorldBench: Benchmarking Physical Understanding of World Models by Isolating Physics Concepts](https://arxiv.org/abs/2601.21282) |
-| 2026 | CVPR | [PAI-Bench: A Comprehensive Benchmark For Physical AI](https://cvpr.thecvf.com/virtual/2026/poster/38430) |
-| 2026 | arXiv | [PVBench: Quantifying Physical Plausibility in Video Generation with Object-Level Physical Measurements](https://arxiv.org/abs/2610.26711) |
-| 2026 | TPAMI | [VBench++: Comprehensive and Versatile Benchmark Suite for Video Generative Models](https://arxiv.org/abs/2411.13503) · [Code](https://github.com/Vchitect/VBench) |
-| 2026 | ICLR | [DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous Driving](https://arxiv.org/abs/2601.01528) |
-| 2026 | arXiv | [MIND: Benchmarking Memory Consistency and Action Control in World Models](https://arxiv.org/abs/2602.08025) · [Code](https://github.com/CSU-JPG/MIND) |
-| 2026 | arXiv | [WorldMark: A Unified Benchmark Suite for Interactive Video World Models](https://arxiv.org/abs/2604.21686) |
-| 2026 | ICML | [iWorld-Bench: A Benchmark for Interactive World Models with a Unified Action Generation Framework](https://icml.cc/virtual/2026/poster/63894) |
-| 2026 | arXiv | [WBench: A Comprehensive Multi-turn Benchmark for Interactive Video World Model Evaluation](https://arxiv.org/abs/2605.25874) · [Code](https://github.com/meituan-longcat/WBench) |
-| 2026 | ICLR Workshop | [Consistent Video World Model with Geometry-Aware Rotary Position Embedding](https://arxiv.org/abs/2602.07854) |
-| 2026 | arXiv | [MBench: A Comprehensive Benchmark on Memory Capability for Video World Models](https://arxiv.org/abs/2606.00793) |
-| 2026 | ECCV | [Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models](https://arxiv.org/abs/2603.13215) |
-| 2026 | arXiv | [WorldMemBench: A Comprehensive Benchmark for Memory of Video World Models](https://arxiv.org/abs/2610.19063) |
-| 2026 | arXiv | [WanderBench: Can World Models Explore Dynamic Worlds from Video?](https://arxiv.org/abs/2611.12557) |
-| 2026 | arXiv | [Omni-WorldBench: Towards a Comprehensive Interaction-Centric Evaluation for World Models](https://arxiv.org/abs/2603.22212) |
-| 2026 | arXiv | [WorldExam: Benchmarking World Models from Apparent Appearance to Inherent Reactivity](https://arxiv.org/abs/2608.02603) |
-| 2026 | arXiv | [StreamAV-Bench: A Comprehensive Benchmark for Streaming Audio-Video Generation](https://arxiv.org/abs/2608.26336) |
-| 2025 | arXiv | [VBench-2.0: Advancing Video Generation Benchmark Suite for Intrinsic Faithfulness](https://arxiv.org/abs/2503.21755) |
-| 2025 | arXiv | [Movie Gen: A Cast of Media Foundation Models](https://arxiv.org/abs/2410.13720) |
-| 2025 | ICCV | [WorldScore: A Unified Evaluation Benchmark for World Generation](https://iccv.thecvf.com/virtual/2025/poster/169) · [Code](https://github.com/haoyi-duan/WorldScore) |
-| 2025 | CVPR | [T2V-CompBench: A Comprehensive Benchmark for Compositional Text-to-video Generation](https://cvpr.thecvf.com/virtual/2025/poster/34118) |
-| 2024 | CVPR | [VBench: Comprehensive Benchmark Suite for Video Generative Models](https://cvpr.thecvf.com/virtual/2024/poster/30230) · [Code](https://github.com/Vchitect/VBench) |
-| 2024 | CVPR | [EvalCrafter: Benchmarking and Evaluating Large Video Generation Models](https://cvpr.thecvf.com/virtual/2024/poster/29818) |
-| 2019 | arXiv | [Towards Accurate Generative Models of Video: A New Metric &amp; Challenges](https://arxiv.org/abs/1812.01717) |
+| Dataset or training data | Year | Venue | Paper and resources |
+| --- | --- | --- | --- |
+| Solaris | 2026 | NeurIPS | [Solaris: Building a Multiplayer Video World Model in Minecraft](https://arxiv.org/abs/2602.22208) |
+| SpatialVID | 2026 | CVPR | [SpatialVID: A Large-Scale Video Dataset with Spatial Annotations](https://arxiv.org/abs/2509.09676) |
+| OmniWorld | 2026 | ICLR | [OmniWorld: A Multi-Domain and Multi-Modal Dataset for 4D World Modeling](https://iclr.cc/virtual/2026/poster/10011787) |
+| Sekai2 | 2026 | arXiv | [Sekai2: From World Exploration to Interactive World Modeling](https://arxiv.org/abs/2608.09449) |
+| WorldRover-10M | 2026 | arXiv | [WorldRover: A Scalable Synthetic Video Data Engine for World Exploration with Rich Annotations](https://arxiv.org/abs/2608.15659) |
+| WildWorld | 2026 | ECCV | [WildWorld: A Large-Scale Dataset for Action-Conditioned World Modeling with Explicit State Annotations](https://arxiv.org/abs/2603.23497) |
+| MultiWorld | 2026 | arXiv | [MultiWorld: Scalable Multi-Agent Multi-View Video World Models](https://arxiv.org/abs/2604.18564) |
+| OGameData | 2025 | ICLR | [GameGen-X: Interactive Open-world Game Video Generation](https://iclr.cc/virtual/2025/poster/30764) |
+| GameNGen play logs | 2025 | ICLR | [Diffusion Models Are Real-Time Game Engines](https://iclr.cc/virtual/2025/poster/29770) |
+| Sekai | 2025 | NeurIPS | [Sekai: A Video Dataset towards World Exploration](https://arxiv.org/abs/2506.15675) |
+| DIAMOND play logs | 2024 | NeurIPS | [Diffusion for World Modeling: Visual Details Matter in Atari](https://neurips.cc/virtual/2024/poster/95428) |
+| DL3DV-10K | 2024 | CVPR | [DL3DV-10K: A Large-Scale Scene Dataset for Deep Learning-based 3D Vision](https://cvpr.thecvf.com/virtual/2024/poster/30026) |
+| OpenDV-2K | 2024 | CVPR | [Generalized Predictive Model for Autonomous Driving](https://cvpr.thecvf.com/virtual/2024/poster/30221) |
+| ScanNet++ | 2023 | ICCV | [ScanNet++: A High-Fidelity Dataset of 3D Indoor Scenes](https://doi.org/10.1109/ICCV51070.2023.00008) |
+| VPT | 2022 | NeurIPS | [Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos](https://neurips.cc/virtual/2022/poster/54699) |
+| MineDojo | 2022 | NeurIPS D&amp;B | [MineDojo: Building Open-Ended Embodied Agents with Internet-Scale Knowledge](https://neurips.cc/virtual/2022/poster/55737) · [Code](https://github.com/MineDojo/MineDojo) |
+| nuScenes | 2020 | CVPR | [nuScenes: A Multimodal Dataset for Autonomous Driving](https://doi.org/10.1109/CVPR42600.2020.01164) |
+| Waymo Open Dataset | 2020 | CVPR | [Scalability in Perception for Autonomous Driving: Waymo Open Dataset](https://doi.org/10.1109/CVPR42600.2020.00252) |
+| MineRL | 2019 | IJCAI | [MineRL: A Large-Scale Dataset of Minecraft Demonstrations](https://doi.org/10.24963/ijcai.2019/339) |
+| RealEstate10K | 2018 | TOG | [Stereo magnification: learning view synthesis using multiplane images](https://doi.org/10.1145/3197517.3201323) |
 
 </details>
 
 <details>
-<summary><strong>Editing benchmarks</strong> · 12 references</summary>
+<summary><strong>Video editing</strong> · 21 references</summary>
 
-[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edit-eval)
+[Browse this direction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets&direction=editing)
 
-| Year | Venue | Paper and resources |
-| --- | --- | --- |
-| 2026 | arXiv | [Beyond Rigid: Benchmarking Non-Rigid Video Editing](https://arxiv.org/abs/2601.18340) |
-| 2026 | arXiv | [Precise Editing and Flexible Referencing for Interactable Worlds](https://arxiv.org/abs/2609.34470) |
-| 2026 | arXiv | [VEFX-Bench: A Holistic Benchmark for Generic Video Editing and Visual Effects](https://arxiv.org/abs/2604.16272) |
-| 2026 | arXiv | [OmniEdit-Bench: A Comprehensive Benchmark for Instruction-based Video Editing](https://arxiv.org/abs/2608.05049) |
-| 2026 | ICLR | [IVEBench: Modern Benchmark Suite for Instruction-Guided Video Editing Assessment](https://arxiv.org/abs/2510.11647) |
-| 2025 | ICCV | [FiVE-Bench: A Fine-grained Video Editing Benchmark for Evaluating Emerging Diffusion and Rectified Flow Models](https://iccv.thecvf.com/virtual/2025/poster/601) |
-| 2025 | SIGGRAPH | [VideoPainter: Any-length Video Inpainting and Editing with Plug-and-Play Context Control](https://doi.org/10.1145/3721238.3730673) |
-| 2025 | AAAI | [EditBoard: Towards a Comprehensive Evaluation Benchmark for Text-Based Video Editing Models](https://doi.org/10.1609/aaai.v39i15.33754) |
-| 2025 | AAAI | [VE-Bench: Subjective-Aligned Benchmark Suite for Text-Driven Video Editing Quality Assessment](https://doi.org/10.1609/aaai.v39i7.32763) |
-| 2024 | ECCV | [Video Editing via Factorized Diffusion Distillation](https://eccv.ecva.net/virtual/2024/poster/1251) |
-| 2023 | arXiv | [CVPR 2023 Text Guided Video Editing Competition](https://arxiv.org/abs/2310.16003) |
-| 2017 | CVPRW | [The 2017 DAVIS Challenge on Video Object Segmentation](https://arxiv.org/abs/1704.00675) |
-
-</details>
-
-<details>
-<summary><strong>Dialogue &amp; avatars</strong> · 8 references</summary>
-
-[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=av-eval)
-
-| Year | Venue | Paper and resources |
-| --- | --- | --- |
-| 2026 | arXiv | [FastBench: Can Streaming VLMs Perceive High-Dynamic Real-World Streams?](https://arxiv.org/abs/2610.12427) · [Code](https://github.com/Ashone3/FastBench) |
-| 2026 | arXiv | [VideoFDB: Evaluating Full-Duplex Vision-Speech Capabilities in Conversational Agents](https://arxiv.org/abs/2605.30256) |
-| 2026 | ICASSP | [StreamingBench: Assessing the Gap for MLLMs to Achieve Streaming Video Understanding](https://arxiv.org/abs/2411.03628) |
-| 2026 | arXiv | [InteractionBench: A Real-Time Interaction Benchmark for Streaming Video Systems](https://arxiv.org/abs/2610.05775) |
-| 2026 | ICASSP | [Full-Duplex-Bench v1.5: Evaluating Overlap Handling for Full-Duplex Speech Models](https://arxiv.org/abs/2507.23159) |
-| 2026 | ICML | [τ-Voice: Benchmarking Full-Duplex Voice Agents on Real-World Domains](https://icml.cc/virtual/2026/poster/66590) |
-| 2025 | arXiv | [ProactiveVideoQA: A Comprehensive Benchmark Evaluating Proactive Interactions in Video Large Language Models](https://arxiv.org/abs/2507.09313) |
-| 2025 | CVPR | [OVO-Bench: How Far is Your Video-LLMs from Real-World Online Video Understanding?](https://cvpr.thecvf.com/virtual/2025/poster/33492) · [Code](https://github.com/JoeLeelyf/OVO-Bench) |
+| Dataset or training data | Year | Venue | Paper and resources |
+| --- | --- | --- | --- |
+| Kiwi-RefVIE | 2026 | arXiv | [Kiwi-Edit: Versatile Video Editing via Instruction and Reference Guidance](https://arxiv.org/abs/2603.02175) |
+| CharEdit-50K | 2026 | arXiv | [EditaLive! Unified Character Video Editing for Live Streaming](https://arxiv.org/abs/2608.27123) |
+| EgoEditData | 2026 | CVPR | [EgoEdit: Dataset, Real-Time Streaming Model, and Benchmark for Egocentric Video Editing](https://cvpr.thecvf.com/virtual/2026/poster/39336) |
+| MoviEdit-87K | 2026 | arXiv | [MoviEdit: Long-form Multi-Shot Video Editing Made Easy](https://arxiv.org/abs/2611.02737) |
+| OpenVE-3M | 2026 | ECCV | [OpenVE-3M: A Large-Scale High-Quality Dataset for Instruction-Guided Video Editing](https://arxiv.org/abs/2512.07826) |
+| Ditto-1M | 2026 | CVPR | [Scaling Instruction-Based Video Editing with a High-Quality Synthetic Dataset](https://arxiv.org/abs/2510.15742) |
+| EffectErase | 2026 | CVPR | [EffectErase: Joint Video Object Removal and Insertion for High-Quality Effect Erasing](https://cvpr.thecvf.com/virtual/2026/poster/36965) |
+| Goku-2M | 2026 | ECCV | [Goku: A Million-Scale Universal Dataset and Benchmark for Instruction-Based Video Editing](https://arxiv.org/abs/2606.30599) |
+| CoinVE-200K | 2026 | arXiv | [CoinVE-200K: A Large-Scale High-Quality Dataset for Compositional Instruction-Guided Video Editing](https://arxiv.org/abs/2608.17566) |
+| RefVideo-6M | 2026 | arXiv | [RefVideo-6M: A Reliable Reference-Based Dataset for Instructional Video Editing](https://arxiv.org/abs/2608.26101) |
+| UnicEdit-10M | 2026 | CVPR | [UnicEdit-10M: A Dataset and Benchmark Breaking the Scale-Quality Barrier via Unified Verification for Reasoning-Enriched Edits](https://arxiv.org/abs/2512.02790) |
+| FFP | 2026 | CVPR | [FFP-300K: Scaling First-Frame Propagation for Generalizable Video Editing](https://arxiv.org/abs/2601.01720) |
+| ReCo | 2026 | ICML | [In-Context Generation with Regional Constraints for Instructional Video Editing](https://icml.cc/virtual/2026/poster/63380) |
+| Sparkle | 2026 | NeurIPS D&amp;B | [Sparkle: Realizing Lively Instruction-Guided Video Background Replacement via Decoupled Guidance](https://neurips.cc/virtual/2026/poster/139087) |
+| VOID | 2026 | ECCV | [VOID: Video Object and Interaction Deletion](https://arxiv.org/abs/2604.02296) |
+| VEFX | 2026 | arXiv | [VEFX-Bench: A Holistic Benchmark for Generic Video Editing and Visual Effects](https://arxiv.org/abs/2604.16272) |
+| PhysEdit | 2026 | arXiv | [PhysEditWorld: A Large-Scale Dataset Toward Physics-Editable World Models](https://arxiv.org/abs/2606.26694) |
+| VIVID-10M | 2025 | arXiv | [VIVID-10M: A Dataset and Baseline for Versatile and Interactive Video Local Editing](https://arxiv.org/abs/2411.15260) |
+| Señorita-2M | 2025 | NeurIPS | [Señorita-2M: A High-Quality Instruction-Based Dataset for General Video Editing by Video Specialists](https://neurips.cc/virtual/2025/poster/121657) |
+| InsViE-1M | 2025 | ICCV | [InsViE-1M: Effective Instruction-based Video Editing with Elaborate Dataset Construction](https://iccv.thecvf.com/virtual/2025/poster/134) |
+| InsV2V | 2024 | ICLR | [Consistent Video-to-Video Transfer Using Synthetic Dataset](https://arxiv.org/abs/2311.00213) |
 
 </details>
 
 <details>
-<summary><strong>Embodied evaluation</strong> · 34 references</summary>
+<summary><strong>Streaming perception &amp; interaction</strong> · 7 references</summary>
 
-[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=robot-eval)
+[Browse this direction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets&direction=live)
 
-| Year | Venue | Paper and resources |
-| --- | --- | --- |
-| 2026 | arXiv | [WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](https://arxiv.org/abs/2612.11851) |
-| 2026 | ICML | [RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation](https://arxiv.org/abs/2506.18088) · [Code](https://github.com/RoboTwin-Platform/RoboTwin) |
-| 2026 | ICLR | [RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots](https://iclr.cc/virtual/2026/poster/10006981) |
-| 2026 | RSS | [LIBERO-X: Robustness Litmus for Vision-Language-Action Models](https://arxiv.org/abs/2602.06556) |
-| 2026 | RA-L | [Colosseum V2: Benchmarking Generalization for Vision-Language-Action Models](https://arxiv.org/abs/2605.27759) |
-| 2026 | ICML | [RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies](https://arxiv.org/abs/2603.04639) |
-| 2026 | arXiv | [CLAW: Learning Continuous Latent Action World Models via Adversarial Latent Regularization](https://arxiv.org/abs/2606.04130) |
-| 2026 | ICLR | [World-In-World: World Models in a Closed-Loop World](https://iclr.cc/virtual/2026/poster/10006574) |
-| 2026 | arXiv | [Wow, wo, val! A Comprehensive Embodied World Model Evaluation Turing Test](https://arxiv.org/abs/2601.04137) |
-| 2026 | CVPRW | [RoboWM-Bench: A Benchmark for Evaluating World Models in Robotic Manipulation](https://arxiv.org/abs/2604.19092) |
-| 2026 | RSS | [PolaRiS: Scalable Real-to-Sim Evaluations for Generalist Robot Policies](https://arxiv.org/abs/2512.16881) |
-| 2026 | arXiv | [RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies](https://arxiv.org/abs/2607.04434) |
-| 2026 | ICLR | [WorldGym: World Model as An Environment for Policy Evaluation](https://arxiv.org/abs/2506.00613) |
-| 2026 | AI Open | [WorldArena: A unified benchmark for evaluating perception and functional utility of embodied world models](https://arxiv.org/abs/2602.08971) |
-| 2026 | arXiv | [WorldArena 2.0: Extending Embodied World Model Benchmarking on Modality, Functionality and Platform](https://arxiv.org/abs/2605.17912) |
-| 2026 | ICLR | [Ctrl-World: A Controllable Generative World Model for Robot Manipulation](https://iclr.cc/virtual/2026/poster/10011332) |
-| 2026 | arXiv | [SC3-Eval: Evaluating Robot Foundation Models via Self-Consistent Video Generation](https://arxiv.org/abs/2606.18610) |
-| 2026 | arXiv | [ManipArena: Comprehensive Real-world Evaluation of Reasoning-Oriented Generalist Robot Manipulation](https://arxiv.org/abs/2603.28545) |
-| 2025 | arXiv | [WorldEval: World Model as Real-World Robot Policies Evaluator](https://arxiv.org/abs/2505.19017) |
-| 2025 | CoRL | [RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies](https://proceedings.mlr.press/v305/atreya25a.html) |
-| 2025 | CoRL | [AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World](https://proceedings.mlr.press/v305/zhou25a.html) |
-| 2025 | arXiv | [ManiSkill3: GPU Parallelized Robotics Simulation and Rendering for Generalizable Embodied AI](https://arxiv.org/abs/2410.00425) |
-| 2025 | ICLR | [OGBench: Benchmarking Offline Goal-Conditioned RL](https://arxiv.org/abs/2410.20092) · [Code](https://github.com/seohongpark/ogbench) |
-| 2025 | ICML | [WorldSimBench: Towards Video Generation Models as World Simulators](https://arxiv.org/abs/2410.18072) |
-| 2025 | BMVC | [EWMBench: Evaluating Scene, Motion, and Semantic Quality in Embodied World Models](https://bmvc2025.bmva.org/proceedings/736/) |
-| 2024 | CoRL | [Evaluating Real-World Robot Manipulation Policies in Simulation](https://proceedings.mlr.press/v270/li25c.html) |
-| 2024 | NeurIPS | [iVideoGPT: Interactive VideoGPTs are Scalable World Models](https://arxiv.org/abs/2405.15223) |
-| 2023 | ICLR | [A Control-Centric Benchmark for Video Prediction](https://arxiv.org/abs/2304.13723) |
-| 2023 | NeurIPS | [LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning](https://neurips.cc/virtual/2023/poster/73415) · [Code](https://github.com/Lifelong-Robot-Learning/LIBERO) |
-| 2022 | RA-L | [CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks](https://doi.org/10.1109/LRA.2022.3180108) · [Code](https://github.com/mees/calvin) |
-| 2022 | CoRL | [BEHAVIOR-1K: A Benchmark for Embodied AI with 1,000 Everyday Activities and Realistic Simulation](https://proceedings.mlr.press/v205/li23a.html) |
-| 2021 | CoRL | [What Matters in Learning from Offline Human Demonstrations for Robot Manipulation](https://proceedings.mlr.press/v164/mandlekar22a.html) |
-| 2020 | RA-L | [RLBench: The Robot Learning Benchmark &amp; Learning Environment](https://doi.org/10.1109/LRA.2020.2974707) · [Code](https://github.com/stepjam/RLBench) |
-| 2019 | CoRL | [Meta-World: A Benchmark and Evaluation for Multi-Task and Meta Reinforcement Learning](https://proceedings.mlr.press/v100/yu20a.html) · [Code](https://github.com/Farama-Foundation/Metaworld) |
+| Dataset or training data | Year | Venue | Paper and resources |
+| --- | --- | --- | --- |
+| Higgs Duplex training streams | 2026 | Boson AI | [Higgs Realtime Duplex: Face to Face, Working in the Background](https://www.boson.ai/blog/higgs-realtime-duplex) |
+| StreamForce trajectories | 2026 | SIGGRAPH Asia | [Streaming Video Generation with Streaming Force Control](https://arxiv.org/abs/2606.07508) |
+| EyeWO | 2025 | NeurIPS | [Eyes Wide Open: Ego Proactive Video-LLM for Streaming Video](https://neurips.cc/virtual/2025/poster/120140) |
+| Live-CC-5M | 2025 | CVPR | [LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale](https://cvpr.thecvf.com/virtual/2025/poster/33157) |
+| Force Prompting pairs | 2025 | NeurIPS | [Force Prompting: Video Generation Models Can Learn And Generalize Physics-based Control Signals](https://arxiv.org/abs/2505.19386) |
+| VideoLLM-online | 2024 | CVPR | [VideoLLM-online: Online Video Large Language Model for Streaming Video](https://cvpr.thecvf.com/virtual/2024/poster/29835) |
+| Moshi speech streams | 2024 | arXiv | [Moshi: a speech-text foundation model for real-time dialogue](https://arxiv.org/abs/2410.00037) · [Code](https://github.com/kyutai-labs/moshi) |
+
+</details>
+
+<details>
+<summary><strong>Digital humans</strong> · 10 references</summary>
+
+[Browse this direction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets&direction=avatars)
+
+| Dataset or training data | Year | Venue | Paper and resources |
+| --- | --- | --- | --- |
+| StreamAvatar | 2026 | CVPR | [StreamAvatar: Streaming Diffusion Models for Real-Time Interactive Human Avatars](https://arxiv.org/abs/2512.22065) |
+| DyStream | 2026 | arXiv | [DyStream: Streaming Dyadic Talking Heads Generation via Flow Matching-based Autoregressive Model](https://arxiv.org/abs/2512.24408) |
+| EMTD | 2025 | CVPR | [EchoMimicV2: Towards Striking, Simplified, and Semi-Body Human Animation](https://cvpr.thecvf.com/virtual/2025/poster/34099) |
+| INFP | 2025 | CVPR | [INFP: Audio-Driven Interactive Head Generation in Dyadic Conversations](https://cvpr.thecvf.com/virtual/2025/poster/33977) |
+| CelebV-Text | 2023 | CVPR | [CelebV-Text: A Large-Scale Facial Text-Video Dataset](https://cvpr.thecvf.com/virtual/2023/poster/22754) |
+| CelebV-HQ | 2022 | ECCV | [CelebV-HQ: A Large-Scale Video Facial Attributes Dataset](https://doi.org/10.1007/978-3-031-20071-7_38) |
+| ViCo | 2022 | ECCV | [Responsive Listening Head Generation: A Benchmark Dataset and Baseline](https://doi.org/10.1007/978-3-031-19839-7_8) |
+| HDTF | 2021 | CVPR | [Flow-Guided One-Shot Talking Face Generation With a High-Resolution Audio-Visual Dataset](https://doi.org/10.1109/CVPR46437.2021.00366) |
+| MEAD | 2020 | ECCV | [MEAD: A Large-Scale Audio-Visual Dataset for Emotional Talking-Face Generation](https://doi.org/10.1007/978-3-030-58589-1_42) |
+| VoxCeleb2 | 2018 | Interspeech | [VoxCeleb2: Deep Speaker Recognition](https://doi.org/10.21437/Interspeech.2018-1929) |
+
+</details>
+
+<details>
+<summary><strong>Embodied AI</strong> · 24 references</summary>
+
+[Browse this direction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets&direction=embodied)
+
+| Dataset or training data | Year | Venue | Paper and resources |
+| --- | --- | --- | --- |
+| DreamDojo-HV | 2026 | ICML | [DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos](https://arxiv.org/abs/2602.06949) |
+| World-VLA-Loop failure rollouts | 2026 | arXiv | [World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy](https://arxiv.org/abs/2602.06508) |
+| Reforge | 2026 | arXiv | [Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures](https://arxiv.org/abs/2611.33925) |
+| AgiBot World | 2026 | arXiv | [AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems](https://arxiv.org/abs/2503.06669) |
+| RoboCOIN | 2026 | arXiv | [RoboCOIN: An Open-Sourced Bimanual Robotic Data Collection for Integrated Manipulation](https://arxiv.org/abs/2511.17441) |
+| RoboMIND 2.0 | 2026 | arXiv | [RoboMIND 2.0: A Multimodal, Bimanual Mobile Manipulation Dataset for Generalizable Embodied Intelligence](https://arxiv.org/abs/2512.24653) |
+| Open-H | 2026 | arXiv | [Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics](https://arxiv.org/abs/2604.21017) |
+| EgoDex | 2026 | ICLR | [EgoDex: Learning Dexterous Manipulation from Large-Scale Egocentric Video](https://arxiv.org/abs/2505.11709) |
+| EgoScale | 2026 | CoRL | [EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data](https://arxiv.org/abs/2602.16710) |
+| InternData-A1 | 2026 | CVPR | [InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy](https://arxiv.org/abs/2511.16651) |
+| X2Real | 2026 | arXiv | [X2Real: an eXtensive simulation benchmark for real-world generalist policies](https://arxiv.org/abs/2609.27449) |
+| RoboMIND | 2025 | RSS | [RoboMIND: Benchmark on Multi-embodiment Intelligence Normative Data for Robot Manipulation](https://arxiv.org/abs/2412.13877) |
+| Ego4D | 2025 | TPAMI | [Ego4D: Around the World in 3,600 Hours of Egocentric Video](https://doi.org/10.1109/tpami.2024.3381075) · [Code](https://github.com/facebookresearch/Ego4d) |
+| GigaWorld-0 | 2025 | arXiv | [GigaWorld-0: World Models as Data Engine to Empower Embodied AI](https://arxiv.org/abs/2511.19861) |
+| Ego-Exo4D | 2025 | IJCV | [Ego-Exo4D: Understanding Skilled Human Activity from First- and Third-Person Perspectives](https://doi.org/10.1007/s11263-025-02557-6) |
+| RH20T | 2024 | ICRA | [RH20T: A Comprehensive Robotic Dataset for Learning Diverse Skills in One-Shot](https://doi.org/10.1109/ICRA57147.2024.10611615) |
+| Open X-Embodiment | 2024 | ICRA | [Open X-Embodiment: Robotic Learning Datasets and RT-X Models](https://doi.org/10.1109/icra57147.2024.10611477) · [Code](https://github.com/google-deepmind/open_x_embodiment) |
+| DROID | 2024 | RSS | [DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset](https://doi.org/10.15607/RSS.2024.XX.120) |
+| UMI | 2024 | RSS | [Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots](https://doi.org/10.15607/RSS.2024.XX.045) |
+| RT-1 | 2023 | RSS | [RT-1: Robotics Transformer for Real-World Control at Scale](https://doi.org/10.15607/RSS.2023.XIX.025) |
+| BridgeData V2 | 2023 | CoRL | [BridgeData V2: A Dataset for Robot Learning at Scale](https://proceedings.mlr.press/v229/walke23a.html) |
+| EPIC-100 | 2022 | IJCV | [Rescaling Egocentric Vision: Collection, Pipeline and Challenges for EPIC-KITCHENS-100](https://doi.org/10.1007/s11263-021-01531-2) |
+| RoboNet | 2019 | CoRL | [RoboNet: Large-Scale Multi-Robot Learning](https://proceedings.mlr.press/v100/dasari20a.html) |
+| Something-Something V2 | 2017 | ICCV | [The “Something Something” Video Database for Learning and Evaluating Visual Common Sense](https://doi.org/10.1109/ICCV.2017.622) |
+
+</details>
+
+#### Benchmarks
+
+[Browse 115 references](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks) on benchmarks, metrics and evaluation protocols by research area.
+
+<details>
+<summary><strong>Video generation</strong> · 14 references</summary>
+
+[Browse this direction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks&direction=video)
+
+| Benchmark or protocol | Year | Venue | Paper and resources |
+| --- | --- | --- | --- |
+| StreamEval | 2026 | arXiv | [StreamEval: Evaluating Interactive Streaming Video Generation Models](https://arxiv.org/abs/2610.28402) |
+| VisionReward | 2026 | AAAI | [VisionReward: Fine-Grained Multi-Dimensional Human Preference Learning for Image and Video Generation](https://arxiv.org/abs/2412.21059) |
+| Physics-IQ | 2026 | WACV | [Do generative video models understand physical principles?](https://doi.org/10.1109/WACV61042.2026.00099) |
+| VideoPhy-2 | 2026 | ICLR | [VideoPhy-2: A Challenging Action-Centric Physical Commonsense Evaluation in Video Generation](https://arxiv.org/abs/2503.06800) |
+| PAI | 2026 | CVPR | [PAI-Bench: A Comprehensive Benchmark For Physical AI](https://cvpr.thecvf.com/virtual/2026/poster/38430) |
+| PVBench | 2026 | arXiv | [PVBench: Quantifying Physical Plausibility in Video Generation with Object-Level Physical Measurements](https://arxiv.org/abs/2610.26711) |
+| VBench-Long (VBench++) | 2026 | TPAMI | [VBench++: Comprehensive and Versatile Benchmark Suite for Video Generative Models](https://arxiv.org/abs/2411.13503) · [Code](https://github.com/Vchitect/VBench) |
+| StreamAV-Bench | 2026 | arXiv | [StreamAV-Bench: A Comprehensive Benchmark for Streaming Audio-Video Generation](https://arxiv.org/abs/2608.26336) |
+| VBench-2.0 | 2025 | arXiv | [VBench-2.0: Advancing Video Generation Benchmark Suite for Intrinsic Faithfulness](https://arxiv.org/abs/2503.21755) |
+| Movie Gen Bench | 2025 | arXiv | [Movie Gen: A Cast of Media Foundation Models](https://arxiv.org/abs/2410.13720) |
+| T2V-CompBench | 2025 | CVPR | [T2V-CompBench: A Comprehensive Benchmark for Compositional Text-to-video Generation](https://cvpr.thecvf.com/virtual/2025/poster/34118) |
+| VBench | 2024 | CVPR | [VBench: Comprehensive Benchmark Suite for Video Generative Models](https://cvpr.thecvf.com/virtual/2024/poster/30230) · [Code](https://github.com/Vchitect/VBench) |
+| EvalCrafter | 2024 | CVPR | [EvalCrafter: Benchmarking and Evaluating Large Video Generation Models](https://cvpr.thecvf.com/virtual/2024/poster/29818) |
+| FVD | 2019 | arXiv | [Towards Accurate Generative Models of Video: A New Metric &amp; Challenges](https://arxiv.org/abs/1812.01717) |
+
+</details>
+
+<details>
+<summary><strong>World models &amp; gaming</strong> · 17 references</summary>
+
+[Browse this direction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks&direction=worlds)
+
+| Benchmark or protocol | Year | Venue | Paper and resources |
+| --- | --- | --- | --- |
+| WorldRoamBench | 2026 | arXiv | [WorldRoamBench: An Open-World Benchmark for Long-Horizon Stability of Interactive World Models](https://arxiv.org/abs/2606.31672) |
+| WorldProbe | 2026 | arXiv | [WorldProbe: When Video World Models Fall Apart under Long-Horizon Spatial Exploration](https://arxiv.org/abs/2610.39721) |
+| PlayWorld | 2026 | arXiv | [PlayWorld: Benchmarking World Models with Agent Players over Long-Horizon Objectives](https://arxiv.org/abs/2608.13552) · [Code](https://github.com/hku-sail/PlayWorld) |
+| WorldBench | 2026 | arXiv | [WorldBench: Benchmarking Physical Understanding of World Models by Isolating Physics Concepts](https://arxiv.org/abs/2601.21282) |
+| DrivingGen | 2026 | ICLR | [DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous Driving](https://arxiv.org/abs/2601.01528) |
+| MIND | 2026 | arXiv | [MIND: Benchmarking Memory Consistency and Action Control in World Models](https://arxiv.org/abs/2602.08025) · [Code](https://github.com/CSU-JPG/MIND) |
+| WorldMark | 2026 | arXiv | [WorldMark: A Unified Benchmark Suite for Interactive Video World Models](https://arxiv.org/abs/2604.21686) |
+| iWorld-Bench | 2026 | ICML | [iWorld-Bench: A Benchmark for Interactive World Models with a Unified Action Generation Framework](https://icml.cc/virtual/2026/poster/63894) |
+| WBench | 2026 | arXiv | [WBench: A Comprehensive Multi-turn Benchmark for Interactive Video World Model Evaluation](https://arxiv.org/abs/2605.25874) · [Code](https://github.com/meituan-longcat/WBench) |
+| ViewBench | 2026 | ICLR Workshop | [Consistent Video World Model with Geometry-Aware Rotary Position Embedding](https://arxiv.org/abs/2602.07854) |
+| MBench | 2026 | arXiv | [MBench: A Comprehensive Benchmark on Memory Capability for Video World Models](https://arxiv.org/abs/2606.00793) |
+| StEvo-Bench | 2026 | ECCV | [Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models](https://arxiv.org/abs/2603.13215) |
+| WorldMemBench | 2026 | arXiv | [WorldMemBench: A Comprehensive Benchmark for Memory of Video World Models](https://arxiv.org/abs/2610.19063) |
+| WanderBench | 2026 | arXiv | [WanderBench: Can World Models Explore Dynamic Worlds from Video?](https://arxiv.org/abs/2611.12557) |
+| Omni-WorldBench | 2026 | arXiv | [Omni-WorldBench: Towards a Comprehensive Interaction-Centric Evaluation for World Models](https://arxiv.org/abs/2603.22212) |
+| WorldExam | 2026 | arXiv | [WorldExam: Benchmarking World Models from Apparent Appearance to Inherent Reactivity](https://arxiv.org/abs/2608.02603) |
+| WorldScore | 2025 | ICCV | [WorldScore: A Unified Evaluation Benchmark for World Generation](https://iccv.thecvf.com/virtual/2025/poster/169) · [Code](https://github.com/haoyi-duan/WorldScore) |
+
+</details>
+
+<details>
+<summary><strong>Video editing</strong> · 25 references</summary>
+
+[Browse this direction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks&direction=editing)
+
+| Benchmark or protocol | Year | Venue | Paper and resources |
+| --- | --- | --- | --- |
+| LongV2VBench | 2026 | arXiv | [JoyAI-Video-Edit: Real-Time Open-Ended Video Editing with Autoregressive Diffusion](https://arxiv.org/abs/2608.03974) |
+| EditVerseBench | 2026 | ICLR | [EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning](https://arxiv.org/abs/2509.20360) |
+| RefVIE-Bench | 2026 | arXiv | [Kiwi-Edit: Versatile Video Editing via Instruction and Reference Guidance](https://arxiv.org/abs/2603.02175) |
+| V2VCamPose | 2026 | arXiv | [EditStream: A Unified Autoregressive Framework for Interactive Video Generation and Editing](https://arxiv.org/abs/2608.21424) |
+| CharEdit | 2026 | arXiv | [EditaLive! Unified Character Video Editing for Live Streaming](https://arxiv.org/abs/2608.27123) |
+| AR-Edit | 2026 | NeurIPS | [AR-Edit: Training-Free Autoregressive Video Editing without Inversion](https://arxiv.org/abs/2611.09795) |
+| LiveEdit | 2026 | ECCV | [LiveEdit: Towards Real-Time Diffusion-Based Streaming Video Editing](https://eccv.ecva.net/virtual/2026/poster/4792) |
+| EgoEditBench | 2026 | CVPR | [EgoEdit: Dataset, Real-Time Streaming Model, and Benchmark for Egocentric Video Editing](https://cvpr.thecvf.com/virtual/2026/poster/39336) |
+| NRVBench | 2026 | arXiv | [Beyond Rigid: Benchmarking Non-Rigid Video Editing](https://arxiv.org/abs/2601.18340) |
+| MoviEdit-Bench | 2026 | arXiv | [MoviEdit: Long-form Multi-Shot Video Editing Made Easy](https://arxiv.org/abs/2611.02737) |
+| WBench-Edit | 2026 | arXiv | [Precise Editing and Flexible Referencing for Interactable Worlds](https://arxiv.org/abs/2609.34470) |
+| OpenVE-Bench | 2026 | ECCV | [OpenVE-3M: A Large-Scale High-Quality Dataset for Instruction-Guided Video Editing](https://arxiv.org/abs/2512.07826) |
+| Goku-Bench | 2026 | ECCV | [Goku: A Million-Scale Universal Dataset and Benchmark for Instruction-Based Video Editing](https://arxiv.org/abs/2606.30599) |
+| CoinVE | 2026 | arXiv | [CoinVE-200K: A Large-Scale High-Quality Dataset for Compositional Instruction-Guided Video Editing](https://arxiv.org/abs/2608.17566) |
+| Sparkle-Bench | 2026 | NeurIPS D&amp;B | [Sparkle: Realizing Lively Instruction-Guided Video Background Replacement via Decoupled Guidance](https://neurips.cc/virtual/2026/poster/139087) |
+| VEFX-Bench | 2026 | arXiv | [VEFX-Bench: A Holistic Benchmark for Generic Video Editing and Visual Effects](https://arxiv.org/abs/2604.16272) |
+| OmniEdit-Bench | 2026 | arXiv | [OmniEdit-Bench: A Comprehensive Benchmark for Instruction-based Video Editing](https://arxiv.org/abs/2608.05049) |
+| IVEBench | 2026 | ICLR | [IVEBench: Modern Benchmark Suite for Instruction-Guided Video Editing Assessment](https://arxiv.org/abs/2510.11647) |
+| FiVE-Bench | 2025 | ICCV | [FiVE-Bench: A Fine-grained Video Editing Benchmark for Evaluating Emerging Diffusion and Rectified Flow Models](https://iccv.thecvf.com/virtual/2025/poster/601) |
+| VideoPainter evaluation | 2025 | SIGGRAPH | [VideoPainter: Any-length Video Inpainting and Editing with Plug-and-Play Context Control](https://doi.org/10.1145/3721238.3730673) |
+| EditBoard | 2025 | AAAI | [EditBoard: Towards a Comprehensive Evaluation Benchmark for Text-Based Video Editing Models](https://doi.org/10.1609/aaai.v39i15.33754) |
+| VE-Bench | 2025 | AAAI | [VE-Bench: Subjective-Aligned Benchmark Suite for Text-Driven Video Editing Quality Assessment](https://doi.org/10.1609/aaai.v39i7.32763) |
+| TGVE+ | 2024 | ECCV | [Video Editing via Factorized Diffusion Distillation](https://eccv.ecva.net/virtual/2024/poster/1251) |
+| TGVE | 2023 | arXiv | [CVPR 2023 Text Guided Video Editing Competition](https://arxiv.org/abs/2310.16003) |
+| DAVIS | 2017 | CVPRW | [The 2017 DAVIS Challenge on Video Object Segmentation](https://arxiv.org/abs/1704.00675) |
+
+</details>
+
+<details>
+<summary><strong>Streaming perception &amp; interaction</strong> · 9 references</summary>
+
+[Browse this direction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks&direction=live)
+
+| Benchmark or protocol | Year | Venue | Paper and resources |
+| --- | --- | --- | --- |
+| FastBench | 2026 | arXiv | [FastBench: Can Streaming VLMs Perceive High-Dynamic Real-World Streams?](https://arxiv.org/abs/2610.12427) · [Code](https://github.com/Ashone3/FastBench) |
+| VideoFDB | 2026 | arXiv | [VideoFDB: Evaluating Full-Duplex Vision-Speech Capabilities in Conversational Agents](https://arxiv.org/abs/2605.30256) |
+| StreamingBench | 2026 | ICASSP | [StreamingBench: Assessing the Gap for MLLMs to Achieve Streaming Video Understanding](https://arxiv.org/abs/2411.03628) |
+| InteractionBench | 2026 | arXiv | [InteractionBench: A Real-Time Interaction Benchmark for Streaming Video Systems](https://arxiv.org/abs/2610.05775) |
+| Full-Duplex-Bench v1.5 | 2026 | ICASSP | [Full-Duplex-Bench v1.5: Evaluating Overlap Handling for Full-Duplex Speech Models](https://arxiv.org/abs/2507.23159) |
+| τ-Voice | 2026 | ICML | [τ-Voice: Benchmarking Full-Duplex Voice Agents on Real-World Domains](https://icml.cc/virtual/2026/poster/66590) |
+| LiveSports-3K | 2025 | CVPR | [LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale](https://cvpr.thecvf.com/virtual/2025/poster/33157) |
+| ProactiveVideoQA | 2025 | arXiv | [ProactiveVideoQA: A Comprehensive Benchmark Evaluating Proactive Interactions in Video Large Language Models](https://arxiv.org/abs/2507.09313) |
+| OVO-Bench | 2025 | CVPR | [OVO-Bench: How Far is Your Video-LLMs from Real-World Online Video Understanding?](https://cvpr.thecvf.com/virtual/2025/poster/33492) · [Code](https://github.com/JoeLeelyf/OVO-Bench) |
+
+</details>
+
+<details>
+<summary><strong>Digital humans</strong> · 9 references</summary>
+
+[Browse this direction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks&direction=avatars)
+
+| Benchmark or protocol | Year | Venue | Paper and resources |
+| --- | --- | --- | --- |
+| Avatar Forcing | 2026 | CVPR | [Avatar Forcing: Real-Time Interactive Head Avatar Generation for Natural Conversation](https://arxiv.org/abs/2601.00664) |
+| LiveAvatar | 2026 | ECCV | [Live Avatar: Streaming Real-time Audio-Driven Avatar Generation with Infinite Length](https://eccv.ecva.net/virtual/2026/poster/4171) |
+| StreamAvatar | 2026 | CVPR | [StreamAvatar: Streaming Diffusion Models for Real-Time Interactive Human Avatars](https://arxiv.org/abs/2512.22065) |
+| DyStream | 2026 | arXiv | [DyStream: Streaming Dyadic Talking Heads Generation via Flow Matching-based Autoregressive Model](https://arxiv.org/abs/2512.24408) |
+| EMTD | 2025 | CVPR | [EchoMimicV2: Towards Striking, Simplified, and Semi-Body Human Animation](https://cvpr.thecvf.com/virtual/2025/poster/34099) |
+| INFP | 2025 | CVPR | [INFP: Audio-Driven Interactive Head Generation in Dyadic Conversations](https://cvpr.thecvf.com/virtual/2025/poster/33977) |
+| ViCo | 2022 | ECCV | [Responsive Listening Head Generation: A Benchmark Dataset and Baseline](https://doi.org/10.1007/978-3-031-19839-7_8) |
+| HDTF | 2021 | CVPR | [Flow-Guided One-Shot Talking Face Generation With a High-Resolution Audio-Visual Dataset](https://doi.org/10.1109/CVPR46437.2021.00366) |
+| LSE-C / LSE-D | 2020 | ACM MM | [A Lip Sync Expert Is All You Need for Speech to Lip Generation In the Wild](https://doi.org/10.1145/3394171.3413532) |
+
+</details>
+
+<details>
+<summary><strong>Embodied AI</strong> · 41 references</summary>
+
+[Browse this direction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks&direction=embodied)
+
+| Benchmark or protocol | Year | Venue | Paper and resources |
+| --- | --- | --- | --- |
+| DreamZero timing protocol | 2026 | CoRL | [World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922) |
+| Streaming-WAM timing protocol | 2026 | arXiv | [Streaming-WAM: Action-Conditioned World-Action Model for Asynchronous Robot Manipulation](https://arxiv.org/abs/2609.28927) |
+| RealtimeWAM timing protocol | 2026 | arXiv | [RealtimeWAM: One-Step Asynchronous World Action Models](https://arxiv.org/abs/2610.06617) |
+| Fast-WAM timing protocol | 2026 | NeurIPS | [Fast-WAM: Do World Action Models Need Test-time Future Imagination?](https://arxiv.org/abs/2603.16666) |
+| DreamDojo evaluation | 2026 | ICML | [DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos](https://arxiv.org/abs/2602.06949) |
+| World-VLA-Loop evaluation | 2026 | arXiv | [World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy](https://arxiv.org/abs/2602.06508) |
+| WorldTruth | 2026 | arXiv | [WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](https://arxiv.org/abs/2612.11851) |
+| X2Real | 2026 | arXiv | [X2Real: an eXtensive simulation benchmark for real-world generalist policies](https://arxiv.org/abs/2609.27449) |
+| RoboTwin 2.0 | 2026 | ICML | [RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation](https://arxiv.org/abs/2506.18088) · [Code](https://github.com/RoboTwin-Platform/RoboTwin) |
+| RoboCasa365 | 2026 | ICLR | [RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots](https://iclr.cc/virtual/2026/poster/10006981) |
+| LIBERO-X | 2026 | RSS | [LIBERO-X: Robustness Litmus for Vision-Language-Action Models](https://arxiv.org/abs/2602.06556) |
+| Colosseum V2 | 2026 | RA-L | [Colosseum V2: Benchmarking Generalization for Vision-Language-Action Models](https://arxiv.org/abs/2605.27759) |
+| RoboMME | 2026 | ICML | [RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies](https://arxiv.org/abs/2603.04639) |
+| CLAW evaluation | 2026 | arXiv | [CLAW: Learning Continuous Latent Action World Models via Adversarial Latent Regularization](https://arxiv.org/abs/2606.04130) |
+| World-In-World | 2026 | ICLR | [World-In-World: World Models in a Closed-Loop World](https://iclr.cc/virtual/2026/poster/10006574) |
+| WoW-Eval | 2026 | arXiv | [Wow, wo, val! A Comprehensive Embodied World Model Evaluation Turing Test](https://arxiv.org/abs/2601.04137) |
+| RoboWM-Bench | 2026 | CVPRW | [RoboWM-Bench: A Benchmark for Evaluating World Models in Robotic Manipulation](https://arxiv.org/abs/2604.19092) |
+| PolaRiS | 2026 | RSS | [PolaRiS: Scalable Real-to-Sim Evaluations for Generalist Robot Policies](https://arxiv.org/abs/2512.16881) |
+| RoboDojo | 2026 | arXiv | [RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies](https://arxiv.org/abs/2607.04434) |
+| WorldGym | 2026 | ICLR | [WorldGym: World Model as An Environment for Policy Evaluation](https://arxiv.org/abs/2506.00613) |
+| WorldArena | 2026 | AI Open | [WorldArena: A unified benchmark for evaluating perception and functional utility of embodied world models](https://arxiv.org/abs/2602.08971) |
+| WorldArena 2.0 | 2026 | arXiv | [WorldArena 2.0: Extending Embodied World Model Benchmarking on Modality, Functionality and Platform](https://arxiv.org/abs/2605.17912) |
+| Ctrl-World | 2026 | ICLR | [Ctrl-World: A Controllable Generative World Model for Robot Manipulation](https://iclr.cc/virtual/2026/poster/10011332) |
+| SC3-Eval | 2026 | arXiv | [SC3-Eval: Evaluating Robot Foundation Models via Self-Consistent Video Generation](https://arxiv.org/abs/2606.18610) |
+| ManipArena | 2026 | arXiv | [ManipArena: Comprehensive Real-world Evaluation of Reasoning-Oriented Generalist Robot Manipulation](https://arxiv.org/abs/2603.28545) |
+| WorldEval | 2025 | arXiv | [WorldEval: World Model as Real-World Robot Policies Evaluator](https://arxiv.org/abs/2505.19017) |
+| RoboArena | 2025 | CoRL | [RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies](https://proceedings.mlr.press/v305/atreya25a.html) |
+| AutoEval | 2025 | CoRL | [AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World](https://proceedings.mlr.press/v305/zhou25a.html) |
+| ManiSkill3 | 2025 | arXiv | [ManiSkill3: GPU Parallelized Robotics Simulation and Rendering for Generalizable Embodied AI](https://arxiv.org/abs/2410.00425) |
+| OGBench | 2025 | ICLR | [OGBench: Benchmarking Offline Goal-Conditioned RL](https://arxiv.org/abs/2410.20092) · [Code](https://github.com/seohongpark/ogbench) |
+| WorldSimBench | 2025 | ICML | [WorldSimBench: Towards Video Generation Models as World Simulators](https://arxiv.org/abs/2410.18072) |
+| EWMBench | 2025 | BMVC | [EWMBench: Evaluating Scene, Motion, and Semantic Quality in Embodied World Models](https://bmvc2025.bmva.org/proceedings/736/) |
+| SimplerEnv | 2024 | CoRL | [Evaluating Real-World Robot Manipulation Policies in Simulation](https://proceedings.mlr.press/v270/li25c.html) |
+| iVideoGPT evaluation | 2024 | NeurIPS | [iVideoGPT: Interactive VideoGPTs are Scalable World Models](https://arxiv.org/abs/2405.15223) |
+| VP² | 2023 | ICLR | [A Control-Centric Benchmark for Video Prediction](https://arxiv.org/abs/2304.13723) |
+| LIBERO | 2023 | NeurIPS | [LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning](https://neurips.cc/virtual/2023/poster/73415) · [Code](https://github.com/Lifelong-Robot-Learning/LIBERO) |
+| CALVIN | 2022 | RA-L | [CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks](https://doi.org/10.1109/LRA.2022.3180108) · [Code](https://github.com/mees/calvin) |
+| BEHAVIOR-1K | 2022 | CoRL | [BEHAVIOR-1K: A Benchmark for Embodied AI with 1,000 Everyday Activities and Realistic Simulation](https://proceedings.mlr.press/v205/li23a.html) |
+| Robomimic | 2021 | CoRL | [What Matters in Learning from Offline Human Demonstrations for Robot Manipulation](https://proceedings.mlr.press/v164/mandlekar22a.html) |
+| RLBench | 2020 | RA-L | [RLBench: The Robot Learning Benchmark &amp; Learning Environment](https://doi.org/10.1109/LRA.2020.2974707) · [Code](https://github.com/stepjam/RLBench) |
+| Meta-World | 2019 | CoRL | [Meta-World: A Benchmark and Evaluation for Multi-Task and Meta Reinforcement Learning](https://proceedings.mlr.press/v100/yu20a.html) · [Code](https://github.com/Farama-Foundation/Metaworld) |
 
 </details>
 
@@ -747,7 +880,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 
 ## Contributing
 
-Please [open an issue](https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. Then run `node scripts/generate.mjs` to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
+Please [open an issue](https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. For datasets or benchmarks, include the research direction and the resource name for each role. Then run `node scripts/generate.mjs` to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
 
 ## Acknowledgments
 

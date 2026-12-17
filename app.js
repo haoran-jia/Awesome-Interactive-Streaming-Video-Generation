@@ -7,10 +7,12 @@ const icon = name => `<svg aria-hidden="true"><use href="#${name}"/></svg>`
 const {groups, papers} = survey
 const topics = Object.assign({}, ...groups.map(g=>g.topics))
 const palettes = groups.map(g => $('#stage-'+g.id))
-const groupOf = topic => groups.find(g=>g.id===topic || Object.hasOwn(g.topics,topic) || (topic==='benchmarks' && g.id==='evaluation'))
+const groupOf = topic => groups.find(g=>g.id===topic || Object.hasOwn(g.topics,topic))
+const resources = groupOf('datasets')
+const allDirections = Object.entries(resources.directions)
 const tone = topic => palettes[groups.indexOf(groupOf(topic))].getAttribute('color')
 const normalize = s => s.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,'')
-const index = papers.map(p=>[p.title,...p.authors,p.venue,p.year,p.id,p.url,...(p.aliases||[]),...p.topics.map(t=>topics[t])].map(v=>normalize(String(v))).join(' '))
+const index = papers.map(p=>[p.title,...p.authors,p.venue,p.year,p.id,p.url,...(p.aliases||[]),...Object.values(p.resources||{}),resources.directions[p.direction]||"",...p.topics.map(t=>topics[t])].map(v=>normalize(String(v))).join(' '))
 const years = [...new Set(papers.map(p=>p.year))].sort((a,b)=>b-a)
 for (const year of years) $('#year').add(new Option(year,year))
 const size = 12
@@ -75,10 +77,9 @@ $('#copy-bib').onclick=async()=>{
   clearTimeout(timer)
   timer=setTimeout(()=>label.textContent='Copy BibTeX',2000)
 }
-function subgroups(g){
+function subgroups(g,allLabel){
   const options=Object.entries(g.topics)
-  if(g.id==='evaluation') options.splice(1,0,['benchmarks','All benchmarks'])
-  return options
+  return g===resources?options:[[g.id,allLabel],...options]
 }
 $('#mobile-diagram').innerHTML=groups.map((g,i)=>{
   const stage=palettes[i]
@@ -86,17 +87,16 @@ $('#mobile-diagram').innerHTML=groups.map((g,i)=>{
   if(stage.querySelectorAll('a').length===1){
     return `<a href="${path(g.id)}" data-topic="${g.id}" style="--tone:${tone(g.id)}">${label}</a>`
   }
-  const links=[[g.id,'View all'],...subgroups(g)].map(([id,title])=>`<a href="${path(id)}" data-topic="${id}">${esc(title)}</a>`).join('')
+  const links=subgroups(g,'View all').map(([id,title])=>`<a href="${path(id)}" data-topic="${id}">${esc(title)}</a>`).join('')
   return `<details style="--tone:${tone(g.id)}"><summary>${label}${icon('down')}</summary><div>${links}</div></details>`
 }).join('')
 function match(p,t){
   if(!t)return true
-  if(t==='benchmarks')return p.topics.some(k=>k.endsWith('-eval'))
   return p.topics.includes(t) || p.topics.some(k=>groupOf(k).id===t)
 }
 function renderPaper(p){
-  const active=state.topic==='benchmarks'?p.topics.find(k=>k.endsWith('-eval')):p.topics.find(k=>groupOf(k)===groupOf(state.topic))
-  const name=groupOf(state.topic)?.id==='evaluation'&&p.aliases?.find(a=>!normalize(p.title).includes(normalize(a)))
+  const active=p.topics.find(k=>groupOf(k)===groupOf(state.topic))
+  const name=p.resources?.[state.topic]
   const display=p.topics.includes(state.topic)?state.topic:active||p.topics[0]
   const names=p.authors
   const short=names.length>5
@@ -107,7 +107,7 @@ function renderPaper(p){
     <div>
       <div class="meta"><span>${esc(p.venue)} ${p.year}</span>
       ${name?`<span class="alias">${esc(name)}</span>`:''}
-      <button data-filter="${display}" style="--dot:${tone(display)}">${esc(topics[display])}</button></div>
+      ${name?'':`<button data-filter="${display}" style="--dot:${tone(display)}">${esc(topics[display])}</button>`}</div>
       <h3><a href="${p.url}" target="_blank" rel="noopener">${esc(p.title)}</a></h3>
       <p>${esc(by)}${reveal}</p>
     </div>
@@ -127,7 +127,7 @@ function pageButtons(max){
 }
 function setNav(){
   const inLibrary=$('#papers').getBoundingClientRect().top<innerHeight*.45 || scrollY+innerHeight>=document.documentElement.scrollHeight-1
-  const target=inLibrary?path(state.topic==='datasets'?'datasets':state.topic==='benchmarks'||state.topic.endsWith('-eval')?'benchmarks':''):'#overview'
+  const target=inLibrary?path(groupOf(state.topic)===resources?state.topic:''):'#overview'
   for(const a of $$('nav a')){
     if(a.hash===target)a.setAttribute('aria-current','page')
     else a.removeAttribute('aria-current')
@@ -135,15 +135,36 @@ function setNav(){
 }
 const choice=([t,label],active)=>`<button aria-pressed="${active===t}" data-filter="${t}">${esc(label)}</button>`
 $('#groups').innerHTML=[['','All papers'],...groups.map(g=>[g.id,g.title])].map(x=>choice(x,'')).join('')
-function render(){
+function renderResources(results,openGroups){
+  const help=state.topic==='datasets'
+    ? 'Training datasets and data collection methods'
+    : 'Benchmark suites, metrics and evaluation protocols'
+  const expand=Boolean(state.q.trim()||state.year||state.code)
+  const sections=allDirections.map(([id,label])=>{
+    const items=results.filter(p=>p.direction===id)
+    if(!items.length)return ''
+    const open=openGroups?.has('dir-'+id) ?? expand
+    return `<details class="direction" id="dir-${id}" ${open?'open':''}>
+      <summary>${icon('down')}<span>${esc(label)}</span><small>${items.length}</small></summary>
+      ${items.map(renderPaper).join('')}
+    </details>`
+  })
+  return `<div class="resource-info"><span>${help}</span><button id="toggle-areas">Expand all</button></div>${sections.join('')}`
+}
+function updateExpandLabel(){
+  const button=$('#toggle-areas')
+  if(button)button.textContent=$('.direction:not([open])')?'Expand all':'Collapse all'
+}
+$('#results').addEventListener('toggle',updateExpandLabel,true)
+function render(openGroups){
+  if(state.topic===resources.id)state.topic='datasets'
   const g=groupOf(state.topic)
   const search=state.q.trim().split(/\s+/).map(normalize).filter(Boolean)
   const results=papers.filter((p,i)=>match(p,state.topic)&&(!state.year||p.year===+state.year)&&(!state.code||p.code)&&search.every(q=>index[i].includes(q)))
-  if(!state.sort&&groupOf(state.topic)?.id==='evaluation')results.sort((a,b)=>Number(!!b.aliases)-Number(!!a.aliases))
   if(state.sort==='recent')results.sort((a,b)=>b.year-a.year)
   if(state.sort==='old')results.sort((a,b)=>a.year-b.year)
   if(state.sort==='title')results.sort((a,b)=>a.title.localeCompare(b.title))
-  const max=Math.ceil(results.length/size)
+  const max=g===resources?1:Math.ceil(results.length/size)
   state.page=Math.max(1,Math.min(max,state.page))
   if($('#query').value!==state.q)$('#query').value=state.q
   $('#sort').value=state.sort
@@ -158,16 +179,18 @@ function render(){
   const sub=$('#subtopics')
   if(sub.dataset.group!==(g?.id||'')){
     sub.dataset.group=g?.id||''
-    sub.innerHTML=g?[[g.id,'All'],...subgroups(g)].map(x=>choice(x,state.topic)).join(''):''
+    sub.innerHTML=g?subgroups(g,'All').map(x=>choice(x,state.topic)).join(''):''
   }
   for(const b of $$('#subtopics button'))b.setAttribute('aria-pressed',String(b.dataset.filter===state.topic))
-  $('#results').innerHTML=results.length?results.slice((state.page-1)*size,state.page*size).map(renderPaper).join(''):`<div class="empty"><h3>No results found</h3><p>Try another keyword or clear the filters.</p><button class="btn" id="reset">Clear filters</button></div>`
+  const grouped=g===resources&&results.length>0
+  $('#results').innerHTML=grouped?renderResources(results,openGroups):results.length?results.slice((state.page-1)*size,state.page*size).map(renderPaper).join(''):`<div class="empty"><h3>No results found</h3><p>Try another keyword or clear the filters.</p><button class="btn" id="reset">Clear filters</button></div>`
+  if(grouped)updateExpandLabel()
   $('.pagination').innerHTML=pageButtons(max)
   setNav()
 }
 function sync(change,push=false,scroll=false){
   state={...state,page:1,...change}
-  render()
+  render('sort' in change ? new Set($$('.direction[open]').map(d=>d.id)) : undefined)
   const params=new URLSearchParams()
   for(const [k,v] of Object.entries(state))if(v!==empty[k])params.set(k,k==='code'?'1':v)
   const hash='#papers'+(params.size?'?'+params:'')
@@ -177,12 +200,20 @@ function sync(change,push=false,scroll=false){
 function navigate(){
   const [section,args]=location.hash.split('?')
   const p=new URLSearchParams(args)
-  const topic=p.get('topic')
+  const raw=p.get('topic')
+  const legacy={'video-eval':'video','edit-eval':'editing','av-eval':'live','robot-eval':'embodied'}
+  const oldLink=Object.hasOwn(legacy,raw)
+  const topic=oldLink?'benchmarks':raw
+  const requested=oldLink?legacy[raw]:p.get('direction')
+  const direction=Object.hasOwn(resources.directions,requested)?requested:''
   state={...empty,topic:groupOf(topic)?topic:'',q:p.get('q')||'',code:p.get('code')==='1',
     year:years.includes(+p.get('year'))?p.get('year'):'',sort:['recent','old','title'].includes(p.get('sort'))?p.get('sort'):'',
     page:parseInt(p.get('page'),10)||1}
-  render()
-  if(section==='#papers')$('#papers').scrollIntoView()
+  render(direction ? new Set(['dir-'+direction]) : undefined)
+  if(section==='#papers'){
+    const selected=direction&&document.getElementById('dir-'+direction)
+    ;(selected||$('#papers')).scrollIntoView()
+  }
   if(section==='#overview')window.scrollTo(0,0)
 }
 document.addEventListener('click',e=>{
@@ -198,6 +229,12 @@ document.addEventListener('click',e=>{
 $('#papers').onclick=e=>{
   const b=e.target.closest('button')
   if(!b)return
+  if(b.id==='toggle-areas'){
+    const open=Boolean($('.direction:not([open])'))
+    for(const group of $$('.direction'))group.open=open
+    updateExpandLabel()
+    return
+  }
   if(b.id==='reset')sync(empty)
   if(b.id==='with-code')sync({code:!state.code})
   if(b.dataset.filter!==undefined)sync({topic:b.dataset.filter},false,!!b.closest('article'))
