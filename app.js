@@ -5,6 +5,7 @@ const $$ = s => [...document.querySelectorAll(s)]
 const esc = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const icon = name => `<svg aria-hidden="true"><use href="#${name}"/></svg>`
 const {groups, papers} = survey
+const repoOf = link => link?.match(/^https:\/\/github\.com\/([^/]+\/[^/]+)/)?.[1]
 const topics = Object.assign({}, ...groups.map(g=>g.topics))
 const palettes = groups.map(g => $('#stage-'+g.id))
 const groupOf = topic => groups.find(g=>g.id===topic || Object.hasOwn(g.topics,topic))
@@ -114,7 +115,7 @@ function renderPaper(p){
     </div>
     <div class="paper-actions">
       <a href="${p.url}" target="_blank" rel="noopener" class="btn">${icon('file')}${paperLabel}</a>
-      ${p.code?`<a href="${p.code}" target="_blank" rel="noopener" class="btn">${icon('github')}Code</a>`:''}
+      ${p.code?`<a href="${p.code}" target="_blank" rel="noopener" class="btn">${icon('github')}Code${repoOf(p.code)?`<img class="stars" alt="" loading="lazy" src="https://img.shields.io/github/stars/${repoOf(p.code)}?style=flat&label=%E2%98%85">`:''}</a>`:''}
     </div>
   </article>`
 }
