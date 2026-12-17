@@ -40,6 +40,8 @@ h1 em{font-style:normal;color:var(--blue)}
 .subtitle{font-size:clamp(20px,2.06vw,30px);font-weight:495;letter-spacing:-.034em;line-height:1.3;color:#354764;margin:10px auto 19px}
 .authors{font-size:clamp(12px,1.05vw,14.5px);line-height:1.9;color:#526078;font-weight:440}
 .authors span{white-space:nowrap}
+.authors a{color:#2156bf;text-underline-offset:3px}
+.authors a:hover,.authors a:focus-visible{color:var(--blue);text-decoration:underline}
 .authors span+span:before{content:'·';font-weight:700;color:#93a1b5;margin:0 10px 0 6px}
 .pipeline{background:white;border-block:1px solid var(--border);padding:13px 0 17px}
 .pipeline .bar{padding:0 3px;margin-bottom:12px}

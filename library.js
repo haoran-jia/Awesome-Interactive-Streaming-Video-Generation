@@ -19,6 +19,21 @@ const survey = {
     "Yunhai Tong",
     "Shuicheng Yan"
   ],
+  "authorLinks": {
+    "Qingyu Shi": "https://shi-qingyu.github.io/",
+    "Jinrong Zhang": "https://zhangjinrong731.github.io/",
+    "Yueyi Sun": "https://msalab-pku.github.io/authors/yysun/",
+    "Kai Zou": "https://scholar.google.com/citations?user=Bd6y_UsAAAAJ&hl=en",
+    "Jinbin Bai": "https://noyii.github.io/",
+    "Xiangpeng Yang": "https://xiangpengyang.github.io/",
+    "Xingyuan Bu": "https://xingyuanbu.github.io/",
+    "Hualiang Wang": "https://silangwhl.github.io/",
+    "Henghui Ding": "https://henghuiding.com/",
+    "Jason Li": "https://lxtgh.github.io/",
+    "Jianlong Wu": "https://jlwu1992.github.io/",
+    "Yunhai Tong": "https://msalab-pku.github.io/authors/yhtong/",
+    "Shuicheng Yan": "https://www.comp.nus.edu.sg/cs/people/yansc/"
+  },
   "groups": [
     {
       "id": "foundations",

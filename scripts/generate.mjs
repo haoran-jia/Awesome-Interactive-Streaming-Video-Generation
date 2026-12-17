@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import {fileURLToPath} from 'node:url'
 
 process.chdir(fileURLToPath(new URL('..', import.meta.url)))
-const {papers,groups,authors} = JSON.parse(read('library.js','utf8').replace(/^const survey = /,'').trim().slice(0,-1))
+const {papers,groups,authors,authorLinks} = JSON.parse(read('library.js','utf8').replace(/^const survey = /,'').trim().slice(0,-1))
 const resources=groups.find(g=>g.id==='evaluation')
 const branches=Object.keys(resources.topics)
 const topics=Object.assign({}, ...groups.map(g=>g.topics))
@@ -98,8 +98,17 @@ const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="307" vie
   ${fig}
 </svg>`
 write('assets/survey-pipeline.svg',svg+'\n')
-const authorLine=list=>list.map(a=>`<span>${esc(a)}</span>`).join(' ')
-const names=[authors.slice(0,9),authors.slice(9)].map(list=>`<div>${authorLine(list)}</div>`).join('\n')
+for(const [name,link] of Object.entries(authorLinks)){
+  assert(authors.includes(name),'Unknown survey author: '+name)
+  assert(new URL(link).protocol==='https:'&&!/[\s"<>]/.test(link),'Invalid author link: '+name)
+}
+const authorRows=[authors.slice(0,9),authors.slice(9)]
+const htmlAuthor=name=>authorLinks[name]
+  ? `<a href="${esc(authorLinks[name])}" target="_blank" rel="noopener">${esc(name)}</a>`
+  : esc(name)
+const mdAuthor=name=>authorLinks[name] ? `[${text(name)}](${url(authorLinks[name])})` : text(name)
+const names=authorRows.map(row=>`<div>${row.map(name=>`<span>${htmlAuthor(name)}</span>`).join(' ')}</div>`).join('\n')
+const readmeAuthors=authorRows.map(row=>row.map(mdAuthor).join(' · ')).join('<br>\n')
 const citation=`@unpublished{jia2026perceive,
   title = {${title}},
   author = {${authors.join(' and\n            ')}},
@@ -185,8 +194,7 @@ let md=`[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorh
 # Perceive, Remember, Respond
 ### Towards Interactive Streaming Video Generation
 
-${authors.slice(0,9).join(' · ')}<br>
-${authors.slice(9).join(' · ')}
+${readmeAuthors}
 
 [![Project page](https://img.shields.io/badge/Project_page-Visit-2563eb)](${site})
 [![References](https://img.shields.io/badge/References-${papers.length}-7351ce)](${site}#papers)
