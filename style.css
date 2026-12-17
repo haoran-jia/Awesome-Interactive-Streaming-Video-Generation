@@ -188,7 +188,9 @@ pre{background:#f5f7fb;border-radius:10px;font-size:13px;color:#364561;line-heig
  #papers{padding:28px 0 40px}.toolbar h2{font-size:23px}.library-heading .icon{display:none}.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}
  .filters .find{grid-column:1/-1;width:100%;font-size:16px}.find kbd{display:none}
  .select select{width:100%}.select{height:37px}
- #with-code{top:-143px}#groups{gap:20px}
+ #with-code{top:-143px}
+ #groups{display:grid;grid-template-columns:2fr 3fr;gap:0;overflow:visible}
+ #groups button{padding:11px 0}
  article h3{font-size:16px}article p{font-size:13px}
  footer .wrap{font-size:12px;justify-content:space-between}footer .brand{display:none}
  .pagination{gap:1px}.pagination button{padding:8px;min-width:30px;font-size:13px}

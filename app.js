@@ -8,11 +8,15 @@ const {groups, papers} = survey
 const topics = Object.assign({}, ...groups.map(g=>g.topics))
 const palettes = groups.map(g => $('#stage-'+g.id))
 const groupOf = topic => groups.find(g=>g.id===topic || Object.hasOwn(g.topics,topic))
-const resources = groupOf('datasets')
+const {sections,resources,byTopic,primary}=buildPaperIndex(survey)
 const allDirections = Object.entries(resources.directions)
 const tone = topic => palettes[groups.indexOf(groupOf(topic))].getAttribute('color')
 const normalize = s => s.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,'')
-const index = papers.map(p=>[p.title,...p.authors,p.venue,p.year,p.id,p.url,...(p.aliases||[]),...Object.values(p.resources||{}),resources.directions[p.direction]||"",...p.topics.map(t=>topics[t])].map(v=>normalize(String(v))).join(' '))
+const index = new Map(papers.map(p=>{
+  const fields=[p.title,...p.authors,p.venue,p.year,p.id,p.url,...(p.aliases||[]),...Object.values(p.resources||{}),
+    resources.directions[p.direction]||'',topics[primary.get(p)],...p.topics.map(t=>topics[t])]
+  return [p,fields.map(v=>normalize(String(v))).join(' ')]
+}))
 const years = [...new Set(papers.map(p=>p.year))].sort((a,b)=>b-a)
 for (const year of years) $('#year').add(new Option(year,year))
 const size = 12
@@ -90,14 +94,9 @@ $('#mobile-diagram').innerHTML=groups.map((g,i)=>{
   const links=subgroups(g,'View all').map(([id,title])=>`<a href="${path(id)}" data-topic="${id}">${esc(title)}</a>`).join('')
   return `<details style="--tone:${tone(g.id)}"><summary>${label}${icon('down')}</summary><div>${links}</div></details>`
 }).join('')
-function match(p,t){
-  if(!t)return true
-  return p.topics.includes(t) || p.topics.some(k=>groupOf(k).id===t)
-}
 function renderPaper(p){
-  const active=p.topics.find(k=>groupOf(k)===groupOf(state.topic))
   const name=p.resources?.[state.topic]
-  const display=p.topics.includes(state.topic)?state.topic:active||p.topics[0]
+  const display=primary.get(p)
   const names=p.authors
   const short=names.length>5
   const by=short?names.slice(0,4).join(', '):names.join(', ')
@@ -134,7 +133,7 @@ function setNav(){
   }
 }
 const choice=([t,label],active)=>`<button aria-pressed="${active===t}" data-filter="${t}">${esc(label)}</button>`
-$('#groups').innerHTML=[['','All papers'],...groups.map(g=>[g.id,g.title])].map(x=>choice(x,'')).join('')
+$('#groups').innerHTML=[['','All papers'],...sections.map(g=>[g.id,g.title])].map(x=>choice(x,'')).join('')
 function renderResources(results,openGroups){
   const help=state.topic==='datasets'
     ? 'Training datasets and data collection methods'
@@ -159,8 +158,13 @@ $('#results').addEventListener('toggle',updateExpandLabel,true)
 function render(openGroups){
   if(state.topic===resources.id)state.topic='datasets'
   const g=groupOf(state.topic)
+  // Diagram-only links narrow All papers without adding extra index sections.
+  const diagramFilter=g&&!sections.includes(g)
+  const entries=diagramFilter
+    ? byTopic.get('').filter(p=>p.topics.some(t=>t===state.topic||groupOf(t).id===state.topic))
+    : byTopic.get(state.topic)
   const search=state.q.trim().split(/\s+/).map(normalize).filter(Boolean)
-  const results=papers.filter((p,i)=>match(p,state.topic)&&(!state.year||p.year===+state.year)&&(!state.code||p.code)&&search.every(q=>index[i].includes(q)))
+  const results=entries.filter(p=>(!state.year||p.year===+state.year)&&(!state.code||p.code)&&search.every(q=>index.get(p).includes(q)))
   if(state.sort==='recent')results.sort((a,b)=>b.year-a.year)
   if(state.sort==='old')results.sort((a,b)=>a.year-b.year)
   if(state.sort==='title')results.sort((a,b)=>a.title.localeCompare(b.title))
@@ -172,16 +176,23 @@ function render(openGroups){
   $('#count').textContent=results.length
   $('#status').textContent=`${results.length} results. Page ${state.page}.`
   $('#with-code').setAttribute('aria-pressed',String(state.code))
-  for(const b of $$('#groups button'))b.setAttribute('aria-pressed',String(b.dataset.filter===(g?.id||'')))
+  const section=diagramFilter?'':g?.id||''
+  for(const b of $$('#groups button'))b.setAttribute('aria-pressed',String(b.dataset.filter===section))
   const tabs=$('#groups')
   const selected=tabs.querySelector('[aria-pressed=true]')
   if(tabs.scrollWidth>tabs.clientWidth)tabs.scrollLeft+=selected.getBoundingClientRect().left-tabs.getBoundingClientRect().left-10
   const sub=$('#subtopics')
-  if(sub.dataset.group!==(g?.id||'')){
-    sub.dataset.group=g?.id||''
-    sub.innerHTML=g?subgroups(g,'All').map(x=>choice(x,state.topic)).join(''):''
+  const subKey=diagramFilter?state.topic:section
+  if(sub.dataset.group!==subKey){
+    sub.dataset.group=subKey
+    if(diagramFilter){
+      const label=esc(topics[state.topic]||$('#stage-'+g.id+' a').getAttribute('aria-label'))
+      sub.innerHTML=`<button data-filter="" aria-label="Clear ${label} filter">${label} ×</button>`
+    }else{
+      sub.innerHTML=g?subgroups(g,'All').map(x=>choice(x,state.topic)).join(''):''
+    }
   }
-  for(const b of $$('#subtopics button'))b.setAttribute('aria-pressed',String(b.dataset.filter===state.topic))
+  for(const b of $$('#subtopics [aria-pressed]'))b.setAttribute('aria-pressed',String(b.dataset.filter===state.topic))
   const grouped=g===resources&&results.length>0
   $('#results').innerHTML=grouped?renderResources(results,openGroups):results.length?results.slice((state.page-1)*size,state.page*size).map(renderPaper).join(''):`<div class="empty"><h3>No results found</h3><p>Try another keyword or clear the filters.</p><button class="btn" id="reset">Clear filters</button></div>`
   if(grouped)updateExpandLabel()

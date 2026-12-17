@@ -1,10 +1,11 @@
-import {readFileSync as read, writeFileSync as write} from 'node:fs'
+import {existsSync, readFileSync as read, writeFileSync as write} from 'node:fs'
 import assert from 'node:assert/strict'
+import buildPaperIndex from '../paper-index.js'
 import {fileURLToPath} from 'node:url'
 
 process.chdir(fileURLToPath(new URL('..', import.meta.url)))
 const {papers,groups,authors,authorLinks} = JSON.parse(read('library.js','utf8').replace(/^const survey = /,'').trim().slice(0,-1))
-const resources=groups.find(g=>g.id==='evaluation')
+const {sections:readmeGroups,resources,byTopic}=buildPaperIndex({groups,papers})
 const branches=Object.keys(resources.topics)
 const topics=Object.assign({}, ...groups.map(g=>g.topics))
 const repo='https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation'
@@ -106,7 +107,10 @@ const authorRows=[authors.slice(0,9),authors.slice(9)]
 const htmlAuthor=name=>authorLinks[name]
   ? `<a href="${esc(authorLinks[name])}" target="_blank" rel="noopener">${esc(name)}</a>`
   : esc(name)
-const mdAuthor=name=>authorLinks[name] ? `[${text(name)}](${url(authorLinks[name])})` : text(name)
+// Keep links added directly to the README for authors without a site profile.
+const header=existsSync('README.md')?read('README.md','utf8').split('[![Project page]',1)[0]:''
+const bylineLinks=new Map([...header.matchAll(/\[([^\]\n]+)\]\((?:https:\/\/[^)\s]+)?\)/g)].map(([link,name])=>[name,link]))
+const mdAuthor=name=>authorLinks[name] ? `[${text(name)}](${url(authorLinks[name])})` : bylineLinks.get(name)??text(name)
 const names=authorRows.map(row=>`<div>${row.map(name=>`<span>${htmlAuthor(name)}</span>`).join(' ')}</div>`).join('\n')
 const readmeAuthors=authorRows.map(row=>row.map(mdAuthor).join(' · ')).join('<br>\n')
 const citation=`@unpublished{jia2026perceive,
@@ -124,45 +128,16 @@ const html=read('index.html','utf8')
 write('index.html',html)
 const links=p=>`[${text(p.title)}](${url(p.url)})${p.code?' · [Code]('+p.code+')':''}`
 const table=xs=>['| Year | Venue | Paper and resources |','| --- | --- | --- |',...xs.map(p=>`| ${p.year} | ${text(p.venue)} | ${links(p)} |`)].join('\n')
-const byYear=(a,b)=>b.year-a.year
-// The README has three index sections. The full diagram and web filters use all five.
-const readmeGroups=groups.filter(g=>!['foundations','future'].includes(g.id))
-const indexTopics=new Map(readmeGroups.filter(g=>g!==resources).flatMap(g=>Object.keys(g.topics).map(id=>[id,[]])))
-const indexOverrides={
-  jota2013latency:'live',
-  stivers2009turntaking:'live',
-  yang2026onlineinteractors:'perception',
-  ma2026controllable:'perception',
-  li2024longvideo:'generation',
-  shao2026efficient:'serving',
-  yu2025interactive:'live',
-  liu2026interactiveworld:'worlds',
-  shneiderman1983direct:'perception',
-  black2025realtimechunking:'embodied',
-  shen2026nativeomni:'live',
-  song2026shownow:'serving',
-  duan2026swerve:'serving',
-  zhang2026videobanana:'editing',
-  zhou2026statestream:'memory',
-  shi2024yell:'embodied',
-  kravtsov2026avtr:'avatars'
-}
-for(const p of papers){
-  // Preserve the existing primary method/application. Resource roles are independent.
-  const topic=indexOverrides[p.id] ?? (branches.includes(p.topics[0]) ? null : p.topics.find(t=>indexTopics.has(t)))
-  if(topic)indexTopics.get(topic).push(p)
-  else assert(p.resources,'Assign a README topic to '+p.id)
-}
 function contents(g){
   const slug=g.title.toLowerCase().replace('&','').replaceAll(' ','-')
   const links=Object.entries(g.topics).map(([id,label])=>'['+label+']('+(g===resources?'#'+id:anchor(id))+')')
   return '- **['+g.title+'](#'+slug+')** — '+links.join(' · ')
 }
 function resourceIndex(id,label){
-  const entries=papers.filter(p=>p.topics.includes(id))
+  const entries=byTopic.get(id)
   const description=id==='datasets'?'training datasets and data collection methods':'benchmarks, metrics and evaluation protocols'
   const rows=Object.entries(resources.directions).map(([area,title])=>{
-    const xs=entries.filter(p=>p.direction===area).sort(byYear)
+    const xs=entries.filter(p=>p.direction===area)
     assert(xs.length,'Empty group: '+id+'/'+area)
     const names=id==='datasets'?'Dataset or training data':'Benchmark or protocol'
     const items=xs.map(p=>`| ${text(p.resources[id])} | ${p.year} | ${text(p.venue)} | ${links(p)} |`)
@@ -229,7 +204,7 @@ for(const g of readmeGroups) {
     md+=resourceIndex(id,label)
     continue
   }
-  const xs=indexTopics.get(id).sort(byYear)
+  const xs=byTopic.get(id)
   md+=`<details>
 <summary><strong>${esc(label)}</strong> · ${xs.length} references</summary>
 
