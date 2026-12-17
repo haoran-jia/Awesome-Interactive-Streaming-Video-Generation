@@ -4,119 +4,119 @@
   <rect width="1200" height="307" fill="#fff"/>
   <path d="M0 2H1168L1200 38L1168 74H0Z" fill="#edf0f3"/>
   <g transform="translate(0 0)" id="stage-foundations" color="#66829f">
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=foundations" data-topic="foundations" aria-label="Introduction">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=foundations" data-topic="foundations" aria-label="Introduction">
       <rect x="24" y="17" width="192" height="42" rx="3" fill="#fff" stroke="#66829f" stroke-width="1.6"/>
       <text x="120" y="44" font-size="19" font-weight="bold">Introduction</text>
     </a><path d="M217 38H255" stroke="#303944" stroke-width="1.4"/><path d="M263 38L254 34V42Z" fill="#303944"/>
   </g>
   <g transform="translate(240 0)" id="stage-methods" color="#537e76">
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=methods" data-topic="methods" aria-label="Core Technologies">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=methods" data-topic="methods" aria-label="Core Technologies">
       <rect x="24" y="17" width="192" height="42" rx="3" fill="#fff" stroke="#537e76" stroke-width="1.6"/>
       <text x="120" y="44" font-size="19" font-weight="bold">Core Technologies</text>
     </a><path d="M217 38H255" stroke="#303944" stroke-width="1.4"/><path d="M263 38L254 34V42Z" fill="#303944"/>
     <path d="M120 60V81" stroke="#537e76" stroke-width="1.5"/>
     <path d="M120 88L116 80H124Z" fill="#537e76"/>
     <rect x="5" y="91" width="230" height="171" stroke="#537e76" stroke-dasharray="5 4" fill="none"/>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=perception" data-topic="perception" aria-label="Perception &amp; control">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=perception" data-topic="perception" aria-label="Perception &amp; control">
       <rect x="12" y="98" width="216" height="34" fill="white" stroke="#537e76"/>
       <text x="120" y="121">Perception &amp; control</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=generation" data-topic="generation" aria-label="Causal generation">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=generation" data-topic="generation" aria-label="Causal generation">
       <rect x="12" y="139" width="216" height="34" fill="white" stroke="#537e76"/>
       <text x="120" y="162">Causal generation</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=memory" data-topic="memory" aria-label="Persistent memory">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=memory" data-topic="memory" aria-label="Persistent memory">
       <rect x="12" y="180" width="216" height="34" fill="white" stroke="#537e76"/>
       <text x="120" y="203">Persistent memory</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=serving" data-topic="serving" aria-label="Real-time serving">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=serving" data-topic="serving" aria-label="Real-time serving">
       <rect x="12" y="221" width="216" height="34" fill="white" stroke="#537e76"/>
       <text x="120" y="244">Real-time serving</text>
     </a>
   </g>
   <g transform="translate(480 0)" id="stage-applications" color="#817291">
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=applications" data-topic="applications" aria-label="Applications">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=applications" data-topic="applications" aria-label="Applications">
       <rect x="24" y="17" width="192" height="42" rx="3" fill="#fff" stroke="#817291" stroke-width="1.6"/>
       <text x="120" y="44" font-size="19" font-weight="bold">Applications</text>
     </a><path d="M217 38H255" stroke="#303944" stroke-width="1.4"/><path d="M263 38L254 34V42Z" fill="#303944"/>
     <path d="M120 60V81" stroke="#817291" stroke-width="1.5"/>
     <path d="M120 88L116 80H124Z" fill="#817291"/>
     <rect x="5" y="91" width="230" height="212" stroke="#817291" stroke-dasharray="5 4" fill="none"/>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=live" data-topic="live" aria-label="Live interaction">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=live" data-topic="live" aria-label="Live interaction">
       <rect x="12" y="98" width="216" height="34" fill="white" stroke="#817291"/>
       <text x="120" y="121">Live interaction</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=avatars" data-topic="avatars" aria-label="Digital humans">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=avatars" data-topic="avatars" aria-label="Digital humans">
       <rect x="12" y="139" width="216" height="34" fill="white" stroke="#817291"/>
       <text x="120" y="162">Digital humans</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editing" data-topic="editing" aria-label="Video editing">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editing" data-topic="editing" aria-label="Video editing">
       <rect x="12" y="180" width="216" height="34" fill="white" stroke="#817291"/>
       <text x="120" y="203">Video editing</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=worlds" data-topic="worlds" aria-label="Playable worlds">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=worlds" data-topic="worlds" aria-label="Playable worlds">
       <rect x="12" y="221" width="216" height="34" fill="white" stroke="#817291"/>
       <text x="120" y="244">Playable worlds</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=embodied" data-topic="embodied" aria-label="Embodied AI">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=embodied" data-topic="embodied" aria-label="Embodied AI">
       <rect x="12" y="262" width="216" height="34" fill="white" stroke="#817291"/>
       <text x="120" y="285">Embodied AI</text>
     </a>
   </g>
   <g transform="translate(720 0)" id="stage-evaluation" color="#a08255">
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=evaluation" data-topic="evaluation" aria-label="Evaluation">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=evaluation" data-topic="evaluation" aria-label="Evaluation">
       <rect x="24" y="17" width="192" height="42" rx="3" fill="#fff" stroke="#a08255" stroke-width="1.6"/>
       <text x="120" y="44" font-size="19" font-weight="bold">Evaluation</text>
     </a><path d="M217 38H255" stroke="#303944" stroke-width="1.4"/><path d="M263 38L254 34V42Z" fill="#303944"/>
     <path d="M120 60V81" stroke="#a08255" stroke-width="1.5"/>
     <path d="M120 88L116 80H124Z" fill="#a08255"/>
     <rect x="5" y="91" width="230" height="212" stroke="#a08255" stroke-dasharray="5 4" fill="none"/>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets" data-topic="datasets" aria-label="Datasets">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets" data-topic="datasets" aria-label="Datasets">
       <rect x="12" y="98" width="216" height="34" fill="white" stroke="#a08255"/>
       <text x="120" y="121">Datasets</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=video-eval" data-topic="video-eval" aria-label="Video &amp; world models">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=video-eval" data-topic="video-eval" aria-label="Video &amp; world models">
       <rect x="12" y="139" width="216" height="34" fill="white" stroke="#a08255"/>
       <text x="120" y="162">Video &amp; world models</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edit-eval" data-topic="edit-eval" aria-label="Editing benchmarks">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edit-eval" data-topic="edit-eval" aria-label="Editing benchmarks">
       <rect x="12" y="180" width="216" height="34" fill="white" stroke="#a08255"/>
       <text x="120" y="203">Editing benchmarks</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=av-eval" data-topic="av-eval" aria-label="Dialogue &amp; avatars">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=av-eval" data-topic="av-eval" aria-label="Dialogue &amp; avatars">
       <rect x="12" y="221" width="216" height="34" fill="white" stroke="#a08255"/>
       <text x="120" y="244">Dialogue &amp; avatars</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=robot-eval" data-topic="robot-eval" aria-label="Embodied evaluation">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=robot-eval" data-topic="robot-eval" aria-label="Embodied evaluation">
       <rect x="12" y="262" width="216" height="34" fill="white" stroke="#a08255"/>
       <text x="120" y="285">Embodied evaluation</text>
     </a>
   </g>
   <g transform="translate(960 0)" id="stage-future" color="#717a87">
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=future" data-topic="future" aria-label="Future Directions">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=future" data-topic="future" aria-label="Future Directions">
       <rect x="24" y="17" width="192" height="42" rx="3" fill="#fff" stroke="#717a87" stroke-width="1.6"/>
       <text x="120" y="44" font-size="19" font-weight="bold">Future Directions</text>
     </a>
     <path d="M120 60V81" stroke="#717a87" stroke-width="1.5"/>
     <path d="M120 88L116 80H124Z" fill="#717a87"/>
     <rect x="5" y="91" width="230" height="212" stroke="#717a87" stroke-dasharray="5 4" fill="none"/>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=duplex" data-topic="duplex" aria-label="Native full duplex">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=duplex" data-topic="duplex" aria-label="Native full duplex">
       <rect x="12" y="98" width="216" height="34" fill="white" stroke="#717a87"/>
       <text x="120" y="121">Native full duplex</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editable" data-topic="editable" aria-label="Editable memory">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editable" data-topic="editable" aria-label="Editable memory">
       <rect x="12" y="139" width="216" height="34" fill="white" stroke="#717a87"/>
       <text x="120" y="162">Editable memory</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edge" data-topic="edge" aria-label="Edge deployment">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edge" data-topic="edge" aria-label="Edge deployment">
       <rect x="12" y="180" width="216" height="34" fill="white" stroke="#717a87"/>
       <text x="120" y="203">Edge deployment</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=grounding" data-topic="grounding" aria-label="Physical grounding">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=grounding" data-topic="grounding" aria-label="Physical grounding">
       <rect x="12" y="221" width="216" height="34" fill="white" stroke="#717a87"/>
       <text x="120" y="244">Physical grounding</text>
     </a>
-    <a href="https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=feedback" data-topic="feedback" aria-label="Multi-turn feedback">
+    <a href="https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=feedback" data-topic="feedback" aria-label="Multi-turn feedback">
       <rect x="12" y="262" width="216" height="34" fill="white" stroke="#717a87"/>
       <text x="120" y="285">Multi-turn feedback</text>
     </a>

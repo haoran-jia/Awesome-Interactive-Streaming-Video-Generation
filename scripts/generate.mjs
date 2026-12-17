@@ -5,8 +5,8 @@ import {fileURLToPath} from 'node:url'
 process.chdir(fileURLToPath(new URL('..', import.meta.url)))
 const {papers,groups,authors} = JSON.parse(read('library.js','utf8').replace(/^const survey = /,'').trim().slice(0,-1))
 const topics=Object.assign({}, ...groups.map(g=>g.topics))
-const repo='https://github.com/fazen1ko/Awesome-Interactive-Streaming-Video-Generation'
-const site='https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/'
+const repo='https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation'
+const site='https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/'
 const title='Perceive, Remember, Respond: Towards Interactive Streaming Video Generation'
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const text=s=>esc(s).replace(/([\[\]|*])/g,'\\$1')

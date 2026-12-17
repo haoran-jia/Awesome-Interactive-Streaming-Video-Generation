@@ -6,9 +6,9 @@
 Haoran Jia · Qingyu Shi · Ziye Li · Haiyi Qiu · Jinrong Zhang · Yueyi Sun · Fang Li · Kai Zou · Jinbin Bai<br>
 Xiangpeng Yang · Xingyuan Bu · Hualiang Wang · Kai Wang · Henghui Ding · Jason Li · Jianlong Wu · Yunhai Tong · Shuicheng Yan
 
-[![Project page](https://img.shields.io/badge/Project_page-Visit-2563eb)](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/)
-[![References](https://img.shields.io/badge/References-536-7351ce)](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers)
-[![Code](https://img.shields.io/badge/Code_links-41-168673)](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?code=1)
+[![Project page](https://img.shields.io/badge/Project_page-Visit-2563eb)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/)
+[![References](https://img.shields.io/badge/References-536-7351ce)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers)
+[![Code](https://img.shields.io/badge/Code_links-41-168673)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?code=1)
 [![BibTeX](https://img.shields.io/badge/Cite-BibTeX-d26b23)](#citation)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-278641)](#contributing)
 
@@ -16,30 +16,30 @@ Xiangpeng Yang · Xingyuan Bu · Hualiang Wang · Kai Wang · Henghui Ding · Ja
 
 What happens when a user changes a command while a video is playing? Our survey follows the command from input to the first visible response. It also asks what the model remembers when a scene leaves the screen and later returns.
 
-[**Explore the searchable library**](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers) · [Datasets](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets) · [Benchmarks](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks) · [Download references.bib](references.bib) · [Suggest a paper](https://github.com/fazen1ko/Awesome-Interactive-Streaming-Video-Generation/issues/new)
+[**Explore the searchable library**](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers) · [Datasets](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets) · [Benchmarks](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks) · [Download references.bib](references.bib) · [Suggest a paper](https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation/issues/new)
 
 ## Survey pipeline
 
-[![Interactive streaming video generation survey pipeline](assets/survey-pipeline.svg)](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#pipeline)
+[![Interactive streaming video generation survey pipeline](assets/survey-pipeline.svg)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#pipeline)
 
-[Interactive diagram](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#pipeline) · [Vector figure](assets/survey-pipeline.svg)
+[Interactive diagram](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#pipeline) · [Vector figure](assets/survey-pipeline.svg)
 
 ## Contents
 
-- **[Core Technologies](#core-technologies)** — [Perception & control](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=perception) · [Causal generation](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=generation) · [Persistent memory](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=memory) · [Real-time serving](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=serving)
-- **[Applications](#applications)** — [Live interaction](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=live) · [Digital humans](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=avatars) · [Video editing](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editing) · [Playable worlds](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=worlds) · [Embodied AI](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=embodied)
-- **[Evaluation](#evaluation)** — [Datasets](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets) · [Video & world models](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=video-eval) · [Editing benchmarks](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edit-eval) · [Dialogue & avatars](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=av-eval) · [Embodied evaluation](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=robot-eval)
+- **[Core Technologies](#core-technologies)** — [Perception & control](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=perception) · [Causal generation](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=generation) · [Persistent memory](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=memory) · [Real-time serving](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=serving)
+- **[Applications](#applications)** — [Live interaction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=live) · [Digital humans](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=avatars) · [Video editing](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editing) · [Playable worlds](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=worlds) · [Embodied AI](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=embodied)
+- **[Evaluation](#evaluation)** — [Datasets](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets) · [Video & world models](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=video-eval) · [Editing benchmarks](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edit-eval) · [Dialogue & avatars](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=av-eval) · [Embodied evaluation](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=robot-eval)
 
 ## Reference index
 
-Each of the 536 works appears once in this index. Use the [searchable library](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers) to find works across topics, or [download the complete BibTeX file](references.bib).
+Each of the 536 works appears once in this index. Use the [searchable library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers) to find works across topics, or [download the complete BibTeX file](references.bib).
 
 ### Core Technologies
 
 <details>
 <summary><strong>Perception &amp; control</strong> · 42 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=perception)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=perception)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -91,7 +91,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 <details>
 <summary><strong>Causal generation</strong> · 49 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=generation)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=generation)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -150,7 +150,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 <details>
 <summary><strong>Persistent memory</strong> · 42 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=memory)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=memory)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -202,7 +202,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 <details>
 <summary><strong>Real-time serving</strong> · 78 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=serving)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=serving)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -292,7 +292,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 <details>
 <summary><strong>Live interaction</strong> · 22 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=live)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=live)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -324,7 +324,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 <details>
 <summary><strong>Digital humans</strong> · 24 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=avatars)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=avatars)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -358,7 +358,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 <details>
 <summary><strong>Video editing</strong> · 35 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editing)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editing)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -403,7 +403,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 <details>
 <summary><strong>Playable worlds</strong> · 55 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=worlds)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=worlds)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -468,7 +468,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 <details>
 <summary><strong>Embodied AI</strong> · 37 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=embodied)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=embodied)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -517,7 +517,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 <details>
 <summary><strong>Datasets</strong> · 67 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -594,7 +594,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 <details>
 <summary><strong>Video &amp; world models</strong> · 31 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=video-eval)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=video-eval)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -635,7 +635,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 <details>
 <summary><strong>Editing benchmarks</strong> · 12 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edit-eval)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edit-eval)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -657,7 +657,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 <details>
 <summary><strong>Dialogue &amp; avatars</strong> · 8 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=av-eval)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=av-eval)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -675,7 +675,7 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
 <details>
 <summary><strong>Embodied evaluation</strong> · 34 references</summary>
 
-[Explore this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=robot-eval)
+[Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=robot-eval)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -741,13 +741,13 @@ Each of the 536 works appears once in this index. Use the [searchable library](h
             Shuicheng Yan},
   year = {2026},
   note = {Survey manuscript},
-  url = {https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/}
+  url = {https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/}
 }
 ```
 
 ## Contributing
 
-Please [open an issue](https://github.com/fazen1ko/Awesome-Interactive-Streaming-Video-Generation/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. Then run `node scripts/generate.mjs` to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
+Please [open an issue](https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. Then run `node scripts/generate.mjs` to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
 
 ## Acknowledgments
 
