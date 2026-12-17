@@ -1,3 +1,7 @@
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation/pulls)
+<br />
+
 <div align="center">
 
 # Perceive, Remember, Respond
@@ -6,8 +10,6 @@
 Haoran Jia · Qingyu Shi · Ziye Li · Haiyi Qiu · Jinrong Zhang · Yueyi Sun · Fang Li · Kai Zou · Jinbin Bai<br>
 Xiangpeng Yang · Xingyuan Bu · Hualiang Wang · Kai Wang · Henghui Ding · Jason Li · Jianlong Wu · Yunhai Tong · Shuicheng Yan
 
-[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation/pulls)
 [![Project page](https://img.shields.io/badge/Project_page-Visit-2563eb)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/)
 [![References](https://img.shields.io/badge/References-536-7351ce)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers)
 [![Code](https://img.shields.io/badge/Code_links-41-168673)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?code=1)
