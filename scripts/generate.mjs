@@ -30,7 +30,8 @@ for (const p of papers) {
     assert(Object.hasOwn(resources.directions,p.direction),'Missing research direction for '+p.id)
     for(const role of roles)assert(p.resources[role].trim(),'Missing resource name for '+p.id)
   }
-  for(const link of [p.url,p.code].filter(Boolean)) assert(new URL(link).protocol==='https:'&&!/[\s"<>]/.test(link),p.id)
+  if(p.arxiv)assert(/^https:\/\/arxiv\.org\/abs\/\d{4}\.\d{4,5}$/.test(p.arxiv),'Invalid arXiv link for '+p.id)
+  for(const link of [p.url,p.arxiv,p.code].filter(Boolean)) assert(new URL(link).protocol==='https:'&&!/[\s"<>]/.test(link),p.id)
 }
 // A publication can serve multiple roles but keeps one library and one BibTeX record.
 const seen=new Map()
@@ -51,6 +52,7 @@ function checkLink(s,id){
 for(const p of papers){
   identify('title',p.title.normalize('NFKC').replace(/[^\p{L}\p{N}+]/gu,''),p.id)
   checkLink(p.url,p.id)
+  if(p.arxiv)checkLink(p.arxiv,p.id)
 }
 const bibIds=[]
 for(const record of read('references.bib','utf8').split(/^@/m).slice(1)){
@@ -140,7 +142,7 @@ const html=read('index.html','utf8')
  .replace(/<!-- authors -->[\s\S]*?<!-- end authors -->/,()=>`<!-- authors -->${names}<!-- end authors -->`)
  .replace(/<!-- bib -->[\s\S]*?<!-- end bib -->/,()=>`<!-- bib -->${esc(citation)}<!-- end bib -->`)
 write('index.html',html)
-const links=p=>`[${text(p.title)}](${url(p.url)})${p.code?' · [Code]('+p.code+')':''}${starBadge(p)}`
+const links=p=>`[${text(p.title)}](${url(p.url)})${p.arxiv?' · [arXiv]('+p.arxiv+')':''}${p.code?' · [Code]('+p.code+')':''}${starBadge(p)}`
 const table=xs=>['| Year | Venue | Paper and resources |','| --- | --- | --- |',...xs.map(p=>`| ${p.year} | ${text(p.venue)} | ${links(p)} |`)].join('\n')
 function contents(g){
   const slug=g.title.toLowerCase().replace('&','').replaceAll(' ','-')
@@ -239,7 +241,7 @@ ${citation}
 
 ## Contributing
 
-Please [open an issue](${repo}/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. For datasets or benchmarks, include the research direction and the resource name for each role. Then run \`node scripts/generate.mjs\` (Node.js 18 or later) to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
+Please [open an issue](${repo}/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. If the main link is not arXiv but an arXiv version exists, add it as \`arxiv\`. For datasets or benchmarks, include the research direction and the resource name for each role. Then run \`node scripts/generate.mjs\` (Node.js 18 or later) to check the data and refresh the README, figure and page. The same check runs automatically on every pull request. To preview, open [index.html](index.html) locally.
 
 ## Contact
 

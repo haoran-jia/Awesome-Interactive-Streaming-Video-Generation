@@ -115,6 +115,7 @@ function renderPaper(p){
     </div>
     <div class="paper-actions">
       <a href="${p.url}" target="_blank" rel="noopener" class="btn">${icon('file')}${paperLabel}</a>
+      ${p.arxiv?`<a href="${p.arxiv}" target="_blank" rel="noopener" class="btn">${icon('file')}arXiv</a>`:''}
       ${p.code?`<a href="${p.code}" target="_blank" rel="noopener" class="btn">${icon('github')}Code${repoOf(p.code)?`<img class="stars" alt="" loading="lazy" src="https://img.shields.io/github/stars/${repoOf(p.code)}?style=flat&label=%E2%98%85">`:''}</a>`:''}
     </div>
   </article>`
