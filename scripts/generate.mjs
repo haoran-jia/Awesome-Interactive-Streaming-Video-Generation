@@ -184,11 +184,12 @@ let md=`<div align="center">
 ${authors.slice(0,9).join(' · ')}<br>
 ${authors.slice(9).join(' · ')}
 
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](${repo}/pulls)
 [![Project page](https://img.shields.io/badge/Project_page-Visit-2563eb)](${site})
 [![References](https://img.shields.io/badge/References-${papers.length}-7351ce)](${site}#papers)
 [![Code](https://img.shields.io/badge/Code_links-${codes}-168673)](${site}#papers?code=1)
 [![BibTeX](https://img.shields.io/badge/Cite-BibTeX-d26b23)](#citation)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-278641)](#contributing)
 
 </div>
 
