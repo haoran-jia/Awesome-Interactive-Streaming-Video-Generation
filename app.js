@@ -80,9 +80,14 @@ function subgroups(g){
   if(g.id==='evaluation') options.splice(1,0,['benchmarks','All benchmarks'])
   return options
 }
-$('#mobile-diagram').innerHTML=groups.map(g=>{
+$('#mobile-diagram').innerHTML=groups.map((g,i)=>{
+  const stage=palettes[i]
+  const label=esc(stage.querySelector('a').getAttribute('aria-label'))
+  if(stage.querySelectorAll('a').length===1){
+    return `<a href="${path(g.id)}" data-topic="${g.id}" style="--tone:${tone(g.id)}">${label}</a>`
+  }
   const links=[[g.id,'View all'],...subgroups(g)].map(([id,title])=>`<a href="${path(id)}" data-topic="${id}">${esc(title)}</a>`).join('')
-  return `<details style="--tone:${tone(g.id)}"><summary>${esc(g.title)}${icon('down')}</summary><div>${links}</div></details>`
+  return `<details style="--tone:${tone(g.id)}"><summary>${label}${icon('down')}</summary><div>${links}</div></details>`
 }).join('')
 function match(p,t){
   if(!t)return true

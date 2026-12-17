@@ -57,7 +57,9 @@ assert.deepEqual(bibIds.sort(),papers.map(p=>p.id).sort(),'Keep one BibTeX recor
 const colors=['#66829f','#537e76','#817291','#a08255','#717a87']
 const fig=groups.map(({id,title,topics},i)=>{
   const line=colors[i]
-  const items=Object.entries(topics)
+  const isIntro=id==='foundations'
+  const heading=isIntro?'Introduction':title
+  const items=isIntro?[]:Object.entries(topics)
   const tree=items.map(([key,label],j)=>{
     const y=98+41*j
     assert(papers.some(p=>p.topics.includes(key)),key)
@@ -67,20 +69,21 @@ const fig=groups.map(({id,title,topics},i)=>{
     </a>`
   }).join('\n    ')
   const next=i<groups.length-1?`<path d="M217 38H255" stroke="#303944" stroke-width="1.4"/><path d="M263 38L254 34V42Z" fill="#303944"/>`:''
-  return `<g transform="translate(${240*i} 0)" id="stage-${id}" color="${line}">
-    <a href="${anchor(id)}" data-topic="${id}" aria-label="${esc(title)}">
-      <rect x="24" y="17" width="192" height="42" rx="3" fill="#fff" stroke="${line}" stroke-width="1.6"/>
-      <text x="120" y="44" font-size="19" font-weight="bold">${esc(title)}</text>
-    </a>${next}
+  const branch=items.length?`
     <path d="M120 60V81" stroke="${line}" stroke-width="1.5"/>
     <path d="M120 88L116 80H124Z" fill="${line}"/>
     <rect x="5" y="91" width="230" height="${41*items.length+7}" stroke="${line}" stroke-dasharray="5 4" fill="none"/>
-    ${tree}
+    ${tree}`:''
+  return `<g transform="translate(${240*i} 0)" id="stage-${id}" color="${line}">
+    <a href="${anchor(id)}" data-topic="${id}" aria-label="${esc(heading)}">
+      <rect x="24" y="17" width="192" height="42" rx="3" fill="#fff" stroke="${line}" stroke-width="1.6"/>
+      <text x="120" y="44" font-size="19" font-weight="bold">${esc(heading)}</text>
+    </a>${next}${branch}
   </g>`
 }).join('\n  ')
 const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="307" viewBox="0 0 1200 307" font-family="Times New Roman, Times, serif" font-size="17.5" text-anchor="middle" fill="#18212b" role="group" aria-label="Survey pipeline">
   <title>Interactive streaming video generation — survey pipeline</title>
-  <desc>Follow the survey from foundations to future directions. Select a heading or a topic to browse its references.</desc>
+  <desc>Follow the survey from the introduction to future directions. Select a heading or a topic to browse its references.</desc>
   <rect width="1200" height="307" fill="#fff"/>
   <path d="M0 2H1168L1200 38L1168 74H0Z" fill="#edf0f3"/>
   ${fig}
@@ -153,7 +156,7 @@ What happens when a user changes a command while a video is playing? Our survey 
 
 ## Survey pipeline
 
-[![Five branches of interactive streaming video generation](assets/survey-pipeline.svg)](${site}#pipeline)
+[![Interactive streaming video generation survey pipeline](assets/survey-pipeline.svg)](${site}#pipeline)
 
 [Interactive diagram](${site}#pipeline) · [Vector figure](assets/survey-pipeline.svg)
 

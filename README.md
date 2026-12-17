@@ -20,7 +20,7 @@ What happens when a user changes a command while a video is playing? Our survey 
 
 ## Survey pipeline
 
-[![Five branches of interactive streaming video generation](assets/survey-pipeline.svg)](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#pipeline)
+[![Interactive streaming video generation survey pipeline](assets/survey-pipeline.svg)](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#pipeline)
 
 [Interactive diagram](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#pipeline) · [Vector figure](assets/survey-pipeline.svg)
 
