@@ -19,43 +19,72 @@ for (const p of papers) {
   assert(p.topics.length && p.topics.every(t=>topics[t]),p.id)
   for(const link of [p.url,p.code].filter(Boolean)) assert(new URL(link).protocol==='https:'&&!/[\s"<>]/.test(link),p.id)
 }
-const defs=read('scripts/illustrations.svg','utf8').match(/<defs>[\s\S]*<\/defs>/)[0]
-const colors=[
- ['#225ed3','#7faafa','#eaf3ff'],['#7242cc','#b69aea','#f3edff'],
- ['#087f71','#69cabc','#e5f9f4'],['#b6570e','#f5b366','#fff3e0'],['#c83f67','#ef93b0','#ffedf3']
-]
+// Each reference has a single index entry. Other topics remain searchable on the site.
+const seen=new Map()
+function identify(kind,key,id){
+  if(!key)return
+  const token=kind+':'+key.toLowerCase()
+  const first=seen.get(token)
+  assert(!first || first===id,`Duplicate ${kind}: ${first} and ${id}`)
+  seen.set(token,id)
+}
+function checkLink(s,id){
+  const link=new URL(s)
+  const arxiv=link.hostname.endsWith('arxiv.org') && link.pathname.match(/^\/(?:abs|pdf)\/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$/i)
+  if(arxiv)identify('arXiv',arxiv[1],id)
+  else if(link.hostname==='doi.org')identify('DOI',decodeURIComponent(link.pathname.slice(1)),id)
+  else identify('source',link.host+link.pathname.replace(/\/$/,'')+link.search,id)
+}
+for(const p of papers){
+  identify('title',p.title.normalize('NFKC').replace(/[^\p{L}\p{N}+]/gu,''),p.id)
+  checkLink(p.url,p.id)
+}
+const bibIds=[]
+for(const record of read('references.bib','utf8').split(/^@/m).slice(1)){
+  const id=record.match(/^\w+\{([^,]+),/u)?.[1]
+  assert(id,'Invalid bibliography record')
+  bibIds.push(id)
+  const fields=Object.fromEntries([...record.matchAll(/^\s*(\w+)\s*=\s*\{(.+)\},?\s*$/gm)].map(m=>[m[1].toLowerCase(),m[2]]))
+  assert(fields.title&&fields.author&&fields.year,'Missing fields in '+id)
+  identify('BibTeX title',fields.title.replace(/[^\p{L}\p{N}+]/gu,''),id)
+  identify('DOI',fields.doi?.replace(/^https?:\/\/doi\.org\//i,''),id)
+  identify('arXiv',fields.eprint?.replace(/v\d+$/i,''),id)
+  if(fields.url)checkLink(fields.url,id)
+}
+assert.deepEqual(bibIds.sort(),papers.map(p=>p.id).sort(),'Keep one BibTeX record per paper')
+
+// One flat reading path, with the subtopics grouped under their parent sections.
+const colors=['#66829f','#537e76','#817291','#a08255','#717a87']
 const fig=groups.map(({id,title,topics},i)=>{
- const [ink,line,fill]=colors[i]
- const n=Object.keys(topics).length
- const tree=Object.entries(topics).map(([key,label],j)=>{
-   const y=166+29*j
-   assert(papers.some(p=>p.topics.includes(key)),key)
-   return `<a href="${anchor(key)}" data-topic="${key}" aria-label="${esc(label)}">
-      <path d="M16 ${y}h13" fill="none" stroke="${line}" stroke-width="1.5"/>
-      <circle cx="29" cy="${y}" r="3.2" fill="${line}"/>
-      <rect x="34" y="${y-13.5}" width="188" height="27" rx="5" fill="transparent"/>
-      <text x="41" y="${y+5}" font-size="15.3" fill="#26354b">${esc(label)}</text>
+  const line=colors[i]
+  const items=Object.entries(topics)
+  const tree=items.map(([key,label],j)=>{
+    const y=98+41*j
+    assert(papers.some(p=>p.topics.includes(key)),key)
+    return `<a href="${anchor(key)}" data-topic="${key}" aria-label="${esc(label)}">
+      <rect x="12" y="${y}" width="216" height="34" fill="white" stroke="${line}"/>
+      <text x="120" y="${y+23}">${esc(label)}</text>
     </a>`
- }).join('\n    ')
- return `<g transform="translate(${10+240*i} 0)" id="stage-${id}" color="${ink}">
-    <a href="${anchor(id)}" data-topic="${id}" aria-label="${title}">
-      <rect x="0" y="0" width="220" height="139" fill="transparent"/>
-      <use href="#${id}-art" x="40" y="1"/>
-      <rect x="1" y="98" width="218" height="41" rx="9" stroke="${line}" stroke-width="1.4" fill="${fill}"/>
-      <text x="110" y="125" font-size="18" font-weight="bold" text-anchor="middle" fill="${ink}">${title}</text>
-    </a>
-    ${i===4?'':`<path d="M184 49H272" stroke="#97a7bf" stroke-width="1.6" stroke-dasharray="4 4"/><path d="M267 44L276 49L267 54Z" fill="#8597b3"/>`}
-    <path d="M16 140V${166+29*(n-1)}" stroke-width="1.5" stroke="${line}"/>
+  }).join('\n    ')
+  const next=i<groups.length-1?`<path d="M217 38H255" stroke="#303944" stroke-width="1.4"/><path d="M263 38L254 34V42Z" fill="#303944"/>`:''
+  return `<g transform="translate(${240*i} 0)" id="stage-${id}" color="${line}">
+    <a href="${anchor(id)}" data-topic="${id}" aria-label="${esc(title)}">
+      <rect x="24" y="17" width="192" height="42" rx="3" fill="#fff" stroke="${line}" stroke-width="1.6"/>
+      <text x="120" y="44" font-size="19" font-weight="bold">${esc(title)}</text>
+    </a>${next}
+    <path d="M120 60V81" stroke="${line}" stroke-width="1.5"/>
+    <path d="M120 88L116 80H124Z" fill="${line}"/>
+    <rect x="5" y="91" width="230" height="${41*items.length+7}" stroke="${line}" stroke-dasharray="5 4" fill="none"/>
     ${tree}
   </g>`
 }).join('\n  ')
-const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 307" font-family="Inter, Arial, sans-serif" role="group" aria-label="Survey pipeline">
+const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="307" viewBox="0 0 1200 307" font-family="Times New Roman, Times, serif" font-size="17.5" text-anchor="middle" fill="#18212b" role="group" aria-label="Survey pipeline">
   <title>Interactive streaming video generation — survey pipeline</title>
-  <desc>Five branches of the survey. Select a heading or topic to see its references.</desc>
-  ${defs}
-  <rect width="1200" height="307" rx="12" fill="#fff"/>
+  <desc>Follow the survey from foundations to future directions. Select a heading or a topic to browse its references.</desc>
+  <rect width="1200" height="307" fill="#fff"/>
+  <path d="M0 2H1168L1200 38L1168 74H0Z" fill="#edf0f3"/>
   ${fig}
-</svg>`.replace(/^ +$/gm,'')
+</svg>`
 write('assets/survey-pipeline.svg',svg+'\n')
 const authorLine=list=>list.map(a=>`<span>${esc(a)}</span>`).join(' ')
 const names=[authors.slice(0,9),authors.slice(9)].map(list=>`<div>${authorLine(list)}</div>`).join('\n')
@@ -72,7 +101,6 @@ const html=read('index.html','utf8')
  .replace(/<!-- authors -->[\s\S]*?<!-- end authors -->/,()=>`<!-- authors -->${names}<!-- end authors -->`)
  .replace(/<!-- bib -->[\s\S]*?<!-- end bib -->/,()=>`<!-- bib -->${esc(citation)}<!-- end bib -->`)
 write('index.html',html)
-const inTopic=(p,id)=>id==='benchmarks'?p.topics.some(t=>t.endsWith('-eval')):p.topics.includes(id)
 const links=p=>`[${text(p.title)}](${url(p.url)})${p.code?' · [Code]('+p.code+')':''}`
 const table=xs=>['| Year | Venue | Paper and resources |','| --- | --- | --- |',...xs.map(p=>`| ${p.year} | ${text(p.venue)} | ${links(p)} |`)].join('\n')
 const byYear=(a,b)=>b.year-a.year
@@ -94,7 +122,7 @@ ${authors.slice(9).join(' · ')}
 
 What happens when a user changes a command while a video is playing? Our survey follows the command from input to the first visible response. It also asks what the model remembers when a scene leaves the screen and later returns.
 
-[**Explore the searchable library**](${site}#papers) · [Datasets](${anchor('datasets')}) · [Benchmarks](${anchor('benchmarks')}) · [Suggest a paper](${repo}/issues/new)
+[**Explore the searchable library**](${site}#papers) · [Datasets](${anchor('datasets')}) · [Benchmarks](${anchor('benchmarks')}) · [Download references.bib](references.bib) · [Suggest a paper](${repo}/issues/new)
 
 ## Survey pipeline
 
@@ -106,23 +134,19 @@ What happens when a user changes a command while a video is playing? Our survey 
 
 ${groups.map(g=>'- **['+g.title+'](#'+g.title.toLowerCase().replaceAll(' ','-')+')** — '+Object.entries(g.topics).map(([id,label])=>'['+label+']('+anchor(id)+')').join(' · ')).join('\n')}
 
-## Selected reading
-
-${table(papers.slice(0,8))}
-
 ## Reference index
 
-Expand a topic to browse its references by year. A work can appear under several topics. Years and venues follow the survey bibliography. The collection includes papers, project reports and technical demonstrations.
+Each of the ${papers.length} works appears once under its primary topic. Use the [searchable library](${site}#papers) to find works across topics, or [download the complete BibTeX file](references.bib).
 
 `
 for(const g of groups) {
  md+='### '+g.title+'\n\n'
  for(const [id,label] of Object.entries(g.topics)) {
-  const xs=papers.filter(p=>inTopic(p,id)).sort(byYear)
+  const xs=papers.filter(p=>p.topics[0]===id).sort(byYear)
   md+=`<details>
 <summary><strong>${esc(label)}</strong> · ${xs.length} references</summary>
 
-[Filter this topic on the project page](${anchor(id)})
+[See all related works on the project page](${anchor(id)})
 
 ${table(xs)}
 
@@ -139,7 +163,7 @@ ${citation}
 
 ## Contributing
 
-Please [open an issue](${repo}/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Edit [library.js](library.js) and run \`node scripts/generate.mjs\` to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
+Please [open an issue](${repo}/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. Then run \`node scripts/generate.mjs\` to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
 
 ## Acknowledgments
 

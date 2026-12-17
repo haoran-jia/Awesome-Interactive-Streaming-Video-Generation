@@ -41,8 +41,8 @@ h1 em{font-style:normal;color:var(--blue)}
 .authors{font-size:clamp(12px,1.05vw,14.5px);line-height:1.9;color:#526078;font-weight:440}
 .authors span{white-space:nowrap}
 .authors span+span:before{content:'·';font-weight:700;color:#93a1b5;margin:0 10px 0 6px}
-.pipeline{border:1px solid var(--border);border-radius:18px;background:white;box-shadow:0 5px 17px rgba(24,48,96,.04),0 1px 3px rgba(24,48,96,.02);padding:14px 18px 20px}
-.pipeline .bar{padding:0 4px;margin-bottom:9px}
+.pipeline{background:white;border-block:1px solid var(--border);padding:13px 0 17px}
+.pipeline .bar{padding:0 3px;margin-bottom:12px}
 h2{font-size:19px;font-weight:690;letter-spacing:-.035em;gap:10px}
 h2 svg:not([role="group"],.sprites){color:var(--blue);width:21px;height:21px;stroke-width:2}
 .tools{gap:5px}
@@ -50,10 +50,13 @@ h2 svg:not([role="group"],.sprites){color:var(--blue);width:21px;height:21px;str
 .abstract:after{content:"";height:17px;width:1px;background:var(--border);margin-left:9px}
 .abstract svg:not([role="group"],.sprites){width:16px;height:16px}
 #diagram>svg{display:block;width:100%;height:auto}
-#diagram text{font-family:Inter,Arial,sans-serif;letter-spacing:-.3px}
+#diagram text{font-family:"Times New Roman",Times,serif}
+.library-heading{display:flex;align-items:center;gap:5px}
+.bib-link{display:block;color:var(--blue);font-size:14px;margin-top:16px;text-align:right}
+.bib-link:hover{text-decoration:underline}
 #diagram [data-topic]{cursor:pointer}
-#diagram a:hover text,#diagram a:focus text{fill:currentColor;text-decoration:underline}
-#diagram a:hover use{filter:saturate(1.35)}
+#diagram a:hover text,#diagram a:focus text{fill:#123f79;text-decoration:underline}
+#diagram a:is(:hover,:focus-visible) rect{fill:#f0f5fb;stroke-width:1.8}
 #papers{padding:40px 0 60px;min-height:65vh}
 .toolbar{gap:15px}
 .toolbar h2{font-size:28px;letter-spacing:-.05em;font-weight:725;white-space:nowrap}
@@ -123,8 +126,7 @@ pre{background:#f5f7fb;border-radius:10px;font-size:13px;color:#364561;line-heig
   .authors span+span:before{margin:0 5px 0 2px}
   #groups{gap:17px}.facets{font-size:13px}
   .toolbar h2{font-size:25px}
-  .pipeline{padding:11px 10px 15px}.pipeline .bar{padding:0 8px}
-  #diagram text[font-size="15.3"]{font-size:16px}
+  .pipeline{padding:11px 0 15px}
 }
 @media(max-width:900px){
  :root{--header:60px}
@@ -134,16 +136,15 @@ pre{background:#f5f7fb;border-radius:10px;font-size:13px;color:#364561;line-heig
  nav.open{display:grid}nav a{padding:13px}nav a[aria-current]::after{display:none}
  .intro{padding:32px 0 25px}.authors div{display:inline}
  .authors div+div:before{content:" · ";margin:0 3px}
- .pipeline #diagram{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px}
+ .pipeline #diagram{display:none}
  #mobile-diagram{display:grid;gap:4px;margin-top:8px}
- details{background:var(--tint);border-radius:9px;font-size:14px}
- summary{display:flex;align-items:center;gap:12px;cursor:pointer;font-weight:640;color:var(--tone);padding:5px 14px;list-style:none}
+ details{border:1px solid #d3d9e0;border-left:3px solid var(--tone);font-size:14px}
+ summary{display:flex;align-items:center;gap:12px;cursor:pointer;font:600 17px "Times New Roman",Times,serif;padding:11px 13px;background:#f6f7f8;list-style:none}
  summary::-webkit-details-marker{display:none}
- summary svg:first-child:not([xmlns]){width:56px;height:39px;stroke:none}
  summary svg:last-child{margin-left:auto}
  details[open] summary svg:last-child{transform:rotate(180deg)}
- details div{display:flex;flex-wrap:wrap;gap:7px;padding:3px 15px 14px}
- details a{padding:7px 10px;background:#ffffffdb;border-radius:6px;color:var(--tone);font-weight:535;font-size:13px}
+ details div{display:flex;flex-wrap:wrap;gap:7px;padding:10px}
+ details a{padding:7px 10px;border:1px solid var(--border);color:var(--ink);font-size:13px}
  .toolbar{align-items:stretch;flex-direction:column}
  .filters .find{flex:1;min-width:0}
  .facets{font-size:13px;flex-wrap:wrap;border:none;position:relative;margin-top:14px}
@@ -160,10 +161,10 @@ pre{background:#f5f7fb;border-radius:10px;font-size:13px;color:#364561;line-heig
  .authors{display:inline;font-size:12.5px}
  .authors:not(.expanded) div+div,.authors:not(.expanded) span:nth-child(n+4){display:none}
  .more-authors{display:inline;font-weight:580;color:var(--blue);font-size:12px;margin-left:4px}
- .pipeline{padding:9px 9px 11px;border-radius:14px}.pipeline .bar{padding:0 3px}
+ .pipeline{padding:9px 0 11px}.pipeline .bar{padding:0}
  h2{font-size:16px;gap:6px}h2 svg:not([role="group"],.sprites){width:17px}
  .tools{gap:0}.abstract{font-size:12px;gap:0}.abstract svg:not([role="group"],.sprites){display:none}
- #papers{padding:28px 0 40px}.toolbar h2{font-size:23px}.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ #papers{padding:28px 0 40px}.toolbar h2{font-size:23px}.library-heading .icon{display:none}.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}
  .filters .find{grid-column:1/-1;width:100%;font-size:16px}.find kbd{display:none}
  .select select{width:100%}.select{height:37px}
  #with-code{top:-143px}#groups{gap:20px}

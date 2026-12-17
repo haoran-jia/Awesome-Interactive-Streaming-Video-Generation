@@ -16,7 +16,7 @@ Xiangpeng Yang · Xingyuan Bu · Hualiang Wang · Kai Wang · Henghui Ding · Ja
 
 What happens when a user changes a command while a video is playing? Our survey follows the command from input to the first visible response. It also asks what the model remembers when a scene leaves the screen and later returns.
 
-[**Explore the searchable library**](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers) · [Datasets](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets) · [Benchmarks](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks) · [Suggest a paper](https://github.com/fazen1ko/Awesome-Interactive-Streaming-Video-Generation/issues/new)
+[**Explore the searchable library**](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers) · [Datasets](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets) · [Benchmarks](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks) · [Download references.bib](references.bib) · [Suggest a paper](https://github.com/fazen1ko/Awesome-Interactive-Streaming-Video-Generation/issues/new)
 
 ## Survey pipeline
 
@@ -32,82 +32,44 @@ What happens when a user changes a command while a video is playing? Our survey 
 - **[Evaluation](#evaluation)** — [Datasets](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets) · [Video & world models](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=video-eval) · [Editing benchmarks](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edit-eval) · [Dialogue & avatars](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=av-eval) · [Embodied evaluation](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=robot-eval)
 - **[Future Directions](#future-directions)** — [Native full duplex](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=duplex) · [Editable memory](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editable) · [Edge deployment](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edge) · [Physical grounding](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=grounding) · [Multi-turn feedback](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=feedback)
 
-## Selected reading
-
-| Year | Venue | Paper and resources |
-| --- | --- | --- |
-| 2025 | NeurIPS | [Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion](https://arxiv.org/abs/2506.08009) · [Code](https://github.com/guandeh17/Self-Forcing) |
-| 2025 | CVPR | [From Slow Bidirectional to Fast Autoregressive Video Diffusion Models](https://arxiv.org/abs/2412.07772) · [Code](https://github.com/tianweiy/CausVid) |
-| 2026 | ICLR | [Rolling Forcing: Autoregressive Long Video Diffusion in Real Time](https://arxiv.org/abs/2509.25161) · [Code](https://github.com/TencentARC/RollingForcing) |
-| 2026 | ICML | [Causal Forcing: Autoregressive Diffusion Distillation Done Right for High-Quality Real-Time Interactive Video Generation](https://arxiv.org/abs/2602.02214) · [Code](https://github.com/thu-ml/Causal-Forcing) |
-| 2026 | ICLR | [LongLive: Real-time Interactive Long Video Generation](https://iclr.cc/virtual/2026/poster/10007501) · [Code](https://github.com/NVlabs/LongLive) |
-| 2026 | MLSys | [StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation](https://arxiv.org/abs/2511.07399) |
-| 2025 | NeurIPS | [WorldMem: Long-term Consistent World Simulation with Memory](https://arxiv.org/abs/2504.12369) · [Code](https://github.com/xizaoqu/WorldMem) |
-| 2026 | ICML | [WorldPlay: Towards Long-Term Geometric Consistency for Real-Time Interactive World Modeling](https://arxiv.org/abs/2512.14614) · [Code](https://github.com/Tencent-Hunyuan/HY-WorldPlay) |
-
 ## Reference index
 
-Expand a topic to browse its references by year. A work can appear under several topics. Years and venues follow the survey bibliography. The collection includes papers, project reports and technical demonstrations.
+Each of the 536 works appears once under its primary topic. Use the [searchable library](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers) to find works across topics, or [download the complete BibTeX file](references.bib).
 
 ### Foundations
 
 <details>
-<summary><strong>Video synthesis</strong> · 9 references</summary>
+<summary><strong>Video synthesis</strong> · 2 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=synthesis)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=synthesis)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | ICML | [WorldPlay: Towards Long-Term Geometric Consistency for Real-Time Interactive World Modeling](https://arxiv.org/abs/2512.14614) · [Code](https://github.com/Tencent-Hunyuan/HY-WorldPlay) |
-| 2026 | arXiv | [LongLive-RAG: A General Retrieval-Augmented Framework for Long Video Generation](https://arxiv.org/abs/2606.02553) |
-| 2026 | arXiv | [Memory Forcing: Attendable Mid-Horizon History for Streaming Video Generation](https://arxiv.org/abs/2610.11756) |
-| 2026 | arXiv | [PlayGen2: Learning Real-Time Playable Worlds with Explicit 3D State](https://arxiv.org/abs/2611.07867) |
-| 2025 | NeurIPS | [Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion](https://arxiv.org/abs/2506.08009) · [Code](https://github.com/guandeh17/Self-Forcing) |
-| 2025 | CVPR | [From Slow Bidirectional to Fast Autoregressive Video Diffusion Models](https://arxiv.org/abs/2412.07772) · [Code](https://github.com/tianweiy/CausVid) |
 | 2025 | ICLR | [CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer](https://arxiv.org/abs/2408.06072) · [Code](https://github.com/zai-org/CogVideo) |
 | 2025 | arXiv | [Wan: Open and Advanced Large-Scale Video Generative Models](https://arxiv.org/abs/2503.20314) · [Code](https://github.com/Wan-Video/Wan2.1) |
-| 2024 | SIGGRAPH | [MotionCtrl: A Unified and Flexible Motion Controller for Video Generation](https://doi.org/10.1145/3641519.3657518) · [Code](https://github.com/TencentARC/MotionCtrl) |
 
 </details>
 
 <details>
-<summary><strong>Closed-loop interaction</strong> · 17 references</summary>
+<summary><strong>Closed-loop interaction</strong> · 2 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=loop)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=loop)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | ICLR | [LongLive: Real-time Interactive Long Video Generation](https://iclr.cc/virtual/2026/poster/10007501) · [Code](https://github.com/NVlabs/LongLive) |
-| 2026 | MLSys | [StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation](https://arxiv.org/abs/2511.07399) |
-| 2026 | Boson AI | [Higgs Realtime Duplex: Face to Face, Working in the Background](https://www.boson.ai/blog/higgs-realtime-duplex) |
-| 2026 | CoRL | [World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922) |
-| 2026 | arXiv | [FastFrames: Video Generation at Interactive Latency](https://arxiv.org/abs/2611.23226) |
-| 2026 | ICLR | [MotionStream: Real-Time Video Generation with Interactive Motion Controls](https://arxiv.org/abs/2511.01266) |
-| 2026 | SIGGRAPH Asia | [Streaming Video Generation with Streaming Force Control](https://arxiv.org/abs/2606.07508) |
-| 2026 | arXiv | [DyStream: Streaming Dyadic Talking Heads Generation via Flow Matching-based Autoregressive Model](https://arxiv.org/abs/2512.24408) |
-| 2026 | ECCV | [DiT as Real-Time Rerenderer: Streaming Video Stylization with Autoregressive Diffusion Transformer](https://arxiv.org/abs/2604.13509) |
-| 2025 | CVPR | [From Slow Bidirectional to Fast Autoregressive Video Diffusion Models](https://arxiv.org/abs/2412.07772) · [Code](https://github.com/tianweiy/CausVid) |
-| 2025 | NeurIPS | [WorldMem: Long-term Consistent World Simulation with Memory](https://arxiv.org/abs/2504.12369) · [Code](https://github.com/xizaoqu/WorldMem) |
-| 2025 | arXiv | [Hunyuan-GameCraft: High-dynamic Interactive Game Video Generation with Hybrid History Condition](https://arxiv.org/abs/2506.17201) |
 | 2025 | NeurIPS | [Real-Time Execution of Action Chunking Flow Policies](https://neurips.cc/virtual/2025/poster/117747) |
-| 2024 | ICML | [Genie: Generative Interactive Environments](https://icml.cc/virtual/2024/poster/33646) |
-| 2013 | CHI | [How fast is fast enough?: a study of the effects of latency in direct-touch pointing tasks](https://doi.org/10.1145/2470654.2481317) |
-| 2009 | PNAS | [Universals and cultural variation in turn-taking in conversation](https://doi.org/10.1073/pnas.0903616106) |
 | 1983 | Computer | [Direct Manipulation: A Step Beyond Programming Languages](https://doi.org/10.1109/MC.1983.1654471) |
 
 </details>
 
 <details>
-<summary><strong>Response latency</strong> · 6 references</summary>
+<summary><strong>Response latency</strong> · 3 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=latency)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=latency)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | MLSys | [StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation](https://arxiv.org/abs/2511.07399) |
-| 2026 | arXiv | [StreamEval: Evaluating Interactive Streaming Video Generation Models](https://arxiv.org/abs/2610.28402) |
 | 2026 | arXiv | [FastFrames: Video Generation at Interactive Latency](https://arxiv.org/abs/2611.23226) |
-| 2025 | NeurIPS | [Real-Time Execution of Action Chunking Flow Policies](https://neurips.cc/virtual/2025/poster/117747) |
 | 2013 | CHI | [How fast is fast enough?: a study of the effects of latency in direct-touch pointing tasks](https://doi.org/10.1145/2470654.2481317) |
 | 2009 | PNAS | [Universals and cultural variation in turn-taking in conversation](https://doi.org/10.1073/pnas.0903616106) |
 
@@ -116,7 +78,7 @@ Expand a topic to browse its references by year. A work can appear under several
 <details>
 <summary><strong>Related surveys</strong> · 6 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=surveys)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=surveys)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -132,37 +94,27 @@ Expand a topic to browse its references by year. A work can appear under several
 ### Core Technologies
 
 <details>
-<summary><strong>Perception &amp; control</strong> · 56 references</summary>
+<summary><strong>Perception &amp; control</strong> · 38 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=perception)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=perception)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | Boson AI | [Higgs Realtime Duplex: Face to Face, Working in the Background](https://www.boson.ai/blog/higgs-realtime-duplex) |
 | 2026 | TCSVT | [Video Understanding With Large Language Models: A Survey](https://doi.org/10.1109/TCSVT.2025.3566695) |
 | 2026 | ECCV | [OmniStream: Mastering Perception, Reconstruction and Action in Continuous Streams](https://eccv.ecva.net/virtual/2026/poster/3341) |
 | 2026 | arXiv | [MOSS-VL Technical Report](https://arxiv.org/abs/2608.15045) |
 | 2026 | arXiv | [Mage-VL: An Efficient Codec-Native Streaming Multimodal Foundation Model](https://arxiv.org/abs/2607.24904) |
 | 2026 | arXiv | [A Simple Baseline for Streaming Video Understanding](https://arxiv.org/abs/2604.02317) |
-| 2026 | arXiv | [FastBench: Can Streaming VLMs Perceive High-Dynamic Real-World Streams?](https://arxiv.org/abs/2610.12427) · [Code](https://github.com/Ashone3/FastBench) |
 | 2026 | arXiv | [JoyAI-VL-Interaction: Real-Time Vision-Language Interaction Intelligence](https://arxiv.org/abs/2606.14777) |
 | 2026 | ICLR | [QueryStream: Advancing Streaming Video Understanding with Query-Aware Pruning and Proactive Response](https://iclr.cc/virtual/2026/poster/10011335) |
-| 2026 | EMNLP | [Multi-Faceted Interactivity Alignment in Full-Duplex Speech Models](https://doi.org/10.18653/2026.emnlp-main.2331) |
-| 2026 | TML | [Interaction Models: A Scalable Approach to Human-AI Collaboration](https://thinkingmachines.ai/blog/interaction-models/) |
-| 2025 | CVPR | [From Slow Bidirectional to Fast Autoregressive Video Diffusion Models](https://arxiv.org/abs/2412.07772) · [Code](https://github.com/tianweiy/CausVid) |
-| 2025 | ICLR | [CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer](https://arxiv.org/abs/2408.06072) · [Code](https://github.com/zai-org/CogVideo) |
 | 2025 | ICCV | [Learning Streaming Video Representation via Multitask Training](https://iccv.thecvf.com/virtual/2025/poster/2713) |
 | 2025 | arXiv | [StreamChat: Chatting with Streaming Video](https://arxiv.org/abs/2412.08646) · [Code](https://github.com/hmxiong/StreamChat) |
 | 2025 | ACM MM | [Timechat-online: 80% visual tokens are naturally redundant in streaming videos](https://doi.org/10.1145/3746027.3754839) |
 | 2025 | NeurIPS | [Eyes Wide Open: Ego Proactive Video-LLM for Streaming Video](https://neurips.cc/virtual/2025/poster/120140) |
 | 2025 | CVPR | [LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale](https://cvpr.thecvf.com/virtual/2025/poster/33157) |
-| 2025 | arXiv | [ProactiveVideoQA: A Comprehensive Benchmark Evaluating Proactive Interactions in Video Large Language Models](https://arxiv.org/abs/2507.09313) |
 | 2025 | CVPR | [Dispider: Enabling Video LLMs with Active Real-Time Interaction via Disentangled Perception, Decision, and Reaction](https://cvpr.thecvf.com/virtual/2025/poster/32582) |
 | 2025 | arXiv | [HunyuanVideo: A Systematic Framework For Large Video Generative Models](https://arxiv.org/abs/2412.03603) |
-| 2025 | CVPR | [Hallo3: Highly Dynamic and Realistic Portrait Image Animation with Video Diffusion Transformer](https://cvpr.thecvf.com/virtual/2025/poster/34789) |
 | 2025 | arXiv | [FullDiT2: Efficient In-Context Conditioning for Video Diffusion Transformers](https://arxiv.org/abs/2506.04213) |
-| 2025 | arXiv | [Hunyuan-GameCraft: High-dynamic Interactive Game Video Generation with Hybrid History Condition](https://arxiv.org/abs/2506.17201) |
-| 2025 | CVPR | [EchoMimicV2: Towards Striking, Simplified, and Semi-Body Human Animation](https://cvpr.thecvf.com/virtual/2025/poster/34099) |
 | 2025 | ICLR | [CameraCtrl: Enabling Camera Control for Video Diffusion Models](https://iclr.cc/virtual/2025/poster/29236) · [Code](https://github.com/hehao13/CameraCtrl) |
 | 2025 | ICCV | [CameraCtrl II: Dynamic Scene Exploration via Camera-controlled Video Diffusion Models](https://iccv.thecvf.com/virtual/2025/poster/2191) |
 | 2025 | ICCV | [MagicMotion: Controllable Video Generation with Dense-to-Sparse Trajectory Guidance](https://iccv.thecvf.com/virtual/2025/poster/2506) |
@@ -170,11 +122,8 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2025 | CVPR | [Identity-Preserving Text-to-Video Generation by Frequency Decomposition](https://cvpr.thecvf.com/virtual/2025/poster/32871) |
 | 2025 | CVPR | [VideoMage: Multi-Subject and Motion Customization of Text-to-Video Diffusion Models](https://cvpr.thecvf.com/virtual/2025/poster/34659) |
 | 2025 | ICCV | [FullDiT: Video Generative Foundation Models with Multimodal Control via Full Attention](https://iccv.thecvf.com/virtual/2025/poster/1378) |
-| 2025 | ICCV | [VACE: All-in-One Video Creation and Editing](https://iccv.thecvf.com/virtual/2025/poster/1005) |
-| 2025 | ICLR | [GameGen-X: Interactive Open-world Game Video Generation](https://iclr.cc/virtual/2025/poster/30764) |
 | 2024 | NeurIPS | [VideoLLM-MoD: Efficient Video-Language Streaming with Mixture-of-Depths Vision Computation](https://neurips.cc/virtual/2024/poster/95449) |
 | 2024 | CVPR | [VideoLLM-online: Online Video Large Language Model for Streaming Video](https://cvpr.thecvf.com/virtual/2024/poster/29835) |
-| 2024 | arXiv | [Moshi: a speech-text foundation model for real-time dialogue](https://arxiv.org/abs/2410.00037) · [Code](https://github.com/kyutai-labs/moshi) |
 | 2024 | SIGGRAPH | [MotionCtrl: A Unified and Flexible Motion Controller for Video Generation](https://doi.org/10.1145/3641519.3657518) · [Code](https://github.com/TencentARC/MotionCtrl) |
 | 2024 | ECCV | [SparseCtrl: Adding Sparse Controls to Text-to-Video Diffusion Models](https://eccv.ecva.net/virtual/2024/poster/1404) |
 | 2024 | CVPR | [DreamVideo: Composing Your Dream Videos with Customized Subject and Motion](https://cvpr.thecvf.com/virtual/2024/poster/29529) |
@@ -182,15 +131,10 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2024 | ICML | [VideoPoet: A Large Language Model for Zero-Shot Video Generation](https://icml.cc/virtual/2024/poster/34296) |
 | 2024 | arXiv | [V-Express: Conditional Dropout for Progressive Training of Portrait Video Generation](https://arxiv.org/abs/2406.02511) |
 | 2024 | arXiv | [Hallo: Hierarchical Audio-Driven Visual Synthesis for Portrait Image Animation](https://arxiv.org/abs/2406.08801) |
-| 2024 | ECCV | [EMO: Emote Portrait Alive - Generating Expressive Portrait Videos with Audio2Video Diffusion Model under Weak Conditions](https://eccv.ecva.net/virtual/2024/poster/543) |
-| 2024 | NeurIPS | [VASA-1: Lifelike Audio-Driven Talking Faces Generated in Real Time](https://neurips.cc/virtual/2024/poster/96555) |
 | 2024 | ICML | [Boximator: Generating Rich and Controllable Motions for Video Synthesis](https://icml.cc/virtual/2024/poster/34864) |
 | 2024 | COLM | [VideoDirectorGPT: Consistent Multi-Scene Video Generation via LLM-Guided Planning](https://proceedings.colm.cc/paper_files/paper/2024/hash/78df0f831fbe5854349dbdfccde7ee5d-Abstract-Conference.html) |
 | 2024 | CVPR | [VideoBooth: Diffusion-based Video Generation with Image Prompts](https://cvpr.thecvf.com/virtual/2024/poster/30042) |
 | 2024 | ECCV | [MotionDirector: Motion Customization of Text-to-Video Diffusion Models](https://eccv.ecva.net/virtual/2024/poster/1402) |
-| 2024 | ICML | [Genie: Generative Interactive Environments](https://icml.cc/virtual/2024/poster/33646) |
-| 2024 | Google DeepMind | [Genie 2: A Large-Scale Foundation World Model](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/) |
-| 2024 | Decart and Etched | [Oasis: A Universe in a Transformer](https://oasis-model.github.io/) |
 | 2023 | arXiv | [DragNUWA: Fine-grained Control in Video Generation by Integrating Text, Image, and Trajectory](https://arxiv.org/abs/2308.08089) |
 | 2023 | NeurIPS | [VideoComposer: Compositional Video Synthesis with Motion Controllability](https://neurips.cc/virtual/2023/poster/70806) |
 | 2021 | ICLR | [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://iclr.cc/virtual/2021/poster/3013) |
@@ -198,18 +142,16 @@ Expand a topic to browse its references by year. A work can appear under several
 </details>
 
 <details>
-<summary><strong>Causal generation</strong> · 51 references</summary>
+<summary><strong>Causal generation</strong> · 47 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=generation)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=generation)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
 | 2026 | ICLR | [Rolling Forcing: Autoregressive Long Video Diffusion in Real Time](https://arxiv.org/abs/2509.25161) · [Code](https://github.com/TencentARC/RollingForcing) |
 | 2026 | ICML | [Causal Forcing: Autoregressive Diffusion Distillation Done Right for High-Quality Real-Time Interactive Video Generation](https://arxiv.org/abs/2602.02214) · [Code](https://github.com/thu-ml/Causal-Forcing) |
 | 2026 | ICLR | [LongLive: Real-time Interactive Long Video Generation](https://iclr.cc/virtual/2026/poster/10007501) · [Code](https://github.com/NVlabs/LongLive) |
-| 2026 | MLSys | [StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation](https://arxiv.org/abs/2511.07399) |
 | 2026 | CVPR | [AdapTok: Learning Adaptive and Temporally Causal Video Tokenization in a 1D Latent Space](https://arxiv.org/abs/2505.17011) · [Code](https://github.com/VisionXLab/AdapTok) |
-| 2026 | CVPR | [FlashDecoder: Real-Time Latent-to-Pixel Streaming Decoder with Transformers](https://arxiv.org/abs/2607.14898) |
 | 2026 | Blog | [Streaming Video Generation: Past and Future](https://zihan-su.github.io/blog/sgf-plus/index.html) |
 | 2026 | ECCV | [End-to-End Training for Autoregressive Video Diffusion via Self-Resampling](https://arxiv.org/abs/2512.15702) |
 | 2026 | ICLR | [Stable Video Infinity: Infinite-Length Video Generation with Error Recycling](https://arxiv.org/abs/2510.09212) · [Code](https://github.com/vita-epfl/Stable-Video-Infinity) |
@@ -233,8 +175,6 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2026 | arXiv | [Wave Forcing: Towards Speed-of-Light Streaming Video Generation](https://arxiv.org/abs/2611.00859) |
 | 2025 | NeurIPS | [Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion](https://arxiv.org/abs/2506.08009) · [Code](https://github.com/guandeh17/Self-Forcing) |
 | 2025 | CVPR | [From Slow Bidirectional to Fast Autoregressive Video Diffusion Models](https://arxiv.org/abs/2412.07772) · [Code](https://github.com/tianweiy/CausVid) |
-| 2025 | arXiv | [Wan: Open and Advanced Large-Scale Video Generative Models](https://arxiv.org/abs/2503.20314) · [Code](https://github.com/Wan-Video/Wan2.1) |
-| 2025 | arXiv | [Hunyuan-GameCraft: High-dynamic Interactive Game Video Generation with Hybrid History Condition](https://arxiv.org/abs/2506.17201) |
 | 2025 | arXiv | [Cosmos World Foundation Model Platform for Physical AI](https://arxiv.org/abs/2501.03575) |
 | 2025 | arXiv | [DC-VideoGen: Efficient Video Generation with Deep Compression Video Autoencoder](https://arxiv.org/abs/2509.25182) |
 | 2025 | ICLR | [ElasticTok: Adaptive Tokenization for Image and Video](https://arxiv.org/abs/2410.08368) |
@@ -259,28 +199,17 @@ Expand a topic to browse its references by year. A work can appear under several
 </details>
 
 <details>
-<summary><strong>Persistent memory</strong> · 55 references</summary>
+<summary><strong>Persistent memory</strong> · 39 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=memory)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=memory)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | ICLR | [LongLive: Real-time Interactive Long Video Generation](https://iclr.cc/virtual/2026/poster/10007501) · [Code](https://github.com/NVlabs/LongLive) |
-| 2026 | ICML | [WorldPlay: Towards Long-Term Geometric Consistency for Real-Time Interactive World Modeling](https://arxiv.org/abs/2512.14614) · [Code](https://github.com/Tencent-Hunyuan/HY-WorldPlay) |
-| 2026 | ECCV | [End-to-End Training for Autoregressive Video Diffusion via Self-Resampling](https://arxiv.org/abs/2512.15702) |
-| 2026 | ICLR | [Self-Forcing++: Towards Minute-Scale High-Quality Video Generation](https://arxiv.org/abs/2510.02283) |
-| 2026 | CVPR | [Reward Forcing: Efficient Streaming Video Generation with Rewarded Distribution Matching Distillation](https://arxiv.org/abs/2512.04678) |
-| 2026 | arXiv | [Self Gradient Forcing: Native Long Video Extrapolation](https://arxiv.org/abs/2607.20368) |
-| 2026 | arXiv | [SGF+: Decoupling Gradient Flows for Autoregressive Video Generation](https://arxiv.org/abs/2610.10429) |
-| 2026 | arXiv | [Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation](https://arxiv.org/abs/2609.11638) |
-| 2026 | arXiv | [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://arxiv.org/abs/2612.05429) |
-| 2026 | arXiv | [Connected Self Forcing: Beyond Local Learning in Video Autoregression](https://arxiv.org/abs/2610.12156) |
 | 2026 | arXiv | [Long-Horizon Streaming Video Generation via Hybrid Attention with Decoupled Distillation](https://arxiv.org/abs/2604.10103) · [Code](https://github.com/leeruibin/hybrid-forcing) |
 | 2026 | arXiv | [MosaicMem: Hybrid Spatial Memory for Controllable Video World Models](https://arxiv.org/abs/2603.17117) |
 | 2026 | CVPR | [Endless World: Real-Time 3D-Aware Long Video Generation](https://arxiv.org/abs/2512.12430) |
 | 2026 | ICML | [Beyond Pixel Histories: World Models with Persistent 3D State](https://arxiv.org/abs/2603.03482) |
 | 2026 | ECCV | [LiveWorld: Simulating Out-of-Sight Dynamics in Generative Video World Models](https://arxiv.org/abs/2603.07145) |
-| 2026 | arXiv | [StateCraft: Augmenting Video World Models with Abstract-State Reasoning](https://arxiv.org/abs/2610.19795) |
 | 2026 | TMLR | [WorldPack: Dynamic Frame Compression for Long-context Video World Modeling](https://arxiv.org/abs/2512.02473) |
 | 2026 | ICML | [Infinite-World: Scaling Interactive World Models to 1000-Frame Horizons via Pose-Free Hierarchical Memory](https://arxiv.org/abs/2602.02393) |
 | 2026 | arXiv | [TempoKV: Predictive KV Cache Quantization for Autoregressive Video Generation](https://arxiv.org/abs/2610.15324) |
@@ -289,7 +218,6 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2026 | arXiv | [FreqForcing: Autoregressive Long Video Generation via Spectral Self-Anchoring](https://arxiv.org/abs/2607.27110) |
 | 2026 | arXiv | [Forcing-KV: Hybrid KV Cache Compression for Efficient Autoregressive Video Diffusion Models](https://arxiv.org/abs/2605.09681) |
 | 2026 | arXiv | [LongLive-RAG: A General Retrieval-Augmented Framework for Long Video Generation](https://arxiv.org/abs/2606.02553) |
-| 2026 | arXiv | [Matrix-Game 3.0: Real-Time and Streaming Interactive World Model with Long-Horizon Memory](https://arxiv.org/abs/2604.08995) |
 | 2026 | ICML | [Deep Forcing: Training-Free Long Video Generation with Deep Sink and Participative Compression](https://arxiv.org/abs/2512.05081) |
 | 2026 | ECCV | [Surprise Forcing: What to Remember, When to Skip in Long Video Generation](https://arxiv.org/abs/2607.18436) |
 | 2026 | arXiv | [Memory Forcing: Attendable Mid-Horizon History for Streaming Video Generation](https://arxiv.org/abs/2610.11756) |
@@ -299,12 +227,9 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2026 | ICLR | [SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer](https://arxiv.org/abs/2509.24695) |
 | 2026 | arXiv | [L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory](https://arxiv.org/abs/2610.40614) |
 | 2026 | SIGGRAPH Asia | [Geometry-Aware Implicit Memory for Video World Models](https://arxiv.org/abs/2606.02436) |
-| 2026 | NeurIPS | [Learning-to-Memorize: Dynamic Context Management for Long-Horizon Autoregressive Video Generation](https://arxiv.org/abs/2611.01858) |
 | 2026 | ICML | [LIVE: Long-horizon Interactive Video World Modeling](https://arxiv.org/abs/2602.03747) |
 | 2026 | ICML | [Context Forcing: Consistent Autoregressive Video Generation with Long Context](https://arxiv.org/abs/2602.06028) |
-| 2025 | NeurIPS | [Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion](https://arxiv.org/abs/2506.08009) · [Code](https://github.com/guandeh17/Self-Forcing) |
 | 2025 | NeurIPS | [WorldMem: Long-term Consistent World Simulation with Memory](https://arxiv.org/abs/2504.12369) · [Code](https://github.com/xizaoqu/WorldMem) |
-| 2025 | ICML | [History-Guided Video Diffusion](https://arxiv.org/abs/2502.06764) |
 | 2025 | SIGGRAPH Asia | [Context as Memory: Scene-Consistent Interactive Long Video Generation with Memory Retrieval](https://arxiv.org/abs/2506.03141) |
 | 2025 | arXiv | [StoryMem: Multi-shot Long Video Storytelling with Memory](https://arxiv.org/abs/2512.19539) |
 | 2025 | arXiv | [RELIC: Interactive Video World Model with Long-Horizon Memory](https://arxiv.org/abs/2512.04040) |
@@ -316,7 +241,6 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2025 | NeurIPS | [Video World Models with Long-term Spatial Memory](https://arxiv.org/abs/2506.05284) |
 | 2025 | NeurIPS | [Frame Context Packing and Drift Prevention in Next-Frame-Prediction Video Diffusion Models](https://arxiv.org/abs/2504.12626) |
 | 2025 | CVPR | [StreamingT2V: Consistent, Dynamic, and Extendable Long Video Generation from Text](https://arxiv.org/abs/2403.14773) |
-| 2025 | ICLR | [Looking Backward: Streaming Video-to-Video Translation with Feature Banks](https://arxiv.org/abs/2405.15757) |
 | 2025 | CVPR | [One-Minute Video Generation with Test-Time Training](https://arxiv.org/abs/2504.05298) |
 | 2024 | arXiv | [FlexiFilm: Long Video Generation with Flexible Conditions](https://arxiv.org/abs/2404.18620) |
 | 2023 | ICLR | [SlotFormer: Unsupervised Visual Dynamics Simulation with Object-Centric Models](https://arxiv.org/abs/2210.05861) |
@@ -324,31 +248,23 @@ Expand a topic to browse its references by year. A work can appear under several
 </details>
 
 <details>
-<summary><strong>Real-time serving</strong> · 84 references</summary>
+<summary><strong>Real-time serving</strong> · 73 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=serving)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=serving)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | ICLR | [LongLive: Real-time Interactive Long Video Generation](https://iclr.cc/virtual/2026/poster/10007501) · [Code](https://github.com/NVlabs/LongLive) |
 | 2026 | MLSys | [StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation](https://arxiv.org/abs/2511.07399) |
-| 2026 | CVPR | [AdapTok: Learning Adaptive and Temporally Causal Video Tokenization in a 1D Latent Space](https://arxiv.org/abs/2505.17011) · [Code](https://github.com/VisionXLab/AdapTok) |
 | 2026 | CVPR | [FlashDecoder: Real-Time Latent-to-Pixel Streaming Decoder with Transformers](https://arxiv.org/abs/2607.14898) |
-| 2026 | arXiv | [Causal Forcing++: Scalable Few-Step Autoregressive Diffusion Distillation for Real-Time Interactive Video Generation](https://arxiv.org/abs/2605.15141) |
-| 2026 | arXiv | [TempoKV: Predictive KV Cache Quantization for Autoregressive Video Generation](https://arxiv.org/abs/2610.15324) |
-| 2026 | ICLR | [SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer](https://arxiv.org/abs/2509.24695) |
 | 2026 | ECCV | [RhymeFlow: Training Free Acceleration for Video Generation with Asynchronous Denoising Flow Scheduling](https://arxiv.org/abs/2606.06309) |
 | 2026 | CVPR | [StreamDiT: Real-Time Streaming Text-to-Video Generation](https://arxiv.org/abs/2507.03745) |
-| 2026 | arXiv | [JoyAI-Video-Edit: Real-Time Open-Ended Video Editing with Autoregressive Diffusion](https://arxiv.org/abs/2608.03974) |
 | 2026 | arXiv | [Waypoint-1.5: A Real-Time Video World Model for Consumer Hardware](https://arxiv.org/abs/2609.37107) |
-| 2026 | ICLR | [QVGen: Pushing the Limit of Quantized Video Generative Models](https://iclr.cc/virtual/2026/poster/10008984) |
 | 2026 | arXiv | [KV Cache Quantization for Self-Forcing Video Generation: A 33-Method Empirical Study](https://arxiv.org/abs/2603.27469) |
 | 2026 | ICML | [Quant VideoGen: Auto-Regressive Long Video Generation via 2-Bit KV-Cache Quantization](https://arxiv.org/abs/2602.02958) |
 | 2026 | arXiv | [Ms. Forcing: Efficient Streaming Video Generation with Multi-Scale Patchification and Attention](https://arxiv.org/abs/2607.20940) |
 | 2026 | arXiv | [vLLM-Omni: Fully Disaggregated Serving for Any-to-Any Multimodal Models](https://arxiv.org/abs/2602.02204) |
 | 2026 | ICML | [Flash-VAED: Plug-and-Play VAE Decoders for Efficient Video Generation](https://arxiv.org/abs/2602.19161) |
 | 2026 | arXiv | [LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE](https://arxiv.org/abs/2611.34912) |
-| 2026 | arXiv | [FastFrames: Video Generation at Interactive Latency](https://arxiv.org/abs/2611.23226) |
 | 2026 | arXiv | [Back to Pixels: Lifting Latent Video Diffusion into Pixel Space](https://arxiv.org/abs/2611.17336) |
 | 2026 | ICLR | [SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse–Linear Attention](https://iclr.cc/virtual/2026/poster/10008340) |
 | 2026 | arXiv | [LightVAE: Towards Compact and Efficient Video Autoencoders](https://arxiv.org/abs/2610.14726) |
@@ -358,9 +274,6 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2026 | NVIDIA Research | [StreamRender-H3: Interactive Coding Worlds with Real-Time Streaming Diffusion Render](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/) |
 | 2026 | arXiv | [A Mesh to Remember: Persistent Appearance for Interactive Video Worlds](https://arxiv.org/abs/2611.32445) |
 | 2026 | arXiv | [Decoding Without a Decoder: Direct Pixel Prediction from Diffusion Transformers](https://arxiv.org/abs/2611.22287) |
-| 2025 | arXiv | [DC-VideoGen: Efficient Video Generation with Deep Compression Video Autoencoder](https://arxiv.org/abs/2509.25182) |
-| 2025 | ICLR | [ElasticTok: Adaptive Tokenization for Image and Video](https://arxiv.org/abs/2410.08368) |
-| 2025 | NeurIPS | [Autoregressive Adversarial Post-Training for Real-Time Interactive Video Generation](https://arxiv.org/abs/2506.09350) |
 | 2025 | MIR | [DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models](https://arxiv.org/abs/2211.01095) |
 | 2025 | ICLR | [Pyramidal Flow Matching for Efficient Video Generative Modeling](https://arxiv.org/abs/2410.05954) |
 | 2025 | ICCV | [StreamDiffusion: A Pipeline-level Solution for Real-Time Interactive Generation](https://iccv.thecvf.com/virtual/2025/poster/1798) · [Code](https://github.com/cumulo-autumn/StreamDiffusion) |
@@ -420,9 +333,9 @@ Expand a topic to browse its references by year. A work can appear under several
 ### Applications
 
 <details>
-<summary><strong>Live interaction</strong> · 23 references</summary>
+<summary><strong>Live interaction</strong> · 17 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=live)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=live)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -430,17 +343,11 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2026 | EMNLP | [Multi-Faceted Interactivity Alignment in Full-Duplex Speech Models](https://doi.org/10.18653/2026.emnlp-main.2331) |
 | 2026 | TML | [Interaction Models: A Scalable Approach to Human-AI Collaboration](https://thinkingmachines.ai/blog/interaction-models/) |
 | 2026 | arXiv | [MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction](https://arxiv.org/abs/2604.27393) |
-| 2026 | arXiv | [Wan-Streamer v0.1: End-to-end Real-time Interactive Foundation Models](https://arxiv.org/abs/2606.25041) |
 | 2026 | Blog | [Talking while thinking](https://alex.smola.org/posts/50-talking-while-thinking/) |
-| 2026 | arXiv | [AVTR-1: Open Stack for Real-Time Interactive Avatars](https://arxiv.org/abs/2609.22913) |
-| 2026 | arXiv | [VideoFDB: Evaluating Full-Duplex Vision-Speech Capabilities in Conversational Agents](https://arxiv.org/abs/2605.30256) |
 | 2026 | ICLR | [MotionStream: Real-Time Video Generation with Interactive Motion Controls](https://arxiv.org/abs/2511.01266) |
 | 2026 | SIGGRAPH Asia | [Streaming Video Generation with Streaming Force Control](https://arxiv.org/abs/2606.07508) |
 | 2026 | arXiv | [4DStreamCtrl: Interactive Video Generation with Online 4D Control](https://arxiv.org/abs/2608.25479) |
 | 2026 | SIGGRAPH Asia | [PhysStream: Streaming Physics-Grounded Video Generation with Structured Scene Memory and Fine-Grained Motion Control](https://doi.org/10.1145/3829340.3842176) |
-| 2025 | NeurIPS | [Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion](https://arxiv.org/abs/2506.08009) · [Code](https://github.com/guandeh17/Self-Forcing) |
-| 2025 | CVPR | [From Slow Bidirectional to Fast Autoregressive Video Diffusion Models](https://arxiv.org/abs/2412.07772) · [Code](https://github.com/tianweiy/CausVid) |
-| 2025 | CVPR | [Dispider: Enabling Video LLMs with Active Real-Time Interaction via Disentangled Perception, Decision, and Reaction](https://cvpr.thecvf.com/virtual/2025/poster/32582) |
 | 2025 | CVPR | [Motion Prompting: Controlling Video Generation with Motion Trajectories](https://cvpr.thecvf.com/virtual/2025/poster/33460) |
 | 2025 | CVPR | [Go-with-the-Flow: Motion-Controllable Video Diffusion Models Using Real-Time Warped Noise](https://arxiv.org/abs/2501.08331) |
 | 2025 | NeurIPS | [Force Prompting: Video Generation Models Can Learn And Generalize Physics-based Control Signals](https://arxiv.org/abs/2505.19386) |
@@ -453,13 +360,12 @@ Expand a topic to browse its references by year. A work can appear under several
 </details>
 
 <details>
-<summary><strong>Digital humans</strong> · 24 references</summary>
+<summary><strong>Digital humans</strong> · 23 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=avatars)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=avatars)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | arXiv | [AVTR-1: Open Stack for Real-Time Interactive Avatars](https://arxiv.org/abs/2609.22913) |
 | 2026 | CSUR | [A Survey of Talking Head Synthesis Techniques: Portrait Generation, Driving Mechanisms, and Editing](https://doi.org/10.1145/3785656) |
 | 2026 | WWW Companion | [Talking-Head Generation in Practice](https://doi.org/10.1145/3774905.3794684) |
 | 2026 | CVPR | [Avatar Forcing: Real-Time Interactive Head Avatar Generation for Natural Conversation](https://arxiv.org/abs/2601.00664) |
@@ -487,21 +393,13 @@ Expand a topic to browse its references by year. A work can appear under several
 </details>
 
 <details>
-<summary><strong>Video editing</strong> · 46 references</summary>
+<summary><strong>Video editing</strong> · 34 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editing)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editing)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | MLSys | [StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation](https://arxiv.org/abs/2511.07399) |
-| 2026 | arXiv | [StreamEval: Evaluating Interactive Streaming Video Generation Models](https://arxiv.org/abs/2610.28402) |
-| 2026 | CVPR | [FlashDecoder: Real-Time Latent-to-Pixel Streaming Decoder with Transformers](https://arxiv.org/abs/2607.14898) |
-| 2026 | arXiv | [Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation](https://arxiv.org/abs/2609.11638) |
-| 2026 | arXiv | [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://arxiv.org/abs/2612.05429) |
 | 2026 | arXiv | [JoyAI-Video-Edit: Real-Time Open-Ended Video Editing with Autoregressive Diffusion](https://arxiv.org/abs/2608.03974) |
-| 2026 | ICML | [Flash-VAED: Plug-and-Play VAE Decoders for Efficient Video Generation](https://arxiv.org/abs/2602.19161) |
-| 2026 | arXiv | [Back to Pixels: Lifting Latent Video Diffusion into Pixel Space](https://arxiv.org/abs/2611.17336) |
-| 2026 | arXiv | [SANA-Streaming: Real-time Streaming Video Editing with Hybrid Diffusion Transformer](https://arxiv.org/abs/2605.30409) |
 | 2026 | NeurIPS | [EditDistill: Is It Possible to Guide Video Editing with Image Editing](https://arxiv.org/abs/2610.34303) |
 | 2026 | CVPRF | [Consistent Video Editing as Flow-Driven Image-to-Video Generation](https://arxiv.org/abs/2506.07713) |
 | 2026 | ECCV | [OSVE: One Step Video Editing with One Step Diffusion Models](https://arxiv.org/abs/2607.19895) |
@@ -517,16 +415,12 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2026 | ECCV | [LiveEdit: Towards Real-Time Diffusion-Based Streaming Video Editing](https://eccv.ecva.net/virtual/2026/poster/4792) |
 | 2026 | WACV | [SmoothDiffusion-VE: Real-Time Generative Video Editing Using Adaptive Feature Cache](https://openaccess.thecvf.com/content/WACV2026/html/Munir_SmoothDiffusion-VE_Real-time_Generative_Video_Editing_Using_Adaptive_Feature_Cache_WACV_2026_paper.html) |
 | 2026 | CVPR | [EgoEdit: Dataset, Real-Time Streaming Model, and Benchmark for Egocentric Video Editing](https://cvpr.thecvf.com/virtual/2026/poster/39336) |
-| 2026 | arXiv | [Beyond Rigid: Benchmarking Non-Rigid Video Editing](https://arxiv.org/abs/2601.18340) |
 | 2026 | ECCV | [Consistent Video-to-Video Translation via Explicit Correspondences](https://arxiv.org/abs/2611.17298) |
 | 2026 | ECCV | [Memory-V2V: Memory-Augmented Video-to-Video Diffusion for Consistent Multi-Turn Editing](https://eccv.ecva.net/virtual/2026/poster/4121) |
 | 2026 | arXiv | [MoviEdit: Long-form Multi-Shot Video Editing Made Easy](https://arxiv.org/abs/2611.02737) |
 | 2026 | ECCV | [DiT as Real-Time Rerenderer: Streaming Video Stylization with Autoregressive Diffusion Transformer](https://arxiv.org/abs/2604.13509) |
-| 2026 | arXiv | [Precise Editing and Flexible Referencing for Interactable Worlds](https://arxiv.org/abs/2609.34470) |
-| 2025 | CVPR | [From Slow Bidirectional to Fast Autoregressive Video Diffusion Models](https://arxiv.org/abs/2412.07772) · [Code](https://github.com/tianweiy/CausVid) |
 | 2025 | ICCV | [VACE: All-in-One Video Creation and Editing](https://iccv.thecvf.com/virtual/2025/poster/1005) |
 | 2025 | ICLR | [Looking Backward: Streaming Video-to-Video Translation with Feature Banks](https://arxiv.org/abs/2405.15757) |
-| 2025 | ICCV | [StreamDiffusion: A Pipeline-level Solution for Real-Time Interactive Generation](https://iccv.thecvf.com/virtual/2025/poster/1798) · [Code](https://github.com/cumulo-autumn/StreamDiffusion) |
 | 2025 | Decart | [Lucy Edit: Open-Weight Text-Guided Video Editing](https://d2drjpuinn46lb.cloudfront.net/Lucy_Edit__High_Fidelity_Text_Guided_Video_Editing.pdf) |
 | 2025 | Decart | [Introducing MirageLSD: The First Live-Stream Diffusion (LSD) AI Model](https://x.com/DecartAI/status/1945947692871692667) |
 | 2025 | DICTA | [Streaming Video Diffusion: Online Video Editing with Diffusion Models](https://doi.org/10.1109/DICTA68720.2025.11302466) |
@@ -543,18 +437,14 @@ Expand a topic to browse its references by year. A work can appear under several
 </details>
 
 <details>
-<summary><strong>Playable worlds</strong> · 64 references</summary>
+<summary><strong>Playable worlds</strong> · 52 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=worlds)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=worlds)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
 | 2026 | ICML | [WorldPlay: Towards Long-Term Geometric Consistency for Real-Time Interactive World Modeling](https://arxiv.org/abs/2512.14614) · [Code](https://github.com/Tencent-Hunyuan/HY-WorldPlay) |
-| 2026 | arXiv | [StreamEval: Evaluating Interactive Streaming Video Generation Models](https://arxiv.org/abs/2610.28402) |
-| 2026 | ICML | [Beyond Pixel Histories: World Models with Persistent 3D State](https://arxiv.org/abs/2603.03482) |
-| 2026 | arXiv | [StateCraft: Augmenting Video World Models with Abstract-State Reasoning](https://arxiv.org/abs/2610.19795) |
 | 2026 | arXiv | [Matrix-Game 3.0: Real-Time and Streaming Interactive World Model with Long-Horizon Memory](https://arxiv.org/abs/2604.08995) |
-| 2026 | NVIDIA Research | [StreamRender-H3: Interactive Coding Worlds with Real-Time Streaming Diffusion Render](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/) |
 | 2026 | CVPR | [Yume1.5: A Text-Controlled Interactive World Generation Model](https://arxiv.org/abs/2512.22096) |
 | 2026 | CVPRW | [GameCraft-2: Instruction-following Interactive Game World Model](https://arxiv.org/abs/2511.23429) |
 | 2026 | arXiv | [Zing-0.5: Toward Playable Worlds with Real-Time Joint Action and Text Control](https://arxiv.org/abs/2609.17909) |
@@ -573,19 +463,11 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2026 | arXiv | [HelixWorld: A Real-time Interactive Audio-Visual World Model](https://arxiv.org/abs/2609.38123) |
 | 2026 | arXiv | [Advancing Open-source World Models](https://arxiv.org/abs/2601.20540) · [Code](https://github.com/Robbyant/lingbot-world) |
 | 2026 | arXiv | [Infinite Worlds with Versatile Interactions](https://arxiv.org/abs/2607.07534) |
-| 2026 | NeurIPS | [Solaris: Building a Multiplayer Video World Model in Minecraft](https://arxiv.org/abs/2602.22208) |
-| 2026 | arXiv | [MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Game Engines](https://arxiv.org/abs/2603.06679) |
 | 2026 | arXiv | [MASS: Multiplayer World Models with Authoritative Shared State](https://arxiv.org/abs/2608.06257) |
 | 2026 | arXiv | [Multiplayer Interactive World Models with Representation Autoencoders](https://arxiv.org/abs/2607.05352) |
 | 2026 | arXiv | [WMEval: Evaluating Interactive World Models Grounded on Physical Simulations](https://arxiv.org/abs/2610.33894) |
-| 2026 | arXiv | [WorldRoamBench: An Open-World Benchmark for Long-Horizon Stability of Interactive World Models](https://arxiv.org/abs/2606.31672) |
-| 2026 | arXiv | [WorldProbe: When Video World Models Fall Apart under Long-Horizon Spatial Exploration](https://arxiv.org/abs/2610.39721) |
-| 2026 | arXiv | [PlayWorld: Benchmarking World Models with Agent Players over Long-Horizon Objectives](https://arxiv.org/abs/2608.13552) · [Code](https://github.com/hku-sail/PlayWorld) |
-| 2025 | NeurIPS | [Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion](https://arxiv.org/abs/2506.08009) · [Code](https://github.com/guandeh17/Self-Forcing) |
-| 2025 | NeurIPS | [WorldMem: Long-term Consistent World Simulation with Memory](https://arxiv.org/abs/2504.12369) · [Code](https://github.com/xizaoqu/WorldMem) |
 | 2025 | arXiv | [Hunyuan-GameCraft: High-dynamic Interactive Game Video Generation with Hybrid History Condition](https://arxiv.org/abs/2506.17201) |
 | 2025 | ICLR | [GameGen-X: Interactive Open-world Game Video Generation](https://iclr.cc/virtual/2025/poster/30764) |
-| 2025 | arXiv | [RELIC: Interactive Video World Model with Long-Horizon Memory](https://arxiv.org/abs/2512.04040) |
 | 2025 | ICLR | [Diffusion Models Are Real-Time Game Engines](https://iclr.cc/virtual/2025/poster/29770) |
 | 2025 | ICML | [AdaWorld: Learning Adaptable World Models with Latent Actions](https://arxiv.org/abs/2503.18938) |
 | 2025 | arXiv | [Yume: An Interactive World Generation Model](https://arxiv.org/abs/2507.17744) |
@@ -617,14 +499,13 @@ Expand a topic to browse its references by year. A work can appear under several
 </details>
 
 <details>
-<summary><strong>Embodied AI</strong> · 41 references</summary>
+<summary><strong>Embodied AI</strong> · 35 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=embodied)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=embodied)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
 | 2026 | CoRL | [World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922) |
-| 2026 | arXiv | [Fréchet Forcing: Training Long-Horizon Streaming World Models from Short Clips](https://arxiv.org/abs/2610.25666) |
 | 2026 | arXiv | [World-Action Models for Robot Learning and Control: A Survey](https://arxiv.org/abs/2609.16074) |
 | 2026 | RSS | [Causal World Modeling for Robot Control](https://arxiv.org/abs/2601.21998) |
 | 2026 | CoRL Workshop | [OpenWAM: An Open Framework for Composable World-Action Models](https://arxiv.org/abs/2610.07922) |
@@ -653,16 +534,11 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2026 | ICML | [DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos](https://arxiv.org/abs/2602.06949) |
 | 2026 | arXiv | [World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy](https://arxiv.org/abs/2602.06508) |
 | 2026 | arXiv | [Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures](https://arxiv.org/abs/2611.33925) |
-| 2026 | arXiv | [WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](https://arxiv.org/abs/2612.11851) |
-| 2025 | NeurIPS | [Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion](https://arxiv.org/abs/2506.08009) · [Code](https://github.com/guandeh17/Self-Forcing) |
 | 2025 | arXiv | [Data Assessment for Embodied Intelligence](https://arxiv.org/abs/2511.09119) |
 | 2025 | IJRR | [Diffusion Policy: Visuomotor Policy Learning via Action Diffusion](https://doi.org/10.1177/02783649241273668) · [Code](https://github.com/real-stanford/diffusion_policy) |
 | 2025 | ICRA | [Fast Policy Synthesis with Variable Noise Diffusion Models](https://streaming-diffusion-policy.github.io/) |
-| 2024 | NeurIPS | [Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion](https://arxiv.org/abs/2407.01392) |
-| 2024 | CoRL | [Evaluating Real-World Robot Manipulation Policies in Simulation](https://proceedings.mlr.press/v270/li25c.html) |
 | 2023 | NeurIPS | [Learning Universal Policies via Text-Guided Video Generation](https://arxiv.org/abs/2302.00111) |
 | 2023 | RSS | [Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware](https://roboticsproceedings.org/rss19/p016.html) · [Code](https://github.com/tonyzhaozh/act) |
-| 2023 | ICLR | [A Control-Centric Benchmark for Video Prediction](https://arxiv.org/abs/2304.13723) |
 | 2017 | CoRL | [Self-Supervised Visual Planning with Temporal Skip Connections](https://proceedings.mlr.press/v78/frederik-ebert17a.html) |
 
 </details>
@@ -670,24 +546,12 @@ Expand a topic to browse its references by year. A work can appear under several
 ### Evaluation
 
 <details>
-<summary><strong>Datasets</strong> · 92 references</summary>
+<summary><strong>Datasets</strong> · 67 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=datasets)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | Boson AI | [Higgs Realtime Duplex: Face to Face, Working in the Background](https://www.boson.ai/blog/higgs-realtime-duplex) |
-| 2026 | SIGGRAPH Asia | [Streaming Video Generation with Streaming Force Control](https://arxiv.org/abs/2606.07508) |
-| 2026 | CVPR | [StreamAvatar: Streaming Diffusion Models for Real-Time Interactive Human Avatars](https://arxiv.org/abs/2512.22065) |
-| 2026 | arXiv | [DyStream: Streaming Dyadic Talking Heads Generation via Flow Matching-based Autoregressive Model](https://arxiv.org/abs/2512.24408) |
-| 2026 | arXiv | [Kiwi-Edit: Versatile Video Editing via Instruction and Reference Guidance](https://arxiv.org/abs/2603.02175) |
-| 2026 | arXiv | [EditaLive! Unified Character Video Editing for Live Streaming](https://arxiv.org/abs/2608.27123) |
-| 2026 | CVPR | [EgoEdit: Dataset, Real-Time Streaming Model, and Benchmark for Egocentric Video Editing](https://cvpr.thecvf.com/virtual/2026/poster/39336) |
-| 2026 | arXiv | [MoviEdit: Long-form Multi-Shot Video Editing Made Easy](https://arxiv.org/abs/2611.02737) |
-| 2026 | NeurIPS | [Solaris: Building a Multiplayer Video World Model in Minecraft](https://arxiv.org/abs/2602.22208) |
-| 2026 | ICML | [DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos](https://arxiv.org/abs/2602.06949) |
-| 2026 | arXiv | [World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy](https://arxiv.org/abs/2602.06508) |
-| 2026 | arXiv | [Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures](https://arxiv.org/abs/2611.33925) |
 | 2026 | CVPRW | [Action100M: A Large-scale Video Action Dataset](https://arxiv.org/abs/2601.10592) |
 | 2026 | CVPR | [SpatialVID: A Large-Scale Video Dataset with Spatial Annotations](https://arxiv.org/abs/2509.09676) |
 | 2026 | ICLR | [OmniWorld: A Multi-Domain and Multi-Modal Dataset for 4D World Modeling](https://iclr.cc/virtual/2026/poster/10011787) |
@@ -714,15 +578,7 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2026 | ICML | [In-Context Generation with Regional Constraints for Instructional Video Editing](https://icml.cc/virtual/2026/poster/63380) |
 | 2026 | NeurIPS D&amp;B | [Sparkle: Realizing Lively Instruction-Guided Video Background Replacement via Decoupled Guidance](https://neurips.cc/virtual/2026/poster/139087) |
 | 2026 | ECCV | [VOID: Video Object and Interaction Deletion](https://arxiv.org/abs/2604.02296) |
-| 2026 | arXiv | [VEFX-Bench: A Holistic Benchmark for Generic Video Editing and Visual Effects](https://arxiv.org/abs/2604.16272) |
 | 2026 | arXiv | [PhysEditWorld: A Large-Scale Dataset Toward Physics-Editable World Models](https://arxiv.org/abs/2606.26694) |
-| 2025 | NeurIPS | [Eyes Wide Open: Ego Proactive Video-LLM for Streaming Video](https://neurips.cc/virtual/2025/poster/120140) |
-| 2025 | CVPR | [LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale](https://cvpr.thecvf.com/virtual/2025/poster/33157) |
-| 2025 | CVPR | [EchoMimicV2: Towards Striking, Simplified, and Semi-Body Human Animation](https://cvpr.thecvf.com/virtual/2025/poster/34099) |
-| 2025 | ICLR | [GameGen-X: Interactive Open-world Game Video Generation](https://iclr.cc/virtual/2025/poster/30764) |
-| 2025 | NeurIPS | [Force Prompting: Video Generation Models Can Learn And Generalize Physics-based Control Signals](https://arxiv.org/abs/2505.19386) |
-| 2025 | CVPR | [INFP: Audio-Driven Interactive Head Generation in Dyadic Conversations](https://cvpr.thecvf.com/virtual/2025/poster/33977) |
-| 2025 | ICLR | [Diffusion Models Are Real-Time Game Engines](https://iclr.cc/virtual/2025/poster/29770) |
 | 2025 | ICLR | [OpenVid-1M: A Large-Scale High-Quality Dataset for Text-to-video Generation](https://iclr.cc/virtual/2025/poster/28653) |
 | 2025 | CVPR | [Koala-36M: A Large-scale Video Dataset Improving Consistency between Fine-grained Conditions and Video Content](https://cvpr.thecvf.com/virtual/2025/poster/33496) |
 | 2025 | NeurIPS D&amp;B | [VideoUFO: A Million-Scale User-Focused Dataset for Text-to-Video Generation](https://neurips.cc/virtual/2025/poster/121391) |
@@ -734,9 +590,6 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2025 | arXiv | [GigaWorld-0: World Models as Data Engine to Empower Embodied AI](https://arxiv.org/abs/2511.19861) |
 | 2025 | ICCV | [InsViE-1M: Effective Instruction-based Video Editing with Elaborate Dataset Construction](https://iccv.thecvf.com/virtual/2025/poster/134) |
 | 2025 | IJCV | [Ego-Exo4D: Understanding Skilled Human Activity from First- and Third-Person Perspectives](https://doi.org/10.1007/s11263-025-02557-6) |
-| 2024 | CVPR | [VideoLLM-online: Online Video Large Language Model for Streaming Video](https://cvpr.thecvf.com/virtual/2024/poster/29835) |
-| 2024 | arXiv | [Moshi: a speech-text foundation model for real-time dialogue](https://arxiv.org/abs/2410.00037) · [Code](https://github.com/kyutai-labs/moshi) |
-| 2024 | NeurIPS | [Diffusion for World Modeling: Visual Details Matter in Atari](https://neurips.cc/virtual/2024/poster/95428) |
 | 2024 | ICLR | [InternVid: A Large-scale Video-Text Dataset for Multimodal Understanding and Generation](https://iclr.cc/virtual/2024/poster/18829) |
 | 2024 | CVPR | [Panda-70M: Captioning 70M Videos with Multiple Cross-Modality Teachers](https://cvpr.thecvf.com/virtual/2024/poster/29577) |
 | 2024 | NeurIPS D&amp;B | [VidProM: A Million-scale Real Prompt-Gallery Dataset for Text-to-Video Diffusion Models](https://neurips.cc/virtual/2024/poster/97505) |
@@ -753,12 +606,10 @@ Expand a topic to browse its references by year. A work can appear under several
 | 2023 | CVPR | [CelebV-Text: A Large-Scale Facial Text-Video Dataset](https://cvpr.thecvf.com/virtual/2023/poster/22754) |
 | 2023 | RSS | [RT-1: Robotics Transformer for Real-World Control at Scale](https://doi.org/10.15607/RSS.2023.XIX.025) |
 | 2023 | CoRL | [BridgeData V2: A Dataset for Robot Learning at Scale](https://proceedings.mlr.press/v229/walke23a.html) |
-| 2022 | NeurIPS | [Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos](https://neurips.cc/virtual/2022/poster/54699) |
 | 2022 | ECCV | [CelebV-HQ: A Large-Scale Video Facial Attributes Dataset](https://doi.org/10.1007/978-3-031-20071-7_38) |
 | 2022 | ECCV | [Responsive Listening Head Generation: A Benchmark Dataset and Baseline](https://doi.org/10.1007/978-3-031-19839-7_8) |
 | 2022 | IJCV | [Rescaling Egocentric Vision: Collection, Pipeline and Challenges for EPIC-KITCHENS-100](https://doi.org/10.1007/s11263-021-01531-2) |
 | 2022 | NeurIPS D&amp;B | [MineDojo: Building Open-Ended Embodied Agents with Internet-Scale Knowledge](https://neurips.cc/virtual/2022/poster/55737) · [Code](https://github.com/MineDojo/MineDojo) |
-| 2021 | CVPR | [Flow-Guided One-Shot Talking Face Generation With a High-Resolution Audio-Visual Dataset](https://doi.org/10.1109/CVPR46437.2021.00366) |
 | 2021 | ICCV | [Frozen in Time: A Joint Video and Image Encoder for End-to-End Retrieval](https://doi.org/10.1109/ICCV48922.2021.00175) |
 | 2020 | CVPR | [nuScenes: A Multimodal Dataset for Autonomous Driving](https://doi.org/10.1109/CVPR42600.2020.01164) |
 | 2020 | CVPR | [Scalability in Perception for Autonomous Driving: Waymo Open Dataset](https://doi.org/10.1109/CVPR42600.2020.00252) |
@@ -772,14 +623,13 @@ Expand a topic to browse its references by year. A work can appear under several
 </details>
 
 <details>
-<summary><strong>Video &amp; world models</strong> · 32 references</summary>
+<summary><strong>Video &amp; world models</strong> · 31 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=video-eval)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=video-eval)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
 | 2026 | arXiv | [StreamEval: Evaluating Interactive Streaming Video Generation Models](https://arxiv.org/abs/2610.28402) |
-| 2026 | arXiv | [Precise Editing and Flexible Referencing for Interactable Worlds](https://arxiv.org/abs/2609.34470) |
 | 2026 | arXiv | [WorldRoamBench: An Open-World Benchmark for Long-Horizon Stability of Interactive World Models](https://arxiv.org/abs/2606.31672) |
 | 2026 | arXiv | [WorldProbe: When Video World Models Fall Apart under Long-Horizon Spatial Exploration](https://arxiv.org/abs/2610.39721) |
 | 2026 | arXiv | [PlayWorld: Benchmarking World Models with Agent Players over Long-Horizon Objectives](https://arxiv.org/abs/2608.13552) · [Code](https://github.com/hku-sail/PlayWorld) |
@@ -814,28 +664,14 @@ Expand a topic to browse its references by year. A work can appear under several
 </details>
 
 <details>
-<summary><strong>Editing benchmarks</strong> · 26 references</summary>
+<summary><strong>Editing benchmarks</strong> · 12 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edit-eval)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edit-eval)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | arXiv | [StreamEval: Evaluating Interactive Streaming Video Generation Models](https://arxiv.org/abs/2610.28402) |
-| 2026 | arXiv | [JoyAI-Video-Edit: Real-Time Open-Ended Video Editing with Autoregressive Diffusion](https://arxiv.org/abs/2608.03974) |
-| 2026 | ICLR | [EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning](https://arxiv.org/abs/2509.20360) |
-| 2026 | arXiv | [Kiwi-Edit: Versatile Video Editing via Instruction and Reference Guidance](https://arxiv.org/abs/2603.02175) |
-| 2026 | arXiv | [EditStream: A Unified Autoregressive Framework for Interactive Video Generation and Editing](https://arxiv.org/abs/2608.21424) |
-| 2026 | arXiv | [EditaLive! Unified Character Video Editing for Live Streaming](https://arxiv.org/abs/2608.27123) |
-| 2026 | NeurIPS | [AR-Edit: Training-Free Autoregressive Video Editing without Inversion](https://arxiv.org/abs/2611.09795) |
-| 2026 | ECCV | [LiveEdit: Towards Real-Time Diffusion-Based Streaming Video Editing](https://eccv.ecva.net/virtual/2026/poster/4792) |
-| 2026 | CVPR | [EgoEdit: Dataset, Real-Time Streaming Model, and Benchmark for Egocentric Video Editing](https://cvpr.thecvf.com/virtual/2026/poster/39336) |
 | 2026 | arXiv | [Beyond Rigid: Benchmarking Non-Rigid Video Editing](https://arxiv.org/abs/2601.18340) |
-| 2026 | arXiv | [MoviEdit: Long-form Multi-Shot Video Editing Made Easy](https://arxiv.org/abs/2611.02737) |
 | 2026 | arXiv | [Precise Editing and Flexible Referencing for Interactable Worlds](https://arxiv.org/abs/2609.34470) |
-| 2026 | ECCV | [OpenVE-3M: A Large-Scale High-Quality Dataset for Instruction-Guided Video Editing](https://arxiv.org/abs/2512.07826) |
-| 2026 | ECCV | [Goku: A Million-Scale Universal Dataset and Benchmark for Instruction-Based Video Editing](https://arxiv.org/abs/2606.30599) |
-| 2026 | arXiv | [CoinVE-200K: A Large-Scale High-Quality Dataset for Compositional Instruction-Guided Video Editing](https://arxiv.org/abs/2608.17566) |
-| 2026 | NeurIPS D&amp;B | [Sparkle: Realizing Lively Instruction-Guided Video Background Replacement via Decoupled Guidance](https://neurips.cc/virtual/2026/poster/139087) |
 | 2026 | arXiv | [VEFX-Bench: A Holistic Benchmark for Generic Video Editing and Visual Effects](https://arxiv.org/abs/2604.16272) |
 | 2026 | arXiv | [OmniEdit-Bench: A Comprehensive Benchmark for Instruction-based Video Editing](https://arxiv.org/abs/2608.05049) |
 | 2026 | ICLR | [IVEBench: Modern Benchmark Suite for Instruction-Guided Video Editing Assessment](https://arxiv.org/abs/2510.11647) |
@@ -850,48 +686,31 @@ Expand a topic to browse its references by year. A work can appear under several
 </details>
 
 <details>
-<summary><strong>Dialogue &amp; avatars</strong> · 18 references</summary>
+<summary><strong>Dialogue &amp; avatars</strong> · 8 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=av-eval)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=av-eval)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
 | 2026 | arXiv | [FastBench: Can Streaming VLMs Perceive High-Dynamic Real-World Streams?](https://arxiv.org/abs/2610.12427) · [Code](https://github.com/Ashone3/FastBench) |
 | 2026 | arXiv | [VideoFDB: Evaluating Full-Duplex Vision-Speech Capabilities in Conversational Agents](https://arxiv.org/abs/2605.30256) |
-| 2026 | CVPR | [Avatar Forcing: Real-Time Interactive Head Avatar Generation for Natural Conversation](https://arxiv.org/abs/2601.00664) |
-| 2026 | ECCV | [Live Avatar: Streaming Real-time Audio-Driven Avatar Generation with Infinite Length](https://eccv.ecva.net/virtual/2026/poster/4171) |
-| 2026 | CVPR | [StreamAvatar: Streaming Diffusion Models for Real-Time Interactive Human Avatars](https://arxiv.org/abs/2512.22065) |
-| 2026 | arXiv | [DyStream: Streaming Dyadic Talking Heads Generation via Flow Matching-based Autoregressive Model](https://arxiv.org/abs/2512.24408) |
 | 2026 | ICASSP | [StreamingBench: Assessing the Gap for MLLMs to Achieve Streaming Video Understanding](https://arxiv.org/abs/2411.03628) |
 | 2026 | arXiv | [InteractionBench: A Real-Time Interaction Benchmark for Streaming Video Systems](https://arxiv.org/abs/2610.05775) |
 | 2026 | ICASSP | [Full-Duplex-Bench v1.5: Evaluating Overlap Handling for Full-Duplex Speech Models](https://arxiv.org/abs/2507.23159) |
 | 2026 | ICML | [τ-Voice: Benchmarking Full-Duplex Voice Agents on Real-World Domains](https://icml.cc/virtual/2026/poster/66590) |
-| 2025 | CVPR | [LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale](https://cvpr.thecvf.com/virtual/2025/poster/33157) |
 | 2025 | arXiv | [ProactiveVideoQA: A Comprehensive Benchmark Evaluating Proactive Interactions in Video Large Language Models](https://arxiv.org/abs/2507.09313) |
-| 2025 | CVPR | [EchoMimicV2: Towards Striking, Simplified, and Semi-Body Human Animation](https://cvpr.thecvf.com/virtual/2025/poster/34099) |
-| 2025 | CVPR | [INFP: Audio-Driven Interactive Head Generation in Dyadic Conversations](https://cvpr.thecvf.com/virtual/2025/poster/33977) |
 | 2025 | CVPR | [OVO-Bench: How Far is Your Video-LLMs from Real-World Online Video Understanding?](https://cvpr.thecvf.com/virtual/2025/poster/33492) · [Code](https://github.com/JoeLeelyf/OVO-Bench) |
-| 2022 | ECCV | [Responsive Listening Head Generation: A Benchmark Dataset and Baseline](https://doi.org/10.1007/978-3-031-19839-7_8) |
-| 2021 | CVPR | [Flow-Guided One-Shot Talking Face Generation With a High-Resolution Audio-Visual Dataset](https://doi.org/10.1109/CVPR46437.2021.00366) |
-| 2020 | ACM MM | [A Lip Sync Expert Is All You Need for Speech to Lip Generation In the Wild](https://doi.org/10.1145/3394171.3413532) |
 
 </details>
 
 <details>
-<summary><strong>Embodied evaluation</strong> · 41 references</summary>
+<summary><strong>Embodied evaluation</strong> · 34 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=robot-eval)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=robot-eval)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | CoRL | [World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922) |
-| 2026 | arXiv | [Streaming-WAM: Action-Conditioned World-Action Model for Asynchronous Robot Manipulation](https://arxiv.org/abs/2609.28927) |
-| 2026 | arXiv | [RealtimeWAM: One-Step Asynchronous World Action Models](https://arxiv.org/abs/2610.06617) |
-| 2026 | NeurIPS | [Fast-WAM: Do World Action Models Need Test-time Future Imagination?](https://arxiv.org/abs/2603.16666) |
-| 2026 | ICML | [DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos](https://arxiv.org/abs/2602.06949) |
-| 2026 | arXiv | [World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy](https://arxiv.org/abs/2602.06508) |
 | 2026 | arXiv | [WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](https://arxiv.org/abs/2612.11851) |
-| 2026 | arXiv | [X2Real: an eXtensive simulation benchmark for real-world generalist policies](https://arxiv.org/abs/2609.27449) |
 | 2026 | ICML | [RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation](https://arxiv.org/abs/2506.18088) · [Code](https://github.com/RoboTwin-Platform/RoboTwin) |
 | 2026 | ICLR | [RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots](https://iclr.cc/virtual/2026/poster/10006981) |
 | 2026 | RSS | [LIBERO-X: Robustness Litmus for Vision-Language-Action Models](https://arxiv.org/abs/2602.06556) |
@@ -931,94 +750,59 @@ Expand a topic to browse its references by year. A work can appear under several
 ### Future Directions
 
 <details>
-<summary><strong>Native full duplex</strong> · 9 references</summary>
+<summary><strong>Native full duplex</strong> · 3 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=duplex)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=duplex)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | Boson AI | [Higgs Realtime Duplex: Face to Face, Working in the Background](https://www.boson.ai/blog/higgs-realtime-duplex) |
-| 2026 | arXiv | [FastBench: Can Streaming VLMs Perceive High-Dynamic Real-World Streams?](https://arxiv.org/abs/2610.12427) · [Code](https://github.com/Ashone3/FastBench) |
 | 2026 | arXiv | [Wan-Streamer v0.1: End-to-end Real-time Interactive Foundation Models](https://arxiv.org/abs/2606.25041) |
 | 2026 | arXiv | [AVTR-1: Open Stack for Real-Time Interactive Avatars](https://arxiv.org/abs/2609.22913) |
-| 2026 | arXiv | [VideoFDB: Evaluating Full-Duplex Vision-Speech Capabilities in Conversational Agents](https://arxiv.org/abs/2605.30256) |
-| 2026 | CVPR | [StreamAvatar: Streaming Diffusion Models for Real-Time Interactive Human Avatars](https://arxiv.org/abs/2512.22065) |
 | 2026 | Preprints | [Native Real-Time Interactive Omni Intelligence: A Unified Framework](https://doi.org/10.20944/preprints202610.1649.v1) |
-| 2025 | NeurIPS | [Eyes Wide Open: Ego Proactive Video-LLM for Streaming Video](https://neurips.cc/virtual/2025/poster/120140) |
-| 2025 | CVPR | [Dispider: Enabling Video LLMs with Active Real-Time Interaction via Disentangled Perception, Decision, and Reaction](https://cvpr.thecvf.com/virtual/2025/poster/32582) |
 
 </details>
 
 <details>
-<summary><strong>Editable memory</strong> · 14 references</summary>
+<summary><strong>Editable memory</strong> · 2 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editable)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=editable)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | ICLR | [LongLive: Real-time Interactive Long Video Generation](https://iclr.cc/virtual/2026/poster/10007501) · [Code](https://github.com/NVlabs/LongLive) |
-| 2026 | ICML | [WorldPlay: Towards Long-Term Geometric Consistency for Real-Time Interactive World Modeling](https://arxiv.org/abs/2512.14614) · [Code](https://github.com/Tencent-Hunyuan/HY-WorldPlay) |
-| 2026 | arXiv | [StreamEval: Evaluating Interactive Streaming Video Generation Models](https://arxiv.org/abs/2610.28402) |
-| 2026 | arXiv | [Self Gradient Forcing: Native Long Video Extrapolation](https://arxiv.org/abs/2607.20368) |
-| 2026 | arXiv | [Connected Self Forcing: Beyond Local Learning in Video Autoregression](https://arxiv.org/abs/2610.12156) |
-| 2026 | ICML | [Beyond Pixel Histories: World Models with Persistent 3D State](https://arxiv.org/abs/2603.03482) |
 | 2026 | arXiv | [StateCraft: Augmenting Video World Models with Abstract-State Reasoning](https://arxiv.org/abs/2610.19795) |
-| 2026 | CVPR | [Infinity-RoPE: Action-Controllable Infinite Video Generation Emerges From Autoregressive Self-Rollout](https://arxiv.org/abs/2511.20649) |
-| 2026 | arXiv | [L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory](https://arxiv.org/abs/2610.40614) |
 | 2026 | NeurIPS | [Learning-to-Memorize: Dynamic Context Management for Long-Horizon Autoregressive Video Generation](https://arxiv.org/abs/2611.01858) |
-| 2026 | ECCV | [Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models](https://arxiv.org/abs/2603.13215) |
-| 2025 | NeurIPS | [WorldMem: Long-term Consistent World Simulation with Memory](https://arxiv.org/abs/2504.12369) · [Code](https://github.com/xizaoqu/WorldMem) |
-| 2025 | arXiv | [RELIC: Interactive Video World Model with Long-Horizon Memory](https://arxiv.org/abs/2512.04040) |
-| 2025 | NeurIPS | [Video World Models with Long-term Spatial Memory](https://arxiv.org/abs/2506.05284) |
 
 </details>
 
 <details>
-<summary><strong>Edge deployment</strong> · 13 references</summary>
+<summary><strong>Edge deployment</strong> · 3 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edge)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=edge)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | MLSys | [StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation](https://arxiv.org/abs/2511.07399) |
-| 2026 | arXiv | [Causal Forcing++: Scalable Few-Step Autoregressive Diffusion Distillation for Real-Time Interactive Video Generation](https://arxiv.org/abs/2605.15141) |
-| 2026 | arXiv | [TempoKV: Predictive KV Cache Quantization for Autoregressive Video Generation](https://arxiv.org/abs/2610.15324) |
-| 2026 | ICLR | [SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer](https://arxiv.org/abs/2509.24695) |
 | 2026 | ICLR | [QVGen: Pushing the Limit of Quantized Video Generative Models](https://iclr.cc/virtual/2026/poster/10008984) |
-| 2026 | arXiv | [vLLM-Omni: Fully Disaggregated Serving for Any-to-Any Multimodal Models](https://arxiv.org/abs/2602.02204) |
-| 2026 | arXiv | [FastFrames: Video Generation at Interactive Latency](https://arxiv.org/abs/2611.23226) |
-| 2026 | arXiv | [Back to Pixels: Lifting Latent Video Diffusion into Pixel Space](https://arxiv.org/abs/2611.17336) |
-| 2026 | ICLR | [SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse–Linear Attention](https://iclr.cc/virtual/2026/poster/10008340) |
 | 2026 | arXiv | [ShowNow: Fine-Grained Speculative Streaming for Responsive World Models](https://arxiv.org/abs/2611.34693) |
 | 2026 | arXiv | [Swerve, Don't Wait: In-Flight Action Response for Interactive World Models](https://arxiv.org/abs/2611.40351) |
-| 2025 | ICLR | [ElasticTok: Adaptive Tokenization for Image and Video](https://arxiv.org/abs/2410.08368) |
-| 2025 | NeurIPS | [Autoregressive Adversarial Post-Training for Real-Time Interactive Video Generation](https://arxiv.org/abs/2506.09350) |
 
 </details>
 
 <details>
-<summary><strong>Physical grounding</strong> · 9 references</summary>
+<summary><strong>Physical grounding</strong> · 2 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=grounding)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=grounding)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
-| 2026 | arXiv | [Beyond Rigid: Benchmarking Non-Rigid Video Editing](https://arxiv.org/abs/2601.18340) |
-| 2026 | arXiv | [Programmable World Model](https://arxiv.org/abs/2609.10540) |
-| 2026 | arXiv | [Matrix-Game 4.0: Harnessing Video Models for Real-Time Playable Game Worlds](https://arxiv.org/abs/2610.27999) |
 | 2026 | NeurIPS | [Solaris: Building a Multiplayer Video World Model in Minecraft](https://arxiv.org/abs/2602.22208) |
 | 2026 | arXiv | [MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Game Engines](https://arxiv.org/abs/2603.06679) |
-| 2026 | RSS | [Causal World Modeling for Robot Control](https://arxiv.org/abs/2601.21998) |
-| 2026 | CVPR | [EffectErase: Joint Video Object Removal and Insertion for High-Quality Effect Erasing](https://cvpr.thecvf.com/virtual/2026/poster/36965) |
-| 2026 | arXiv | [AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems](https://arxiv.org/abs/2503.06669) |
-| 2026 | WACV | [Do generative video models understand physical principles?](https://doi.org/10.1109/WACV61042.2026.00099) |
 
 </details>
 
 <details>
 <summary><strong>Multi-turn feedback</strong> · 3 references</summary>
 
-[Filter this topic on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=feedback)
+[See all related works on the project page](https://fazen1ko.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=feedback)
 
 | Year | Venue | Paper and resources |
 | --- | --- | --- |
@@ -1059,7 +843,7 @@ Expand a topic to browse its references by year. A work can appear under several
 
 ## Contributing
 
-Please [open an issue](https://github.com/fazen1ko/Awesome-Interactive-Streaming-Video-Generation/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Edit [library.js](library.js) and run `node scripts/generate.mjs` to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
+Please [open an issue](https://github.com/fazen1ko/Awesome-Interactive-Streaming-Video-Generation/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. Then run `node scripts/generate.mjs` to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
 
 ## Acknowledgments
 

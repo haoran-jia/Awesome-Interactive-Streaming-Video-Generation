@@ -80,10 +80,9 @@ function subgroups(g){
   if(g.id==='evaluation') options.splice(1,0,['benchmarks','All benchmarks'])
   return options
 }
-$('#mobile-diagram').innerHTML=groups.map((g,i)=>{
-  const tint=palettes[i].querySelector('rect[rx="9"]').getAttribute('fill')
+$('#mobile-diagram').innerHTML=groups.map(g=>{
   const links=[[g.id,'View all'],...subgroups(g)].map(([id,title])=>`<a href="${path(id)}" data-topic="${id}">${esc(title)}</a>`).join('')
-  return `<details style="--tone:${tone(g.id)};--tint:${tint}"><summary><svg viewBox="0 0 140 96" aria-hidden="true"><use href="#${g.id}-art"/></svg>${esc(g.title)}${icon('down')}</summary><div>${links}</div></details>`
+  return `<details style="--tone:${tone(g.id)}"><summary>${esc(g.title)}${icon('down')}</summary><div>${links}</div></details>`
 }).join('')
 function match(p,t){
   if(!t)return true
