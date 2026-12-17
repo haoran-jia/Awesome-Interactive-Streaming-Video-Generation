@@ -100,6 +100,7 @@ article p button{color:var(--blue)}
 .paper-actions .btn{font-size:13px;height:34px;padding:0 11px;font-weight:550;border-radius:7px}
 .paper-actions .btn:first-child{background:var(--soft);color:#245bd8;border-color:transparent}
 .paper-actions .btn:first-child:hover{border-color:#adcbff}
+.paper-actions .stars{height:18px;margin-left:2px;border-radius:3px}
 .paper-actions svg:not([role="group"],.sprites){width:16px;height:16px}
 .empty{text-align:center;padding:50px 0}
 .empty p{margin:8px 0 22px;color:var(--muted)}

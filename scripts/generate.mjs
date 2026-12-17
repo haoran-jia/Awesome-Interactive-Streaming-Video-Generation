@@ -5,6 +5,9 @@ import {fileURLToPath} from 'node:url'
 
 process.chdir(fileURLToPath(new URL('..', import.meta.url)))
 const {papers,groups,authors,authorLinks} = JSON.parse(read('library.js','utf8').replace(/^const survey = /,'').trim().slice(0,-1))
+const repoOf=link=>link?.match(/^https:\/\/github\.com\/([^/]+\/[^/]+)/)?.[1]
+// shields.io reads the live count from GitHub whenever the README is viewed, so nothing needs refreshing.
+const starBadge=p=>repoOf(p.code)?` [![GitHub stars](https://img.shields.io/github/stars/${repoOf(p.code)}?style=flat&label=%E2%98%85)](${p.code})`:''
 const {sections:readmeGroups,resources,byTopic}=buildPaperIndex({groups,papers})
 const branches=Object.keys(resources.topics)
 const topics=Object.assign({}, ...groups.map(g=>g.topics))
@@ -137,7 +140,7 @@ const html=read('index.html','utf8')
  .replace(/<!-- authors -->[\s\S]*?<!-- end authors -->/,()=>`<!-- authors -->${names}<!-- end authors -->`)
  .replace(/<!-- bib -->[\s\S]*?<!-- end bib -->/,()=>`<!-- bib -->${esc(citation)}<!-- end bib -->`)
 write('index.html',html)
-const links=p=>`[${text(p.title)}](${url(p.url)})${p.code?' · [Code]('+p.code+')':''}`
+const links=p=>`[${text(p.title)}](${url(p.url)})${p.code?' · [Code]('+p.code+')':''}${starBadge(p)}`
 const table=xs=>['| Year | Venue | Paper and resources |','| --- | --- | --- |',...xs.map(p=>`| ${p.year} | ${text(p.venue)} | ${links(p)} |`)].join('\n')
 function contents(g){
   const slug=g.title.toLowerCase().replace('&','').replaceAll(' ','-')
