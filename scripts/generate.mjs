@@ -129,7 +129,7 @@ const names=authorRows.map(row=>`<div>${row.map(name=>`<span>${htmlAuthor(name)}
 const readmeAuthors=authorRows.map(row=>row.map(mdAuthor).join(' · ')).join('<br>\n')
 const citation=`@unpublished{jia2026perceive,
   title = {${title}},
-  author = {${authors.join(' and\n            ')}},
+  author = {${authors.join(' and ')}},
   year = {2026},
   note = {Survey manuscript},
   url = {${site}}
@@ -239,7 +239,7 @@ ${citation}
 
 ## Contributing
 
-Please [open an issue](${repo}/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. For datasets or benchmarks, include the research direction and the resource name for each role. Then run \`node scripts/generate.mjs\` to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
+Please [open an issue](${repo}/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. For datasets or benchmarks, include the research direction and the resource name for each role. Then run \`node scripts/generate.mjs\` (Node.js 18 or later) to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
 
 ## Contact
 

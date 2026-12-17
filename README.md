@@ -857,24 +857,7 @@ The [library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-G
 ```bibtex
 @unpublished{jia2026perceive,
   title = {Perceive, Remember, Respond: Towards Interactive Streaming Video Generation},
-  author = {Haoran Jia and
-            Qingyu Shi and
-            Ziye Li and
-            Haiyi Qiu and
-            Jinrong Zhang and
-            Yueyi Sun and
-            Fang Li and
-            Kai Zou and
-            Jinbin Bai and
-            Xiangpeng Yang and
-            Xingyuan Bu and
-            Hualiang Wang and
-            Kai Wang and
-            Henghui Ding and
-            Jason Li and
-            Jianlong Wu and
-            Yunhai Tong and
-            Shuicheng Yan},
+  author = {Haoran Jia and Qingyu Shi and Ziye Li and Haiyi Qiu and Jinrong Zhang and Yueyi Sun and Fang Li and Kai Zou and Jinbin Bai and Xiangpeng Yang and Xingyuan Bu and Hualiang Wang and Kai Wang and Henghui Ding and Jason Li and Jianlong Wu and Yunhai Tong and Shuicheng Yan},
   year = {2026},
   note = {Survey manuscript},
   url = {https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/}
@@ -883,7 +866,7 @@ The [library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-G
 
 ## Contributing
 
-Please [open an issue](https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. For datasets or benchmarks, include the research direction and the resource name for each role. Then run `node scripts/generate.mjs` to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
+Please [open an issue](https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. For datasets or benchmarks, include the research direction and the resource name for each role. Then run `node scripts/generate.mjs` (Node.js 18 or later) to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
 
 ## Contact
 
