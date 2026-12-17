@@ -41,7 +41,7 @@ h1 em{font-style:normal;color:var(--blue)}
 .authors{font-size:clamp(12px,1.05vw,14.5px);line-height:1.9;color:#526078;font-weight:440}
 .authors span{white-space:nowrap}
 .authors a{color:#2156bf;text-underline-offset:3px}
-.authors a:hover,.authors a:focus-visible{color:var(--blue);text-decoration:underline}
+.authors a[href]:hover,.authors a[href]:focus-visible{color:var(--blue);text-decoration:underline}
 .authors span+span:before{content:'·';font-weight:700;color:#93a1b5;margin:0 10px 0 6px}
 .pipeline{background:white;border-block:1px solid var(--border);padding:13px 0 17px}
 .pipeline .bar{padding:0 3px;margin-bottom:12px}

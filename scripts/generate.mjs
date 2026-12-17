@@ -99,18 +99,23 @@ const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="307" vie
   ${fig}
 </svg>`
 write('assets/survey-pipeline.svg',svg+'\n')
+// Pick up profiles added in the GitHub byline for missing or empty entries.
+const header=existsSync('README.md')?read('README.md','utf8').split('[![Project page]',1)[0]:''
+for(const [,name,link] of header.matchAll(/\[([^\]\n]+)\]\(((?:https:\/\/[^)\s]+)?)\)/g)){
+  if(authors.includes(name)&&!authorLinks[name])authorLinks[name]=link
+}
 for(const [name,link] of Object.entries(authorLinks)){
   assert(authors.includes(name),'Unknown survey author: '+name)
+  if(link==='')continue
   assert(new URL(link).protocol==='https:'&&!/[\s"<>]/.test(link),'Invalid author link: '+name)
 }
 const authorRows=[authors.slice(0,9),authors.slice(9)]
-const htmlAuthor=name=>authorLinks[name]
-  ? `<a href="${esc(authorLinks[name])}" target="_blank" rel="noopener">${esc(name)}</a>`
-  : esc(name)
-// Keep links added directly to the README for authors without a site profile.
-const header=existsSync('README.md')?read('README.md','utf8').split('[![Project page]',1)[0]:''
-const bylineLinks=new Map([...header.matchAll(/\[([^\]\n]+)\]\((?:https:\/\/[^)\s]+)?\)/g)].map(([link,name])=>[name,link]))
-const mdAuthor=name=>authorLinks[name] ? `[${text(name)}](${url(authorLinks[name])})` : bylineLinks.get(name)??text(name)
+function htmlAuthor(name){
+  const link=authorLinks[name]
+  if(link==='')return `<a aria-disabled="true">${esc(name)}</a>`
+  return link ? `<a href="${esc(link)}" target="_blank" rel="noopener">${esc(name)}</a>` : esc(name)
+}
+const mdAuthor=name=>Object.hasOwn(authorLinks,name) ? `[${text(name)}](${url(authorLinks[name])})` : text(name)
 const names=authorRows.map(row=>`<div>${row.map(name=>`<span>${htmlAuthor(name)}</span>`).join(' ')}</div>`).join('\n')
 const readmeAuthors=authorRows.map(row=>row.map(mdAuthor).join(' · ')).join('<br>\n')
 const citation=`@unpublished{jia2026perceive,
