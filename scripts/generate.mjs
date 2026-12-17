@@ -104,6 +104,33 @@ write('index.html',html)
 const links=p=>`[${text(p.title)}](${url(p.url)})${p.code?' · [Code]('+p.code+')':''}`
 const table=xs=>['| Year | Venue | Paper and resources |','| --- | --- | --- |',...xs.map(p=>`| ${p.year} | ${text(p.venue)} | ${links(p)} |`)].join('\n')
 const byYear=(a,b)=>b.year-a.year
+// The README has three index sections. The full diagram and web filters use all five.
+const readmeGroups=groups.filter(g=>!['foundations','future'].includes(g.id))
+const indexTopics=new Map(readmeGroups.flatMap(g=>Object.keys(g.topics).map(id=>[id,[]])))
+const indexOverrides={
+  jota2013latency:'live',
+  stivers2009turntaking:'live',
+  yang2026onlineinteractors:'perception',
+  ma2026controllable:'perception',
+  li2024longvideo:'generation',
+  shao2026efficient:'serving',
+  yu2025interactive:'live',
+  liu2026interactiveworld:'worlds',
+  shneiderman1983direct:'perception',
+  black2025realtimechunking:'embodied',
+  shen2026nativeomni:'live',
+  song2026shownow:'serving',
+  duan2026swerve:'serving',
+  zhang2026videobanana:'editing',
+  zhou2026statestream:'memory',
+  shi2024yell:'embodied',
+  kravtsov2026avtr:'avatars'
+}
+for(const p of papers){
+  const topic=indexOverrides[p.id] ?? p.topics.find(t=>indexTopics.has(t))
+  assert(indexTopics.has(topic), 'Assign a README topic to '+p.id)
+  indexTopics.get(topic).push(p)
+}
 let md=`<div align="center">
 
 # Perceive, Remember, Respond
@@ -132,21 +159,21 @@ What happens when a user changes a command while a video is playing? Our survey 
 
 ## Contents
 
-${groups.map(g=>'- **['+g.title+'](#'+g.title.toLowerCase().replaceAll(' ','-')+')** — '+Object.entries(g.topics).map(([id,label])=>'['+label+']('+anchor(id)+')').join(' · ')).join('\n')}
+${readmeGroups.map(g=>'- **['+g.title+'](#'+g.title.toLowerCase().replaceAll(' ','-')+')** — '+Object.entries(g.topics).map(([id,label])=>'['+label+']('+anchor(id)+')').join(' · ')).join('\n')}
 
 ## Reference index
 
-Each of the ${papers.length} works appears once under its primary topic. Use the [searchable library](${site}#papers) to find works across topics, or [download the complete BibTeX file](references.bib).
+Each of the ${papers.length} works appears once in this index. Use the [searchable library](${site}#papers) to find works across topics, or [download the complete BibTeX file](references.bib).
 
 `
-for(const g of groups) {
+for(const g of readmeGroups) {
  md+='### '+g.title+'\n\n'
  for(const [id,label] of Object.entries(g.topics)) {
-  const xs=papers.filter(p=>p.topics[0]===id).sort(byYear)
+  const xs=indexTopics.get(id).sort(byYear)
   md+=`<details>
 <summary><strong>${esc(label)}</strong> · ${xs.length} references</summary>
 
-[See all related works on the project page](${anchor(id)})
+[Explore this topic on the project page](${anchor(id)})
 
 ${table(xs)}
 
