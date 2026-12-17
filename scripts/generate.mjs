@@ -243,7 +243,9 @@ Please [open an issue](${repo}/issues/new) with the paper title, public link, to
 
 ## Contact
 
-[haoran_jia@stu.pku.edu.cn](mailto:haoran_jia@stu.pku.edu.cn)
+\`\`\`
+haoran_jia@stu.pku.edu.cn
+\`\`\`
 `
 write('README.md',md)
 console.log(`${papers.length} references, ${codes} code links, ${Object.keys(topics).length} topics`)

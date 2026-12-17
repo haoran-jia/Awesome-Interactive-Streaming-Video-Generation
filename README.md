@@ -884,4 +884,6 @@ Please [open an issue](https://github.com/haoran-jia/Awesome-Interactive-Streami
 
 ## Contact
 
-[haoran_jia@stu.pku.edu.cn](mailto:haoran_jia@stu.pku.edu.cn)
+```
+haoran_jia@stu.pku.edu.cn
+```
