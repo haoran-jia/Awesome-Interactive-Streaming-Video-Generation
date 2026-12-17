@@ -882,6 +882,6 @@ The [library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-G
 
 Please [open an issue](https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation/issues/new) with the paper title, public link, topic and optional implementation. Pull requests are welcome. Add one record to [references.bib](references.bib) and one matching entry to [library.js](library.js) with the primary topic first. For datasets or benchmarks, include the research direction and the resource name for each role. Then run `node scripts/generate.mjs` to check the data and refresh the README, figure and page. To preview, open [index.html](index.html) locally.
 
-## Acknowledgments
+## Contact
 
-The organization of this collection and its survey diagram draws inspiration from [Awesome Open Vocabulary](https://github.com/jianzongwu/Awesome-Open-Vocabulary) and [Awesome Segmentation With Transformer](https://github.com/lxtGH/Awesome-Segmentation-With-Transformer).
+[haoran_jia@stu.pku.edu.cn](mailto:haoran_jia@stu.pku.edu.cn)
