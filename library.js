@@ -20,7 +20,10 @@ const survey = {
     "Shuicheng Yan"
   ],
   "authorLinks": {
+    "Haoran Jia": "https://openreview.net/profile?id=%7EHaoran_Jia7",
     "Qingyu Shi": "https://shi-qingyu.github.io/",
+    "Ziye Li": "https://openreview.net/profile?id=~Ziye_Li1",
+    "Haiyi Qiu": "https://scholar.google.com/citations?user=47HhOtkAAAAJ&hl=zh-CN",
     "Jinrong Zhang": "https://zhangjinrong731.github.io/",
     "Yueyi Sun": "https://msalab-pku.github.io/authors/yysun/",
     "Kai Zou": "https://scholar.google.com/citations?user=Bd6y_UsAAAAJ&hl=en",

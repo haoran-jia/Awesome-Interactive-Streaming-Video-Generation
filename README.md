@@ -7,7 +7,7 @@
 # Perceive, Remember, Respond
 ### Towards Interactive Streaming Video Generation
 
-Haoran Jia · [Qingyu Shi](https://shi-qingyu.github.io/) · Ziye Li · Haiyi Qiu · [Jinrong Zhang](https://zhangjinrong731.github.io/) · [Yueyi Sun](https://msalab-pku.github.io/authors/yysun/) · Fang Li · [Kai Zou](https://scholar.google.com/citations?user=Bd6y_UsAAAAJ&hl=en) · [Jinbin Bai](https://noyii.github.io/)<br>
+[Haoran Jia](https://openreview.net/profile?id=%7EHaoran_Jia7) · [Qingyu Shi](https://shi-qingyu.github.io/) · [Ziye Li](https://openreview.net/profile?id=~Ziye_Li1) · [Haiyi Qiu](https://scholar.google.com/citations?user=47HhOtkAAAAJ&hl=zh-CN) · [Jinrong Zhang](https://zhangjinrong731.github.io/) · [Yueyi Sun](https://msalab-pku.github.io/authors/yysun/) · Fang Li · [Kai Zou](https://scholar.google.com/citations?user=Bd6y_UsAAAAJ&hl=en) · [Jinbin Bai](https://noyii.github.io/)<br>
 [Xiangpeng Yang](https://xiangpengyang.github.io/) · [Xingyuan Bu](https://xingyuanbu.github.io/) · [Hualiang Wang](https://silangwhl.github.io/) · Kai Wang · [Henghui Ding](https://henghuiding.com/) · [Jason Li](https://lxtgh.github.io/) · [Jianlong Wu](https://jlwu1992.github.io/) · [Yunhai Tong](https://msalab-pku.github.io/authors/yhtong/) · [Shuicheng Yan](https://www.comp.nus.edu.sg/cs/people/yansc/)
 
 [![Project page](https://img.shields.io/badge/Project_page-Visit-2563eb)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/)
