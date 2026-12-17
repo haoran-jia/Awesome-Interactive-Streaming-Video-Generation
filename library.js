@@ -26,7 +26,7 @@ const survey = {
     "Haiyi Qiu": "https://scholar.google.com/citations?user=47HhOtkAAAAJ&hl=zh-CN",
     "Jinrong Zhang": "https://zhangjinrong731.github.io/",
     "Yueyi Sun": "https://msalab-pku.github.io/authors/yysun/",
-    "Fang Li": "",
+    "Fang Li": "https://neesky.github.io/",
     "Kai Zou": "https://scholar.google.com/citations?user=Bd6y_UsAAAAJ&hl=en",
     "Jinbin Bai": "https://noyii.github.io/",
     "Xiangpeng Yang": "https://xiangpengyang.github.io/",
