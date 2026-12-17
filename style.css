@@ -19,8 +19,8 @@ header{position:sticky;top:0;z-index:5;background:#fffffff5;backdrop-filter:blur
 .nav,.bar,.toolbar,.facets{justify-content:space-between}
 .nav{height:var(--header)}
 .brand{font-size:20px;font-weight:760;letter-spacing:-.85px;gap:10px;white-space:nowrap}
-nav{align-self:stretch;gap:34px;margin-left:4%;color:#48566b;font-size:14.5px;font-weight:530}
-nav a{position:relative;align-content:center}
+nav{align-self:stretch;gap:28px;margin-left:4%;color:#48566b;font-size:14.5px;font-weight:530}
+nav a{position:relative;align-content:center;white-space:nowrap}
 nav a[aria-current],nav a:hover,.abstract:hover,footer a:hover{color:var(--blue)}
 nav a[aria-current]::after{content:"";position:absolute;height:2px;background:var(--blue);bottom:calc((18px - var(--header)) / 2);inset-inline:0}
 .actions,.foot{gap:10px}
@@ -139,8 +139,17 @@ pre{background:#f5f7fb;border-radius:10px;font-size:13px;color:#364561;line-heig
 @media(min-width:901px) and (max-width:1024px){
   #groups{gap:13px}.facets #groups{gap:12px}.facets #groups button{font-size:12.5px}
 }
+@media(max-width:1200px){
+  nav{gap:18px;margin-left:0;font-size:14px}
+}
+@media(min-width:901px) and (max-width:1080px){
+  nav{gap:14px;font-size:13.5px}
+  .nav .brand{font-size:18px;gap:6px}
+  .actions .btn{padding-inline:11px}
+  .actions .dark span,.actions .dark .out{display:none}
+}
 @media(max-width:1080px){
-  .wrap{width:94%}nav{gap:22px;margin-left:0}
+  .wrap{width:94%}
   .authors span+span:before{margin:0 5px 0 2px}
   #groups{gap:17px}.facets{font-size:13px}
   .toolbar h2{font-size:25px}
@@ -151,7 +160,7 @@ pre{background:#f5f7fb;border-radius:10px;font-size:13px;color:#364561;line-heig
  .wrap{width:92%}.brand{font-size:18px;gap:6px}.brand img{width:30px}
  .mobile{display:flex}
  nav{position:absolute;top:var(--header);inset-inline:0;display:none;padding:10px 4% 18px;box-shadow:0 14px 20px #192e5014;background:#fff;gap:0}
- nav.open{display:grid}nav a{padding:13px}nav a[aria-current]::after{display:none}
+ nav.open{display:grid;max-height:calc(100dvh - var(--header));overflow-y:auto}nav a{padding:13px}nav a[aria-current]::after{display:none}
  .intro{padding:32px 0 25px}.authors div{display:inline}
  .authors div+div:before{content:" · ";margin:0 3px}
  .pipeline #diagram{display:none}

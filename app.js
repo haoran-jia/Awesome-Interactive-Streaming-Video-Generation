@@ -126,7 +126,9 @@ function pageButtons(max){
 }
 function setNav(){
   const inLibrary=$('#papers').getBoundingClientRect().top<innerHeight*.45 || scrollY+innerHeight>=document.documentElement.scrollHeight-1
-  const target=inLibrary?path(groupOf(state.topic)===resources?state.topic:''):'#overview'
+  const group=groupOf(state.topic)
+  const topic=group===resources?state.topic:sections.includes(group)?group.id:''
+  const target=inLibrary?path(topic):'#overview'
   for(const a of $$('nav a')){
     if(a.hash===target)a.setAttribute('aria-current','page')
     else a.removeAttribute('aria-current')
