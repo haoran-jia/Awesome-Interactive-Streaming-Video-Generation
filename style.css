@@ -165,13 +165,15 @@ pre{background:#f5f7fb;border-radius:10px;font-size:13px;color:#364561;line-heig
  .authors div+div:before{content:" · ";margin:0 3px}
  .pipeline #diagram{display:none}
  #mobile-diagram{display:grid;gap:4px;margin-top:8px}
- #mobile-diagram>a,#mobile-diagram details{border:1px solid #d3d9e0;border-left:3px solid var(--tone);font-size:14px}
- #mobile-diagram>a,#mobile-diagram summary{display:flex;align-items:center;gap:12px;cursor:pointer;font:600 17px "Times New Roman",Times,serif;padding:11px 13px;background:#f6f7f8;list-style:none}
+ #mobile-diagram>span,#mobile-diagram details{border:1px solid #d3d9e0;border-left:3px solid var(--tone);font-size:14px}
+ #mobile-diagram>span,#mobile-diagram summary{display:flex;align-items:center;gap:12px;font:600 17px "Times New Roman",Times,serif;padding:11px 13px;background:#f6f7f8;list-style:none}
+ #mobile-diagram summary{cursor:pointer}
  summary::-webkit-details-marker{display:none}
  #mobile-diagram summary svg:last-child{margin-left:auto}
  #mobile-diagram details[open] summary svg:last-child{transform:rotate(180deg)}
  #mobile-diagram details div{display:flex;flex-wrap:wrap;gap:7px;padding:10px}
  #mobile-diagram details a{padding:7px 10px;border:1px solid var(--border);color:var(--ink);font-size:13px}
+ #mobile-diagram details span{padding:3px;font-size:13px;color:var(--muted)}
  .toolbar{align-items:stretch;flex-direction:column}
  .filters .find{flex:1;min-width:0}
  .facets{font-size:13px;flex-wrap:wrap;border:none;position:relative;margin-top:14px}

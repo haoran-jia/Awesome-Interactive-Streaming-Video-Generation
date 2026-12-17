@@ -65,18 +65,23 @@ assert.deepEqual(bibIds.sort(),papers.map(p=>p.id).sort(),'Keep one BibTeX recor
 
 // One flat reading path, with the subtopics grouped under their parent sections.
 const colors=['#66829f','#537e76','#817291','#a08255','#717a87']
-const fig=groups.map(({id,title,topics},i)=>{
+const fig=groups.map((group,i)=>{
+  const {id,title,topics}=group
   const line=colors[i]
   const isIntro=id==='foundations'
   const heading=isIntro?'Introduction':title
   const items=isIntro?[]:Object.entries(topics)
+  const linked=readmeGroups.includes(group)
+  const node=(key,label,body)=>linked
+    ? `<a href="${anchor(key)}" data-topic="${key}" aria-label="${esc(label)}">${body}</a>`
+    : `<g>${body}</g>`
   const tree=items.map(([key,label],j)=>{
     const y=98+41*j
-    assert(papers.some(p=>p.topics.includes(key)),key)
-    return `<a href="${anchor(key)}" data-topic="${key}" aria-label="${esc(label)}">
+    if(linked)assert(byTopic.get(key)?.length,key)
+    return node(key,label,`
       <rect x="12" y="${y}" width="216" height="34" fill="white" stroke="${line}"/>
       <text x="120" y="${y+23}">${esc(label)}</text>
-    </a>`
+    `)
   }).join('\n    ')
   const next=i<groups.length-1?`<path d="M217 38H255" stroke="#303944" stroke-width="1.4"/><path d="M263 38L254 34V42Z" fill="#303944"/>`:''
   const branch=items.length?`
@@ -84,16 +89,17 @@ const fig=groups.map(({id,title,topics},i)=>{
     <path d="M120 88L116 80H124Z" fill="${line}"/>
     <rect x="5" y="91" width="230" height="${41*items.length+7}" stroke="${line}" stroke-dasharray="5 4" fill="none"/>
     ${tree}`:''
-  return `<g transform="translate(${240*i} 0)" id="stage-${id}" color="${line}">
-    <a href="${anchor(id)}" data-topic="${id}" aria-label="${esc(heading)}">
+  const header=node(id,heading,`
       <rect x="24" y="17" width="192" height="42" rx="3" fill="#fff" stroke="${line}" stroke-width="1.6"/>
       <text x="120" y="44" font-size="${id===resources.id?17:19}" font-weight="bold">${esc(heading)}</text>
-    </a>${next}${branch}
+    `)
+  return `<g transform="translate(${240*i} 0)" id="stage-${id}" color="${line}">
+    ${header}${next}${branch}
   </g>`
 }).join('\n  ')
 const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="307" viewBox="0 0 1200 307" font-family="Times New Roman, Times, serif" font-size="17.5" text-anchor="middle" fill="#18212b" role="group" aria-label="Survey pipeline">
   <title>Interactive streaming video generation — survey pipeline</title>
-  <desc>Follow the survey from the introduction to future directions. Select a heading or a topic to browse its references.</desc>
+  <desc>Browse papers through Core Technologies, Applications, and Datasets &amp; Benchmarks. Introduction and Future Directions are shown for context.</desc>
   <rect width="1200" height="307" fill="#fff"/>
   <path d="M0 2H1168L1200 38L1168 74H0Z" fill="#edf0f3"/>
   ${fig}

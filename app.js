@@ -87,12 +87,14 @@ function subgroups(g,allLabel){
 }
 $('#mobile-diagram').innerHTML=groups.map((g,i)=>{
   const stage=palettes[i]
-  const label=esc(stage.querySelector('a').getAttribute('aria-label'))
-  if(stage.querySelectorAll('a').length===1){
-    return `<a href="${path(g.id)}" data-topic="${g.id}" style="--tone:${tone(g.id)}">${label}</a>`
+  const label=esc(stage.querySelector('text').textContent)
+  if(stage.querySelectorAll('text').length===1){
+    return `<span style="--tone:${tone(g.id)}">${label}</span>`
   }
-  const links=subgroups(g,'View all').map(([id,title])=>`<a href="${path(id)}" data-topic="${id}">${esc(title)}</a>`).join('')
-  return `<details style="--tone:${tone(g.id)}"><summary>${label}${icon('down')}</summary><div>${links}</div></details>`
+  const items=sections.includes(g)
+    ? subgroups(g,'View all').map(([id,title])=>`<a href="${path(id)}" data-topic="${id}">${esc(title)}</a>`)
+    : Object.values(g.topics).map(title=>`<span>${esc(title)}</span>`)
+  return `<details style="--tone:${tone(g.id)}"><summary>${label}${icon('down')}</summary><div>${items.join('')}</div></details>`
 }).join('')
 function renderPaper(p){
   const name=p.resources?.[state.topic]
@@ -160,7 +162,7 @@ $('#results').addEventListener('toggle',updateExpandLabel,true)
 function render(openGroups){
   if(state.topic===resources.id)state.topic='datasets'
   const g=groupOf(state.topic)
-  // Diagram-only links narrow All papers without adding extra index sections.
+  // Older bookmarks may use topics that are no longer linked from the diagram.
   const diagramFilter=g&&!sections.includes(g)
   const entries=diagramFilter
     ? byTopic.get('').filter(p=>p.topics.some(t=>t===state.topic||groupOf(t).id===state.topic))
@@ -188,7 +190,7 @@ function render(openGroups){
   if(sub.dataset.group!==subKey){
     sub.dataset.group=subKey
     if(diagramFilter){
-      const label=esc(topics[state.topic]||$('#stage-'+g.id+' a').getAttribute('aria-label'))
+      const label=esc(topics[state.topic]||$('#stage-'+g.id+' text').textContent)
       sub.innerHTML=`<button data-filter="" aria-label="Clear ${label} filter">${label} ×</button>`
     }else{
       sub.innerHTML=g?subgroups(g,'All').map(x=>choice(x,state.topic)).join(''):''
