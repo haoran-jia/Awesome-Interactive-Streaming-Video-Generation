@@ -11,8 +11,8 @@
 [Xiangpeng Yang](https://xiangpengyang.github.io/) · [Xingyuan Bu](https://xingyuanbu.github.io/) · [Hualiang Wang](https://silangwhl.github.io/) · [Kai Wang](https://kaiwang960112.github.io/) · [Henghui Ding](https://henghuiding.com/) · [Jason Li](https://lxtgh.github.io/) · [Jianlong Wu](https://jlwu1992.github.io/) · [Yunhai Tong](https://msalab-pku.github.io/authors/yhtong/) · [Shuicheng Yan](https://www.comp.nus.edu.sg/cs/people/yansc/)
 
 [![Project page](https://img.shields.io/badge/Project_page-Visit-2563eb)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/)
-[![References](https://img.shields.io/badge/References-536-7351ce)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers)
-[![Code](https://img.shields.io/badge/Code_links-202-168673)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?code=1)
+[![References](https://img.shields.io/badge/References-537-7351ce)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers)
+[![Code](https://img.shields.io/badge/Code_links-203-168673)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?code=1)
 [![BibTeX](https://img.shields.io/badge/Cite-BibTeX-d26b23)](#citation)
 
 </div>
@@ -35,7 +35,7 @@ What happens when a user changes a command while a video is playing? Our survey 
 
 ## Reference index
 
-The [library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers) and [BibTeX file](references.bib) contain 536 distinct works. Papers that contribute a method, dataset or benchmark appear in each relevant section.
+The [library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers) and [BibTeX file](references.bib) contain 537 distinct works. Papers that contribute a method, dataset or benchmark appear in each relevant section.
 
 ### Core Technologies
 
@@ -675,7 +675,7 @@ The [library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-G
 
 #### Benchmarks
 
-[Browse 115 references](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks) on benchmarks, metrics and evaluation protocols by research area.
+[Browse 116 references](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks) on benchmarks, metrics and evaluation protocols by research area.
 
 <details>
 <summary><strong>Video generation</strong> · 14 references</summary>
@@ -702,7 +702,7 @@ The [library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-G
 </details>
 
 <details>
-<summary><strong>World models &amp; gaming</strong> · 17 references</summary>
+<summary><strong>World models &amp; gaming</strong> · 18 references</summary>
 
 [Browse this direction](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=benchmarks&direction=worlds)
 
@@ -722,6 +722,7 @@ The [library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-G
 | StEvo-Bench | 2026 | ECCV | [Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models](https://arxiv.org/abs/2603.13215) · [Code](https://github.com/jhanliufu-personal/STEVO-Bench) [![GitHub stars](https://img.shields.io/github/stars/jhanliufu-personal/STEVO-Bench?style=flat&label=%E2%98%85)](https://github.com/jhanliufu-personal/STEVO-Bench) |
 | WorldMemBench | 2026 | arXiv | [WorldMemBench: A Comprehensive Benchmark for Memory of Video World Models](https://arxiv.org/abs/2610.19063) · [Code](https://github.com/ZJU-REAL/WorldMemBench) [![GitHub stars](https://img.shields.io/github/stars/ZJU-REAL/WorldMemBench?style=flat&label=%E2%98%85)](https://github.com/ZJU-REAL/WorldMemBench) |
 | WanderBench | 2026 | arXiv | [WanderBench: Can World Models Explore Dynamic Worlds from Video?](https://arxiv.org/abs/2611.12557) |
+| WBench-Long | 2026 | arXiv | [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396) · [Code](https://github.com/meituan-longcat/WBench) [![GitHub stars](https://img.shields.io/github/stars/meituan-longcat/WBench?style=flat&label=%E2%98%85)](https://github.com/meituan-longcat/WBench) |
 | Omni-WorldBench | 2026 | arXiv | [Omni-WorldBench: Towards a Comprehensive Interaction-Centric Evaluation for World Models](https://arxiv.org/abs/2603.22212) · [Code](https://github.com/AMAP-ML/Omni-WorldBench) [![GitHub stars](https://img.shields.io/github/stars/AMAP-ML/Omni-WorldBench?style=flat&label=%E2%98%85)](https://github.com/AMAP-ML/Omni-WorldBench) |
 | WorldExam | 2026 | arXiv | [WorldExam: Benchmarking World Models from Apparent Appearance to Inherent Reactivity](https://arxiv.org/abs/2608.02603) · [Code](https://github.com/YuxueYang1204/WorldExam) [![GitHub stars](https://img.shields.io/github/stars/YuxueYang1204/WorldExam?style=flat&label=%E2%98%85)](https://github.com/YuxueYang1204/WorldExam) |
 | WorldScore | 2025 | ICCV | [WorldScore: A Unified Evaluation Benchmark for World Generation](https://iccv.thecvf.com/virtual/2025/poster/169) · [arXiv](https://arxiv.org/abs/2504.00983) · [Code](https://github.com/haoyi-duan/WorldScore) [![GitHub stars](https://img.shields.io/github/stars/haoyi-duan/WorldScore?style=flat&label=%E2%98%85)](https://github.com/haoyi-duan/WorldScore) |
