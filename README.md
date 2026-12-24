@@ -11,8 +11,8 @@
 [Xiangpeng Yang](https://xiangpengyang.github.io/) · [Xingyuan Bu](https://xingyuanbu.github.io/) · [Hualiang Wang](https://silangwhl.github.io/) · [Kai Wang](https://kaiwang960112.github.io/) · [Henghui Ding](https://henghuiding.com/) · [Jason Li](https://lxtgh.github.io/) · [Jianlong Wu](https://jlwu1992.github.io/) · [Yunhai Tong](https://msalab-pku.github.io/authors/yhtong/) · [Shuicheng Yan](https://www.comp.nus.edu.sg/cs/people/yansc/)
 
 [![Project page](https://img.shields.io/badge/Project_page-Visit-2563eb)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/)
-[![References](https://img.shields.io/badge/References-537-7351ce)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers)
-[![Code](https://img.shields.io/badge/Code_links-203-168673)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?code=1)
+[![References](https://img.shields.io/badge/References-538-7351ce)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers)
+[![Code](https://img.shields.io/badge/Code_links-204-168673)](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?code=1)
 [![BibTeX](https://img.shields.io/badge/Cite-BibTeX-d26b23)](#citation)
 
 </div>
@@ -35,7 +35,7 @@ What happens when a user changes a command while a video is playing? Our survey 
 
 ## Reference index
 
-The [library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers) and [BibTeX file](references.bib) contain 537 distinct works. Papers that contribute a method, dataset or benchmark appear in each relevant section.
+The [library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers) and [BibTeX file](references.bib) contain 538 distinct works. Papers that contribute a method, dataset or benchmark appear in each relevant section.
 
 ### Core Technologies
 
@@ -92,7 +92,7 @@ The [library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-G
 </details>
 
 <details>
-<summary><strong>Causal generation</strong> · 49 references</summary>
+<summary><strong>Causal generation</strong> · 50 references</summary>
 
 [Explore this topic on the project page](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-Generation/#papers?topic=generation)
 
@@ -117,6 +117,7 @@ The [library](https://haoran-jia.github.io/Awesome-Interactive-Streaming-Video-G
 | 2026 | arXiv | [Helios: Real Real-Time Long Video Generation Model](https://arxiv.org/abs/2603.04379) · [Code](https://github.com/PKU-YuanGroup/Helios) [![GitHub stars](https://img.shields.io/github/stars/PKU-YuanGroup/Helios?style=flat&label=%E2%98%85)](https://github.com/PKU-YuanGroup/Helios) |
 | 2026 | arXiv | [Fréchet Forcing: Training Long-Horizon Streaming World Models from Short Clips](https://arxiv.org/abs/2610.25666) · [Code](https://github.com/Zhao-Yian/Frechet_Forcing) [![GitHub stars](https://img.shields.io/github/stars/Zhao-Yian/Frechet_Forcing?style=flat&label=%E2%98%85)](https://github.com/Zhao-Yian/Frechet_Forcing) |
 | 2026 | CVPR | [Reward Forcing: Efficient Streaming Video Generation with Rewarded Distribution Matching Distillation](https://arxiv.org/abs/2512.04678) · [Code](https://github.com/JaydenLyh/Reward-Forcing) [![GitHub stars](https://img.shields.io/github/stars/JaydenLyh/Reward-Forcing?style=flat&label=%E2%98%85)](https://github.com/JaydenLyh/Reward-Forcing) |
+| 2026 | arXiv | [DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900) · [Code](https://github.com/Tencent-TEXCH/DiffusionPOND) [![GitHub stars](https://img.shields.io/github/stars/Tencent-TEXCH/DiffusionPOND?style=flat&label=%E2%98%85)](https://github.com/Tencent-TEXCH/DiffusionPOND) |
 | 2026 | arXiv | [Self Gradient Forcing: Native Long Video Extrapolation](https://arxiv.org/abs/2607.20368) · [Code](https://github.com/zhuang2002/Self_Gradient_Forcing) [![GitHub stars](https://img.shields.io/github/stars/zhuang2002/Self_Gradient_Forcing?style=flat&label=%E2%98%85)](https://github.com/zhuang2002/Self_Gradient_Forcing) |
 | 2026 | arXiv | [SGF+: Decoupling Gradient Flows for Autoregressive Video Generation](https://arxiv.org/abs/2610.10429) · [Code](https://github.com/Zihan-Su/Self_Gradient_Forcing_Plus) [![GitHub stars](https://img.shields.io/github/stars/Zihan-Su/Self_Gradient_Forcing_Plus?style=flat&label=%E2%98%85)](https://github.com/Zihan-Su/Self_Gradient_Forcing_Plus) |
 | 2026 | arXiv | [Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation](https://arxiv.org/abs/2609.11638) · [Code](https://github.com/shengshu-ai/Vidu-S) [![GitHub stars](https://img.shields.io/github/stars/shengshu-ai/Vidu-S?style=flat&label=%E2%98%85)](https://github.com/shengshu-ai/Vidu-S) |
